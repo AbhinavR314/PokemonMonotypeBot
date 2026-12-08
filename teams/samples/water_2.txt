@@ -1,0 +1,63 @@
+Manaphy @ Heavy-Duty Boots  
+Ability: Hydration  
+Tera Type: Water  
+EVs: 68 HP / 136 Def / 144 SpA / 160 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Surf  
+- Psychic  
+- Tail Glow  
+- Substitute  
+
+Alomomola (F) @ Heavy-Duty Boots  
+Ability: Regenerator  
+Shiny: Yes  
+Tera Type: Water  
+EVs: 248 HP / 8 Def / 252 SpD  
+Sassy Nature  
+- Flip Turn  
+- Wish  
+- Scald  
+- Protect  
+
+Swampert @ Heavy-Duty Boots  
+Ability: Damp  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Stealth Rock  
+- Knock Off  
+- Roar  
+- Earthquake  
+
+Toxapex (F) @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+IVs: 0 Atk  
+- Infestation  
+- Recover  
+- Haze  
+- Toxic  
+
+Samurott-Hisui @ Heavy-Duty Boots  
+Ability: Sharpness  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Ceaseless Edge  
+- Sacred Sword  
+- Sucker Punch  
+
+Walking Wake @ Choice Scarf  
+Ability: Protosynthesis  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Draco Meteor  
+- Hydro Steam  
+- Dragon Pulse  
+- Flamethrower

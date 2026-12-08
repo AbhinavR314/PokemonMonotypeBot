@@ -1,0 +1,13 @@
+# Recreated locally, not part of this project
+.venv/
+showdown/
+
+# Python caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Intermediate training checkpoints (each run's final.pt and log are kept)
+runs/*/update_*.pt
+
+.DS_Store

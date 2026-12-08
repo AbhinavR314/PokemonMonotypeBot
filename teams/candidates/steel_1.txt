@@ -1,0 +1,63 @@
+Klefki @ Light Clay
+Ability: Prankster
+Tera Type: Steel
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+- Spikes
+- Reflect
+- Light Screen
+- Foul Play
+
+Iron Crown @ Weakness Policy
+Ability: Quark Drive
+Tera Type: Steel
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 20 Atk
+- Calm Mind
+- Agility
+- Stored Power
+- Tachyon Cutter
+
+Scizor @ Heavy-Duty Boots
+Ability: Technician
+Tera Type: Bug
+EVs: 40 HP / 252 Atk / 216 Spe
+Adamant Nature
+- Swords Dance
+- Bullet Punch
+- Trailblaze
+- Close Combat
+
+Heatran @ Air Balloon
+Ability: Flash Fire
+Tera Type: Fire
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Stealth Rock
+- Power Gem
+- Earth Power
+- Magma Storm
+
+Gholdengo @ Air Balloon
+Ability: Good as Gold
+Tera Type: Steel
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Nasty Plot
+- Shadow Ball
+- Make It Rain
+- Recover
+
+Archaludon @ Choice Scarf
+Ability: Stamina
+Tera Type: Steel
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Draco Meteor
+- Flash Cannon
+- Thunderbolt
+- Dark Pulse

@@ -1,0 +1,57 @@
+Deoxys-Speed @ Life Orb  
+Ability: Pressure  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Expanding Force  
+- Focus Blast  
+- Shadow Ball  
+- Nasty Plot  
+
+Indeedee (M) @ Terrain Extender  
+Ability: Psychic Surge  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Expanding Force  
+- Shadow Ball  
+- Encore  
+- Healing Wish  
+
+Gallade (M) @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Psychic  
+EVs: 248 HP / 48 Atk / 108 SpD / 104 Spe  
+Adamant Nature  
+- Psycho Cut  
+- Sacred Sword  
+- Night Slash  
+- Shadow Sneak  
+
+Iron Boulder @ Choice Scarf  
+Ability: Quark Drive  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Mighty Cleave  
+- Close Combat  
+- Megahorn  
+- Earthquake  
+
+Hatterene (F) @ Heavy-Duty Boots  
+Ability: Magic Bounce  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Draining Kiss  
+- Expanding Force  
+- Calm Mind  
+- Trick Room  
+
+Bronzong @ Leftovers  
+Ability: Levitate  
+EVs: 248 HP / 36 Def / 224 SpD  
+Careful Nature  
+- Heavy Slam  
+- Body Press  
+- Iron Defense  
+- Stealth Rock

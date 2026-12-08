@@ -1,0 +1,59 @@
+Great Tusk @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+Shiny: Yes  
+Tera Type: Ground  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Headlong Rush  
+- Knock Off  
+- Rapid Spin  
+- Stealth Rock  
+
+Iron Hands @ Shuca Berry  
+Ability: Quark Drive  
+EVs: 92 Def / 252 SpD / 164 Spe  
+Adamant Nature  
+- Swords Dance  
+- Drain Punch  
+- Thunder Punch  
+- Ice Punch  
+
+Gallade @ Assault Vest  
+Ability: Sharpness  
+Shiny: Yes  
+Tera Type: Psychic  
+EVs: 56 HP / 192 Atk / 164 SpD / 96 Spe  
+Adamant Nature  
+- Psycho Cut  
+- Sacred Sword  
+- Night Slash  
+- Leaf Blade  
+
+Iron Valiant @ Choice Scarf  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Close Combat  
+- Thunderbolt  
+- Trick  
+
+Urshifu-Rapid-Strike (M) @ Punching Glove  
+Ability: Unseen Fist  
+Tera Type: Fighting  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Surging Strikes  
+- Close Combat  
+- Aqua Jet  
+
+Sneasler @ Air Balloon  
+Ability: Unburden  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Close Combat  
+- Dire Claw  
+- Throat Chop

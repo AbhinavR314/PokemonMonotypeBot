@@ -1,0 +1,58 @@
+Braviary (M) @ Heavy-Duty Boots
+Ability: Defiant
+Tera Type: Normal
+EVs: 252 HP / 240 Def / 16 Spe
+Impish Nature
+- Brave Bird
+- Defog
+- Roost
+- U-turn
+
+Ditto @ Choice Scarf
+Ability: Imposter
+Tera Type: Normal
+EVs: 248 HP / 8 Atk / 252 Def
+Relaxed Nature
+IVs: 0 Spe
+- Transform
+
+Terapagos @ Heavy-Duty Boots
+Ability: Tera Shift
+Tera Type: Stellar
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+- Rapid Spin
+- Tera Starstorm
+- Flamethrower
+- Ice Beam
+
+Ursaluna @ Flame Orb
+Ability: Guts
+Tera Type: Ground
+EVs: 248 HP / 252 Atk / 8 Def
+Adamant Nature
+- Facade
+- Earthquake
+- Fire Punch
+- Swords Dance
+
+Zoroark-Hisui @ Choice Specs
+Ability: Illusion
+Tera Type: Normal
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Trick
+- Shadow Ball
+- Flamethrower
+- Focus Blast
+
+Blissey (F) @ Heavy-Duty Boots
+Ability: Natural Cure
+Tera Type: Normal
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+- Seismic Toss
+- Soft-Boiled
+- Stealth Rock
+- Thunder Wave

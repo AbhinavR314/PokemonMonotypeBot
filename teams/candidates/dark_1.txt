@@ -1,0 +1,60 @@
+Weavile @ Choice Scarf
+Ability: Pressure
+Tera Type: Dark
+EVs: 252 Atk / 4 SpA / 252 Spe
+Hasty Nature
+- Lash Out
+- Foul Play
+- Facade
+- Dark Pulse
+
+Meowscarada @ Shell Bell
+Ability: Protean
+Tera Type: Grass
+EVs: 252 Atk / 4 SpA / 252 Spe
+Hasty Nature
+- Sucker Punch
+- Lash Out
+- Leech Seed
+- Dark Pulse
+
+Zoroark @ Focus Sash
+Ability: Illusion
+Tera Type: Dark
+EVs: 252 HP / 4 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Dark Pulse
+- Foul Play
+- Pain Split
+- Night Shade
+
+Malamar @ Expert Belt
+Ability: Suction Cups
+Tera Type: Dark
+EVs: 248 HP / 252 Atk / 8 SpD
+Adamant Nature
+- Wrap
+- Psycho Cut
+- Topsy-Turvy
+- Destiny Bond
+
+Ting-Lu @ Heavy-Duty Boots
+Ability: Vessel of Ruin
+Tera Type: Dark
+EVs: 252 HP / 252 Atk / 4 SpA
+Brave Nature
+- Ruination
+- Stone Edge
+- Double-Edge
+- Earthquake
+
+Spiritomb @ Covert Cloak
+Ability: Infiltrator
+Tera Type: Ghost
+EVs: 248 HP / 8 Atk / 252 SpD
+Sassy Nature
+- Curse
+- Poltergeist
+- Pain Split
+- Trick Room

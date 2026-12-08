@@ -1,0 +1,55 @@
+Mandibuzz (F) @ Heavy-Duty Boots  
+Ability: Overcoat  
+EVs: 248 HP / 244 Def / 16 Spe  
+Impish Nature  
+- Foul Play  
+- U-turn  
+- Roost  
+- Defog  
+
+Muk-Alola @ Black Sludge  
+Ability: Poison Touch  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Careful Nature  
+- Poison Jab  
+- Knock Off  
+- Rest  
+- Sleep Talk  
+
+Ting-Lu @ Rocky Helmet  
+Ability: Vessel of Ruin  
+EVs: 252 HP / 52 SpD / 204 Spe  
+Careful Nature  
+- Earthquake  
+- Spikes  
+- Stealth Rock  
+- Taunt  
+
+Meowscarada @ Choice Scarf  
+Ability: Protean  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Flower Trick  
+- Knock Off  
+- Play Rough  
+- U-turn  
+
+Hoopa-Unbound @ Choice Specs  
+Ability: Magician  
+EVs: 248 SpA / 8 SpD / 252 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Dark Pulse  
+- Psychic  
+- Thunderbolt  
+- Psyshock  
+
+Darkrai @ Heavy-Duty Boots  
+Ability: Bad Dreams  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Dark Pulse  
+- Ice Beam  
+- Focus Blast

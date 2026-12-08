@@ -1,0 +1,61 @@
+Ogerpon-Hearthflame (F) @ Hearthflame Mask
+Ability: Mold Breaker
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Ivy Cudgel
+- Horn Leech
+- Play Rough
+
+Volcarona @ Heavy-Duty Boots
+Ability: Flame Body
+Tera Type: Bug
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Fiery Dance
+- Bug Buzz
+- Giga Drain
+- Quiver Dance
+
+Ceruledge @ Focus Sash
+Ability: Weak Armor
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Bitter Blade
+- Shadow Sneak
+- Close Combat
+- Swords Dance
+
+Torkoal @ Heat Rock
+Ability: Drought
+Tera Type: Fire
+EVs: 252 HP / 152 Def / 104 SpD
+Bold Nature
+- Stealth Rock
+- Rapid Spin
+- Lava Plume
+- Clear Smog
+
+Cinderace @ Heavy-Duty Boots
+Ability: Libero
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Pyro Ball
+- Sucker Punch
+- High Jump Kick
+- Court Change
+
+Heatran @ Air Balloon
+Ability: Flame Body
+Tera Type: Fire
+EVs: 252 HP / 216 SpD / 40 Spe
+Calm Nature
+IVs: 0 Atk
+- Lava Plume
+- Earth Power
+- Flash Cannon
+- Stealth Rock

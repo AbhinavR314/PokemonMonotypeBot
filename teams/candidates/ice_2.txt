@@ -1,0 +1,58 @@
+Ninetales-Alola @ Heavy-Duty Boots
+Ability: Snow Warning
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Moonblast
+- Aurora Veil
+- Freeze-Dry
+- Encore
+
+Kyurem @ Choice Specs
+Ability: Pressure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Draco Meteor
+- Earth Power
+- Freeze-Dry
+- Ice Beam
+
+Dewgong @ Assault Vest
+Ability: Ice Body
+Tera Type: Water
+EVs: 252 HP / 4 Atk / 252 SpD
+Sassy Nature
+IVs: 0 Spe
+- Flip Turn
+- Knock Off
+- Aqua Jet
+- Liquidation
+
+Mamoswine @ Assault Vest
+Ability: Thick Fat
+EVs: 168 Atk / 236 SpD / 104 Spe
+Careful Nature
+- Earthquake
+- Ice Shard
+- Smack Down
+- Heavy Slam
+
+Avalugg @ Heavy-Duty Boots
+Ability: Ice Body
+EVs: 252 HP / 248 Def / 8 Spe
+Impish Nature
+- Recover
+- Iron Defense
+- Rapid Spin
+- Body Press
+
+Froslass (F) @ Focus Sash
+Ability: Cursed Body
+EVs: 252 Def / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Thunder Wave
+- Spikes
+- Taunt
+- Pain Split

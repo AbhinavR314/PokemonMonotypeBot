@@ -1,0 +1,61 @@
+Ninetales-Alola @ Icy Rock
+Ability: Snow Warning
+Tera Type: Ice
+EVs: 248 HP / 8 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Aurora Veil
+- Freeze-Dry
+- Moonblast
+- Encore
+
+Piloswine @ Eviolite
+Ability: Thick Fat
+Tera Type: Ice
+EVs: 240 HP / 252 SpD / 16 Spe
+Careful Nature
+- Stealth Rock
+- Earthquake
+- Ice Shard
+- Smack Down
+
+Kyurem @ Choice Specs
+Ability: Pressure
+Tera Type: Dragon
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Draco Meteor
+- Ice Beam
+- Freeze-Dry
+- Earth Power
+
+Weavile @ Heavy-Duty Boots
+Ability: Pressure
+Tera Type: Dark
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Knock Off
+- Triple Axel
+- Ice Shard
+
+Avalugg @ Heavy-Duty Boots
+Ability: Ice Body
+Tera Type: Ice
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+- Body Press
+- Avalanche
+- Recover
+- Iron Defense
+
+Sandslash-Alola @ Heavy-Duty Boots
+Ability: Slush Rush
+Tera Type: Ice
+EVs: 40 HP / 252 Atk / 216 Spe
+Adamant Nature
+- Rapid Spin
+- Iron Head
+- Earthquake
+- Knock Off

@@ -1,0 +1,59 @@
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Tera Type: Rock
+EVs: 248 HP / 252 SpD / 8 Spe
+Careful Nature
+- Knock Off
+- Stone Edge
+- Stealth Rock
+- Thunder Wave
+
+Iron Boulder @ Choice Scarf
+Ability: Quark Drive
+Tera Type: Rock
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Mighty Cleave
+- Zen Headbutt
+- Earthquake
+- Close Combat
+
+Terrakion @ Choice Band
+Ability: Justified
+Tera Type: Rock
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Stone Edge
+- Close Combat
+- Earthquake
+- Iron Head
+
+Glimmora @ Air Balloon
+Ability: Toxic Debris
+Tera Type: Rock
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Earth Power
+- Mortal Spin
+- Power Gem
+- Spikes
+
+Garganacl @ Leftovers
+Ability: Purifying Salt
+Tera Type: Rock
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+- Salt Cure
+- Iron Defense
+- Body Press
+- Recover
+
+Ogerpon-Cornerstone (F) @ Cornerstone Mask
+Ability: Sturdy
+Tera Type: Rock
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Ivy Cudgel
+- Horn Leech
+- Low Kick

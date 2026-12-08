@@ -1,0 +1,62 @@
+Muk-Alola @ Black Sludge
+Ability: Poison Touch
+Tera Type: Poison
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+- Knock Off
+- Drain Punch
+- Poison Jab
+- Protect
+
+Sneasler @ Air Balloon
+Ability: Unburden
+Tera Type: Fighting
+EVs: 80 HP / 252 Atk / 176 Spe
+Jolly Nature
+- Swords Dance
+- Close Combat
+- Throat Chop
+- Acrobatics
+
+Slowking-Galar @ Assault Vest
+Ability: Regenerator
+Tera Type: Poison
+EVs: 252 HP / 60 SpA / 196 SpD
+Sassy Nature
+IVs: 0 Atk
+- Future Sight
+- Sludge Bomb
+- Ice Beam
+- Flamethrower
+
+Clodsire @ Black Sludge
+Ability: Unaware
+Tera Type: Poison
+EVs: 252 HP / 232 Def / 24 SpD
+Impish Nature
+- Earthquake
+- Toxic
+- Stealth Rock
+- Recover
+
+Iron Moth @ Choice Specs
+Ability: Quark Drive
+Tera Type: Fire
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Flamethrower
+- Overheat
+- Energy Ball
+- Discharge
+
+Weezing-Galar @ Black Sludge
+Ability: Levitate
+Tera Type: Poison
+EVs: 248 HP / 252 Def / 8 Spe
+Bold Nature
+IVs: 0 Atk
+- Strange Steam
+- Defog
+- Pain Split
+- Will-O-Wisp

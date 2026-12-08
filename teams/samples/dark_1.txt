@@ -1,0 +1,54 @@
+Ting-Lu @ Rocky Helmet  
+Ability: Vessel of Ruin  
+EVs: 252 HP / 232 SpD / 24 Spe  
+Careful Nature  
+- Earthquake  
+- Ruination  
+- Stealth Rock  
+- Whirlwind  
+
+Meowscarada @ Choice Band  
+Ability: Protean  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Knock Off  
+- Triple Axel  
+- Flower Trick  
+- Play Rough  
+
+Mandibuzz (F) @ Heavy-Duty Boots  
+Ability: Overcoat  
+EVs: 248 HP / 252 Def / 8 SpD  
+Relaxed Nature  
+IVs: 20 Spe  
+- Foul Play  
+- U-turn  
+- Roost  
+- Defog  
+
+Hoopa-Unbound @ Assault Vest  
+Ability: Magician  
+EVs: 244 HP / 168 SpD / 96 Spe  
+Gentle Nature  
+- Psyshock  
+- Knock Off  
+- Focus Blast  
+- Thunderbolt  
+
+Samurott-Hisui @ Heavy-Duty Boots  
+Ability: Sharpness  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Ceaseless Edge  
+- Sacred Sword  
+- Sucker Punch  
+- Swords Dance  
+
+Greninja @ Choice Scarf  
+Ability: Protean  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Ice Beam  
+- Extrasensory  
+- Sludge Wave  
+- U-turn

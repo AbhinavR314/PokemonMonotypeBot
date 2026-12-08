@@ -1,0 +1,67 @@
+Thunderbolt (Regieleki) @ Magnet
+Ability: Transistor
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Thunder
+- Volt Switch
+- Rapid Spin
+- Thunder Wave
+
+ZapTastic (Zapdos) @ Heavy-Duty Boots
+Ability: Pressure
+Shiny: Yes
+Tera Type: Electric
+EVs: 16 HP / 240 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Substitute
+- Discharge
+- Hurricane
+- Roost
+
+RoboWasher (Rotom-Wash) @ Leftovers
+Ability: Levitate
+Tera Type: Electric
+EVs: 248 HP / 212 Def / 48 Spe
+Bold Nature
+IVs: 0 Atk
+- Will-O-Wisp
+- Hydro Pump
+- Volt Switch
+- Foul Play
+
+Cheerleader (Oricorio-Pom-Pom) @ Heavy-Duty Boots
+Ability: Dancer
+Shiny: Yes
+Tera Type: Electric
+EVs: 252 HP / 4 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Quiver Dance
+- Revelation Dance
+- Hurricane
+- Roost
+
+Sandy (Sandy Shocks) @ Heavy-Duty Boots
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 48 HP / 208 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Earth Power
+- Volt Switch
+- Stealth Rock
+- Power Gem
+
+Thundur King (Thundurus) @ Heavy-Duty Boots
+Ability: Prankster
+Shiny: Yes
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Thunderbolt
+- Grass Knot
+- Nasty Plot
+- Psychic

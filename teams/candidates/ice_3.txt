@@ -1,0 +1,56 @@
+Ninetales-Alola (F) @ Icy Rock
+Ability: Snow Warning
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Aurora Veil
+- Moonblast
+- Freeze-Dry
+- Encore
+
+Avalugg (F) @ Heavy-Duty Boots
+Ability: Sturdy
+EVs: 252 HP / 4 Atk / 252 Def
+Impish Nature
+- Rapid Spin
+- Body Press
+- Earthquake
+- Recover
+
+Weavile (F) @ Choice Scarf
+Ability: Pressure
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Knock Off
+- Triple Axel
+- Ice Shard
+- Low Kick
+
+Cetitan (F) @ Sitrus Berry
+Ability: Slush Rush
+Shiny: Yes
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Belly Drum
+- Icicle Crash
+- Ice Shard
+- Earthquake
+
+Mamoswine (F) @ Babiri Berry
+Ability: Thick Fat
+EVs: 208 HP / 220 Atk / 64 Def / 16 Spe
+Adamant Nature
+- Earthquake
+- Ice Shard
+- Smack Down
+- Stealth Rock
+
+Kyurem @ Choice Specs
+Ability: Pressure
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 0 Atk
+- Draco Meteor
+- Ice Beam
+- Freeze-Dry
+- Earth Power

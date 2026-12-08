@@ -1,0 +1,60 @@
+Pelipper (M) @ Heavy-Duty Boots  
+Ability: Drizzle  
+Tera Type: Water  
+EVs: 248 HP / 252 Def / 8 SpD  
+Relaxed Nature  
+IVs: 9 Spe  
+- Hurricane  
+- Knock Off  
+- Roost  
+- U-turn  
+
+Swampert (M) @ Leftovers  
+Ability: Torrent  
+Tera Type: Water  
+EVs: 240 HP / 16 Def / 252 SpD  
+Careful Nature  
+- Earthquake  
+- Knock Off  
+- Stealth Rock  
+- Flip Turn  
+
+Barraskewda (M) @ Choice Band  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Liquidation  
+- Close Combat  
+- Psychic Fangs  
+- Flip Turn  
+
+Kingdra (F) @ Choice Specs  
+Ability: Swift Swim  
+Tera Type: Water  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+- Draco Meteor  
+- Surf  
+- Ice Beam  
+- Flip Turn  
+
+Samurott-Hisui (M) @ Heavy-Duty Boots  
+Ability: Sharpness  
+Tera Type: Water  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Ceaseless Edge  
+- Sacred Sword  
+- Sucker Punch  
+- Swords Dance  
+
+Primarina @ Assault Vest  
+Ability: Torrent  
+Tera Type: Water  
+EVs: 80 HP / 252 SpA / 116 SpD / 60 Spe  
+Modest Nature  
+- Moonblast  
+- Surf  
+- Psychic Noise  
+- Flip Turn

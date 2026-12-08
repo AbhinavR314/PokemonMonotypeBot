@@ -1,0 +1,61 @@
+Hippowdon @ Eject Button
+Ability: Sand Stream
+Tera Type: Ground
+EVs: 252 HP / 128 Def / 128 SpD
+Impish Nature
+IVs: 0 Atk
+- Stealth Rock
+- Whirlwind
+- Slack Off
+- Body Press
+
+Excadrill @ Choice Band
+Ability: Sand Rush
+Tera Type: Ground
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Earthquake
+- Iron Head
+- Rock Slide
+- X-Scissor
+
+Mamoswine @ Icicle Plate
+Ability: Thick Fat
+Tera Type: Ice
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Earthquake
+- Ice Shard
+- Icicle Crash
+- Smack Down
+
+Landorus (M) @ Life Orb
+Ability: Sheer Force
+Tera Type: Ground
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Gravity
+- Earth Power
+- Focus Blast
+- Psychic
+
+Clodsire @ Black Sludge
+Ability: Water Absorb
+Tera Type: Poison
+EVs: 252 HP / 160 Def / 96 SpD
+Careful Nature
+- Earthquake
+- Poison Jab
+- Spikes
+- Recover
+
+Garchomp @ Life Orb
+Ability: Rough Skin
+Tera Type: Dragon
+EVs: 4 Atk / 252 SpA / 252 Spe
+Naive Nature
+- Draco Meteor
+- Earthquake
+- Fire Blast
+- Stone Edge

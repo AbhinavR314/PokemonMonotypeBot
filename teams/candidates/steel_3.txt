@@ -1,0 +1,64 @@
+Archaludon @ Heavy-Duty Boots
+Ability: Stamina
+Tera Type: Steel
+EVs: 200 HP / 252 Def / 56 Spe
+Bold Nature
+IVs: 0 Atk
+- Body Press
+- Draco Meteor
+- Thunder Wave
+- Stealth Rock
+
+Gholdengo @ Heavy-Duty Boots
+Ability: Good as Gold
+Tera Type: Steel
+EVs: 252 HP / 152 Def / 104 Spe
+Bold Nature
+IVs: 0 Atk
+- Make It Rain
+- Hex
+- Thunder Wave
+- Recover
+
+Heatran @ Choice Scarf
+Ability: Flash Fire
+Tera Type: Fire
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Power Gem
+- Flash Cannon
+- Overheat
+- Earth Power
+
+Skarmory @ Rocky Helmet
+Ability: Sturdy
+Tera Type: Steel
+EVs: 160 HP / 252 Def / 96 Spe
+Bold Nature
+IVs: 0 Atk
+- Spikes
+- Roost
+- Body Press
+- Whirlwind
+
+Goodra-Hisui @ Heavy-Duty Boots
+Ability: Sap Sipper
+Tera Type: Steel
+EVs: 176 HP / 252 SpD / 80 Spe
+Sassy Nature
+- Ice Beam
+- Knock Off
+- Dragon Tail
+- Life Dew
+
+Jirachi @ Assault Vest
+Ability: Serene Grace
+Tera Type: Steel
+EVs: 192 HP / 252 SpA / 28 Spe
+Modest Nature
+IVs: 0 Atk
+- Thunder
+- Psychic Noise
+- Energy Ball
+- Icy Wind

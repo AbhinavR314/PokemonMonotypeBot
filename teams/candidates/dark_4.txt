@@ -1,0 +1,62 @@
+Sableye @ Heavy-Duty Boots
+Ability: Prankster
+Tera Type: Dark
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+- Will-O-Wisp
+- Encore
+- Knock Off
+- Recover
+
+Ting-Lu @ Leftovers
+Ability: Vessel of Ruin
+Tera Type: Dark
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+- Earthquake
+- Whirlwind
+- Stealth Rock
+- Spikes
+
+Samurott-Hisui @ Heavy-Duty Boots
+Ability: Sharpness
+Tera Type: Water
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Ceaseless Edge
+- Swords Dance
+- Sacred Sword
+- Sucker Punch
+
+Meowscarada @ Choice Scarf
+Ability: Protean
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+IVs: 0 Atk
+- Flower Trick
+- Knock Off
+- Play Rough
+- U-turn
+
+Greninja @ Choice Specs
+Ability: Protean
+Tera Type: Water
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Hydro Pump
+- Sludge Wave
+- Ice Beam
+- Extrasensory
+
+Darkrai @ Heavy-Duty Boots
+Ability: Bad Dreams
+Tera Type: Dark
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Nasty Plot
+- Dark Pulse
+- Ice Beam
+- Hypnosis

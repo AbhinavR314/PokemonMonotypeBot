@@ -1,0 +1,64 @@
+Sandy Shocks @ Choice Scarf
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Earth Power
+- Spikes
+- Power Gem
+- Volt Switch
+
+Rotom-Wash @ Leftovers
+Ability: Levitate
+Tera Type: Electric
+EVs: 252 HP / 220 Def / 36 SpA
+Bold Nature
+IVs: 0 Atk
+- Pain Split
+- Hydro Pump
+- Volt Switch
+- Will-O-Wisp
+
+Zapdos @ Heavy-Duty Boots
+Ability: Static
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Heat Wave
+- Hurricane
+- Discharge
+- Roost
+
+Raging Bolt @ Air Balloon
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 252 HP / 252 SpA / 4 Spe
+Modest Nature
+IVs: 20 Atk
+- Calm Mind
+- Dragon Pulse
+- Thunderbolt
+- Thunderclap
+
+Magnezone @ Assault Vest
+Ability: Analytic
+Tera Type: Electric
+EVs: 112 HP / 136 SpA / 252 SpD / 8 Spe
+Modest Nature
+IVs: 0 Atk
+- Thunderbolt
+- Flash Cannon
+- Mirror Coat
+- Volt Switch
+
+Iron Hands @ Shuca Berry
+Ability: Quark Drive
+Tera Type: Fighting
+EVs: 116 Def / 252 SpD / 140 Spe
+Adamant Nature
+- Swords Dance
+- Drain Punch
+- Earthquake
+- Ice Punch

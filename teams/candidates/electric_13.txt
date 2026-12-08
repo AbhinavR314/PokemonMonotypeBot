@@ -1,0 +1,63 @@
+Sandy Shocks @ Focus Sash
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 48 HP / 208 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Stealth Rock
+- Spikes
+- Volt Switch
+- Earth Power
+
+Regieleki @ Light Clay
+Ability: Transistor
+Tera Type: Electric
+EVs: 152 HP / 104 Def / 252 Spe
+Timid Nature
+- Reflect
+- Light Screen
+- Volt Switch
+- Rapid Spin
+
+Iron Hands @ Shuca Berry
+Ability: Quark Drive
+Tera Type: Fighting
+EVs: 108 Atk / 232 SpD / 168 Spe
+Adamant Nature
+- Swords Dance
+- Drain Punch
+- Thunder Punch
+- Ice Punch
+
+Raging Bolt @ Air Balloon
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 56 HP / 204 SpA / 24 SpD / 224 Spe
+Modest Nature
+IVs: 20 Atk
+- Calm Mind
+- Thunderbolt
+- Draco Meteor
+- Thunderclap
+
+Rotom-Wash @ Leftovers
+Ability: Levitate
+Tera Type: Electric
+EVs: 212 HP / 48 Def / 248 Spe
+Timid Nature
+IVs: 0 Atk
+- Hydro Pump
+- Stored Power
+- Nasty Plot
+- Substitute
+
+Oricorio-Pom-Pom @ Kee Berry
+Ability: Dancer
+Tera Type: Electric
+EVs: 248 HP / 120 Def / 140 Spe
+Timid Nature
+IVs: 0 Atk
+- Quiver Dance
+- Taunt
+- Air Slash
+- Roost

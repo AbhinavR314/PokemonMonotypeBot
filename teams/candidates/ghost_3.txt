@@ -1,0 +1,62 @@
+Flutter Mane @ Heavy-Duty Boots
+Ability: Protosynthesis
+Tera Type: Ghost
+EVs: 12 Def / 244 SpA / 252 Spe
+Timid Nature
+- Moonblast
+- Shadow Ball
+- Energy Ball
+- Thunderbolt
+
+Skeledirge @ Heavy-Duty Boots
+Ability: Unaware
+Tera Type: Fire
+EVs: 248 HP / 252 Def / 8 SpD
+Bold Nature
+IVs: 0 Atk
+- Torch Song
+- Alluring Voice
+- Will-O-Wisp
+- Slack Off
+
+Pecharunt @ Heavy-Duty Boots
+Ability: Poison Puppeteer
+Tera Type: Poison
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Hex
+- Malignant Chain
+- Recover
+- Mean Look
+
+Gholdengo @ Choice Scarf
+Ability: Good as Gold
+Tera Type: Steel
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Make It Rain
+- Shadow Ball
+- Trick
+- Focus Blast
+
+Brambleghast @ Heavy-Duty Boots
+Ability: Wind Rider
+Tera Type: Grass
+EVs: 252 HP / 240 Def / 16 Spe
+Impish Nature
+- Power Whip
+- Rapid Spin
+- Strength Sap
+- Spikes
+
+Spectrier @ Leftovers
+Ability: Grim Neigh
+Tera Type: Ghost
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Nasty Plot
+- Substitute
+- Shadow Ball
+- Draining Kiss

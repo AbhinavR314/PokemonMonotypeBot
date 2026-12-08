@@ -1,0 +1,59 @@
+Iron Valiant @ Choice Scarf
+Ability: Quark Drive
+Tera Type: Fairy
+EVs: 4 Atk / 252 SpA / 252 Spe
+Naive Nature
+- Moonblast
+- Close Combat
+- Thunderbolt
+- Knock Off
+
+Sneasler @ Air Balloon
+Ability: Unburden
+Tera Type: Fighting
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Close Combat
+- Dire Claw
+- Throat Chop
+
+Scrafty @ Leftovers
+Ability: Shed Skin
+Tera Type: Dark
+EVs: 232 HP / 252 SpD / 24 Spe
+Careful Nature
+- Bulk Up
+- Drain Punch
+- Knock Off
+- Rest
+
+Iron Hands @ Assault Vest
+Ability: Quark Drive
+Tera Type: Fighting
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+- Close Combat
+- Volt Switch
+- Heavy Slam
+- Ice Punch
+
+Great Tusk @ Rocky Helmet
+Ability: Protosynthesis
+Tera Type: Ground
+EVs: 96 HP / 252 Def / 160 Spe
+Impish Nature
+- Headlong Rush
+- Knock Off
+- Rapid Spin
+- Stealth Rock
+
+Urshifu-Rapid-Strike @ Punching Glove
+Ability: Unseen Fist
+Tera Type: Fighting
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Surging Strikes
+- Ice Punch
+- Aqua Jet

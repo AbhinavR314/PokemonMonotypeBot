@@ -1,0 +1,62 @@
+Indeedee (M) @ Terrain Extender
+Ability: Psychic Surge
+Tera Type: Psychic
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Expanding Force
+- Dazzling Gleam
+- Shadow Ball
+- Healing Wish
+
+Slowbro @ Eject Button
+Ability: Regenerator
+Tera Type: Water
+EVs: 248 HP / 252 Def / 8 SpD
+Bold Nature
+IVs: 0 Atk
+- Body Press
+- Scald
+- Thunder Wave
+- Slack Off
+
+Deoxys-Speed @ Life Orb
+Ability: Pressure
+Tera Type: Psychic
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Nasty Plot
+- Expanding Force
+- Thunderbolt
+- Focus Blast
+
+Hoopa-Unbound @ Choice Band
+Ability: Magician
+Tera Type: Psychic
+EVs: 248 Atk / 8 SpD / 252 Spe
+Adamant Nature
+- Hyperspace Fury
+- Zen Headbutt
+- Drain Punch
+- Trick
+
+Latios (M) @ Choice Specs
+Ability: Levitate
+Tera Type: Dragon
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Luster Purge
+- Draco Meteor
+- Thunderbolt
+- Flip Turn
+
+Iron Boulder @ Choice Scarf
+Ability: Quark Drive
+Tera Type: Rock
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Mighty Cleave
+- Zen Headbutt
+- Close Combat
+- Earthquake

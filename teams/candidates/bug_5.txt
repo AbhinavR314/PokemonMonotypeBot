@@ -1,0 +1,62 @@
+Volcarona @ Heavy-Duty Boots
+Ability: Flame Body
+Tera Type: Bug
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Quiver Dance
+- Bug Buzz
+- Psychic
+- Flamethrower
+
+Frosmoth @ Heavy-Duty Boots
+Ability: Ice Scales
+Tera Type: Ice
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 0 Atk
+- Substitute
+- Quiver Dance
+- Giga Drain
+- Ice Beam
+
+Scizor @ Choice Band
+Ability: Technician
+Tera Type: Bug
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Bullet Punch
+- U-turn
+- Close Combat
+- Knock Off
+
+Araquanid @ Heavy-Duty Boots
+Ability: Water Bubble
+Tera Type: Water
+EVs: 248 HP / 252 Def / 8 SpD
+Impish Nature
+- Liquidation
+- Infestation
+- Sticky Web
+- Mirror Coat
+
+Kleavor @ Choice Scarf
+Ability: Sharpness
+Tera Type: Bug
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Stone Axe
+- Night Slash
+- U-turn
+- Close Combat
+
+Forretress @ Rocky Helmet
+Ability: Sturdy
+Tera Type: Bug
+EVs: 252 HP / 252 Def / 4 SpD
+Relaxed Nature
+IVs: 0 Spe
+- Spikes
+- Rapid Spin
+- Gyro Ball
+- Volt Switch

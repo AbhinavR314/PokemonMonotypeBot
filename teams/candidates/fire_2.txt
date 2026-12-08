@@ -1,0 +1,60 @@
+Ceruledge @ Focus Sash
+Ability: Weak Armor
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Poltergeist
+- Bitter Blade
+- Shadow Sneak
+
+Volcanion @ Heavy-Duty Boots
+Ability: Water Absorb
+Tera Type: Fire
+EVs: 160 HP / 252 SpA / 96 Spe
+Modest Nature
+- Steam Eruption
+- Sludge Bomb
+- Earth Power
+- Flamethrower
+
+Ogerpon-Hearthflame (F) @ Hearthflame Mask
+Ability: Mold Breaker
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Ivy Cudgel
+- Horn Leech
+- Superpower
+
+Volcarona @ Heavy-Duty Boots
+Ability: Flame Body
+Tera Type: Bug
+EVs: 212 HP / 252 Def / 44 Spe
+Timid Nature
+IVs: 0 Atk
+- Quiver Dance
+- Fiery Dance
+- Psychic
+- Morning Sun
+
+Heatran @ Air Balloon
+Ability: Flash Fire
+Tera Type: Fire
+EVs: 252 HP / 212 SpD / 44 Spe
+Sassy Nature
+- Lava Plume
+- Earth Power
+- Stealth Rock
+- Heavy Slam
+
+Cinderace @ Heavy-Duty Boots
+Ability: Libero
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Pyro Ball
+- High Jump Kick
+- Court Change
+- Sucker Punch

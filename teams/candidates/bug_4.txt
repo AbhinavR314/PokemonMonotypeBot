@@ -1,0 +1,59 @@
+Araquanid @ Heavy-Duty Boots
+Ability: Water Bubble
+EVs: 248 HP / 252 Def / 8 SpD
+Impish Nature
+- Liquidation
+- Infestation
+- Sticky Web
+- Mirror Coat
+
+Kleavor @ Choice Scarf
+Ability: Sharpness
+Tera Type: Bug
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Stone Axe
+- Night Slash
+- U-turn
+- Close Combat
+
+Forretress @ Rocky Helmet
+Ability: Sturdy
+EVs: 252 HP / 252 Def / 4 SpD
+Relaxed Nature
+IVs: 0 Spe
+- Spikes
+- Rapid Spin
+- Gyro Ball
+- Volt Switch
+
+Volcarona @ Heavy-Duty Boots
+Ability: Flame Body
+Tera Type: Bug
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Quiver Dance
+- Fire Blast
+- Morning Sun
+- Psychic
+
+Scizor @ Metal Coat
+Ability: Technician
+Tera Type: Bug
+EVs: 56 HP / 252 Atk / 200 Spe
+Adamant Nature
+- Swords Dance
+- Bullet Punch
+- Close Combat
+- Knock Off
+
+Slither Wing @ Assault Vest
+Ability: Protosynthesis
+Tera Type: Bug
+EVs: 216 Atk / 68 SpD / 224 Spe
+Jolly Nature
+- First Impression
+- Close Combat
+- Earthquake
+- Flare Blitz

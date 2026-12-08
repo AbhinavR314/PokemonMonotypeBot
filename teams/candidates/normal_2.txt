@@ -1,0 +1,62 @@
+Terapagos-Terastal @ Heavy-Duty Boots
+Ability: Tera Shell
+Tera Type: Stellar
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+- Tera Starstorm
+- Ice Beam
+- Flamethrower
+- Rapid Spin
+
+Zoroark-Hisui @ Choice Specs
+Ability: Illusion
+Tera Type: Normal
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Shadow Ball
+- Focus Blast
+- Psychic
+- Trick
+
+Ditto @ Choice Scarf
+Ability: Imposter
+Shiny: Yes
+Tera Type: Normal
+EVs: 248 HP / 252 Def / 8 SpD
+Impish Nature
+IVs: 30 Atk
+- Transform
+
+Blissey @ Heavy-Duty Boots
+Ability: Natural Cure
+Shiny: Yes
+Tera Type: Ghost
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Soft-Boiled
+- Stealth Rock
+- Thunder Wave
+
+Porygon-Z @ Life Orb
+Ability: Adaptability
+Tera Type: Ghost
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Tera Blast
+- Ice Beam
+- Thunderbolt
+- Nasty Plot
+
+Maushold-Four @ Wide Lens
+Ability: Technician
+Tera Type: Normal
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Population Bomb
+- Bite
+- Encore
+- Tidy Up

@@ -1,0 +1,62 @@
+Regieleki @ Light Clay
+Ability: Transistor
+Tera Type: Electric
+EVs: 152 HP / 104 Def / 252 Spe
+Timid Nature
+- Reflect
+- Light Screen
+- Volt Switch
+- Rapid Spin
+
+Pawmot @ Leppa Berry
+Ability: Iron Fist
+Tera Type: Electric
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Revival Blessing
+- Close Combat
+- Ice Punch
+- Double Shock
+
+Iron Hands @ Shuca Berry
+Ability: Quark Drive
+Tera Type: Fighting
+EVs: 164 Atk / 176 SpD / 168 Spe
+Adamant Nature
+- Drain Punch
+- Supercell Slam
+- Ice Punch
+- Swords Dance
+
+Raging Bolt @ Dragon Fang
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 56 HP / 204 SpA / 24 SpD / 224 Spe
+Modest Nature
+IVs: 20 Atk
+- Calm Mind
+- Draco Meteor
+- Thunderbolt
+- Thunderclap
+
+Oricorio-Pom-Pom @ Kee Berry
+Ability: Dancer
+Tera Type: Electric
+EVs: 248 HP / 120 Def / 140 Spe
+Timid Nature
+IVs: 0 Atk
+- Taunt
+- Air Slash
+- Roost
+- Quiver Dance
+
+Rotom-Wash @ Leftovers
+Ability: Levitate
+Tera Type: Electric
+EVs: 212 HP / 48 Def / 248 Spe
+Timid Nature
+IVs: 0 Atk
+- Hydro Pump
+- Stored Power
+- Nasty Plot
+- Substitute

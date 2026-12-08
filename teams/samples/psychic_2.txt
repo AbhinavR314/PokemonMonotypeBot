@@ -1,0 +1,63 @@
+Iron Crown @ Weakness Policy  
+Ability: Quark Drive  
+Tera Type: Steel  
+EVs: 80 HP / 4 Def / 172 SpA / 252 Spe  
+Timid Nature  
+IVs: 20 Atk  
+- Tachyon Cutter  
+- Stored Power  
+- Calm Mind  
+- Agility  
+
+Iron Boulder @ Choice Scarf  
+Ability: Quark Drive  
+Tera Type: Rock  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Mighty Cleave  
+- Close Combat  
+- Earthquake  
+- Megahorn  
+
+Deoxys-Speed @ Light Clay  
+Ability: Pressure  
+Tera Type: Psychic  
+EVs: 248 HP / 4 Def / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Reflect  
+- Light Screen  
+- Stealth Rock  
+- Taunt  
+
+Gallade (M) @ Assault Vest  
+Ability: Sharpness  
+Tera Type: Psychic  
+EVs: 248 HP / 48 Atk / 108 SpD / 104 Spe  
+Adamant Nature  
+- Psycho Cut  
+- Sacred Sword  
+- Night Slash  
+- Shadow Sneak  
+
+Hoopa-Unbound @ Leftovers  
+Ability: Magician  
+Tera Type: Psychic  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Dark Pulse  
+- Thunderbolt  
+- Nasty Plot  
+- Substitute  
+
+Hatterene (F) @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Psychic  
+EVs: 248 HP / 200 Def / 60 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Psyshock  
+- Draining Kiss  
+- Mystical Fire  
+- Calm Mind

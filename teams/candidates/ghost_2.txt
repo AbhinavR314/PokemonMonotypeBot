@@ -1,0 +1,62 @@
+Flutter Mane @ Choice Specs
+Ability: Protosynthesis
+Tera Type: Ghost
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Moonblast
+- Shadow Ball
+- Thunderbolt
+- Psyshock
+
+Spectrier @ Leftovers
+Ability: Grim Neigh
+Tera Type: Ghost
+EVs: 40 HP / 124 Def / 144 SpA / 200 Spe
+Timid Nature
+IVs: 0 Atk
+- Calm Mind
+- Substitute
+- Will-O-Wisp
+- Hex
+
+Gholdengo @ Air Balloon
+Ability: Good as Gold
+Tera Type: Steel
+EVs: 252 HP / 152 Def / 104 Spe
+Bold Nature
+IVs: 0 Atk
+- Nasty Plot
+- Make It Rain
+- Shadow Ball
+- Recover
+
+Froslass (F) @ Focus Sash
+Ability: Cursed Body
+Tera Type: Ice
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Spikes
+- Taunt
+- Destiny Bond
+- Ice Beam
+
+Dragapult @ Leftovers
+Ability: Infiltrator
+Tera Type: Dragon
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Dragon Dance
+- Dragon Darts
+- Phantom Force
+- Substitute
+
+Ceruledge @ Focus Sash
+Ability: Weak Armor
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Poltergeist
+- Bitter Blade
+- Shadow Sneak
+- Swords Dance

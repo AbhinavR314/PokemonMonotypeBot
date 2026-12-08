@@ -1,0 +1,60 @@
+Pelipper @ Heavy-Duty Boots
+Ability: Drizzle
+Tera Type: Water
+EVs: 248 HP / 252 Def / 8 SpA
+Bold Nature
+- Hurricane
+- Roost
+- U-turn
+- Knock Off
+
+Tentacruel @ Black Sludge
+Ability: Rain Dish
+Tera Type: Water
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+- Rapid Spin
+- Knock Off
+- Poison Jab
+- Flip Turn
+
+Greninja @ Choice Specs
+Ability: Protean
+Tera Type: Water
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Dark Pulse
+- Ice Beam
+- Extrasensory
+- Sludge Wave
+
+Swampert @ Heavy-Duty Boots
+Ability: Torrent
+Tera Type: Water
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+IVs: 29 Spe
+- Earthquake
+- Flip Turn
+- Stealth Rock
+- Knock Off
+
+Barraskewda @ Choice Band
+Ability: Swift Swim
+Tera Type: Water
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Liquidation
+- Flip Turn
+- Close Combat
+- Psychic Fangs
+
+Urshifu-Rapid-Strike @ Choice Scarf
+Ability: Unseen Fist
+Tera Type: Fighting
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Close Combat
+- Surging Strikes
+- U-turn
+- Ice Spinner

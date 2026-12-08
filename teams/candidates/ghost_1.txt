@@ -1,0 +1,62 @@
+Dragapult @ Leftovers
+Ability: Infiltrator
+Tera Type: Dragon
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Dragon Dance
+- Dragon Darts
+- Phantom Force
+- Substitute
+
+Flutter Mane @ Choice Specs
+Ability: Protosynthesis
+Tera Type: Ghost
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Moonblast
+- Shadow Ball
+- Thunderbolt
+- Energy Ball
+
+Ceruledge @ Focus Sash
+Ability: Weak Armor
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Bitter Blade
+- Close Combat
+- Destiny Bond
+- Swords Dance
+
+Sableye @ Light Clay
+Ability: Prankster
+Tera Type: Dark
+EVs: 4 HP / 252 Def / 252 SpD
+Calm Nature
+IVs: 0 Atk
+- Reflect
+- Light Screen
+- Will-O-Wisp
+- Thunder Wave
+
+Mimikyu @ Life Orb
+Ability: Disguise
+Tera Type: Ghost
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Play Rough
+- Drain Punch
+- Shadow Sneak
+
+Pecharunt @ Black Sludge
+Ability: Poison Puppeteer
+Tera Type: Poison
+EVs: 248 HP / 252 Def / 8 SpD
+Bold Nature
+IVs: 0 Atk
+- Nasty Plot
+- Malignant Chain
+- Hex
+- Recover

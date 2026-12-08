@@ -1,0 +1,60 @@
+Flutter Mane @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Shadow Ball  
+- Power Gem  
+- Thunderbolt  
+
+Iron Valiant @ Life Orb  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 252 Atk / 4 SpA / 252 Spe  
+Naive Nature  
+- Close Combat  
+- Ice Punch  
+- Knock Off  
+- Thunderbolt  
+
+Tinkaton (F) @ Air Balloon  
+Ability: Pickpocket  
+EVs: 252 HP / 24 SpD / 232 Spe  
+Jolly Nature  
+- Stealth Rock  
+- Gigaton Hammer  
+- Encore  
+- Thunder Wave  
+
+Klefki @ Light Clay  
+Ability: Prankster  
+Tera Type: Steel  
+EVs: 252 HP / 200 Def / 56 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Reflect  
+- Light Screen  
+- Spikes  
+- Foul Play  
+
+Enamorus (F) @ Choice Scarf  
+Ability: Contrary  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Superpower  
+- Earth Power  
+- Healing Wish  
+
+Primarina @ Leftovers  
+Ability: Torrent  
+Tera Type: Water  
+EVs: 252 HP / 196 Def / 60 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Psychic Noise  
+- Surf  
+- Draining Kiss

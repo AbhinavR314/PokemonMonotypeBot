@@ -1,0 +1,56 @@
+Flutter Mane @ Choice Specs
+Ability: Protosynthesis
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Moonblast
+- Shadow Ball
+- Thunderbolt
+- Psyshock
+
+Iron Valiant @ Expert Belt
+Ability: Quark Drive
+EVs: 4 Atk / 252 SpA / 252 Spe
+Naive Nature
+- Moonblast
+- Close Combat
+- Thunderbolt
+- Ice Punch
+
+Azumarill @ Sitrus Berry
+Ability: Huge Power
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+- Play Rough
+- Belly Drum
+- Aqua Jet
+- Knock Off
+
+Fezandipiti (M) @ Heavy-Duty Boots
+Ability: Toxic Chain
+EVs: 252 HP / 80 Atk / 16 Def / 160 SpD
+Careful Nature
+IVs: 16 Spe
+- U-turn
+- Beat Up
+- Gunk Shot
+- Roost
+
+Klefki @ Light Clay
+Ability: Prankster
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Reflect
+- Light Screen
+- Spikes
+- Foul Play
+
+Hatterene @ Leftovers
+Ability: Magic Bounce
+EVs: 252 HP / 204 Def / 52 Spe
+Bold Nature
+- Calm Mind
+- Psyshock
+- Draining Kiss
+- Mystical Fire

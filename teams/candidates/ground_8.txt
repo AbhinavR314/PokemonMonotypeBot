@@ -1,0 +1,64 @@
+Quagsire @ Leftovers
+Ability: Unaware
+Tera Type: Water
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+IVs: 0 Atk
+- Earthquake
+- Stealth Rock
+- Toxic
+- Recover
+
+Clodsire @ Black Sludge
+Ability: Water Absorb
+Tera Type: Poison
+EVs: 252 HP / 160 Def / 96 SpD
+Careful Nature
+IVs: 0 Atk
+- Earthquake
+- Haze
+- Poison Jab
+- Recover
+
+Landorus (M) @ Life Orb
+Ability: Sheer Force
+Tera Type: Ground
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Earth Power
+- Focus Blast
+- Sludge Wave
+- Nasty Plot
+
+Mamoswine @ Choice Band
+Ability: Thick Fat
+Tera Type: Ice
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+IVs: 0 Atk
+- Earthquake
+- Icicle Crash
+- Ice Shard
+- Knock Off
+
+Great Tusk @ Choice Scarf
+Ability: Protosynthesis
+Tera Type: Ground
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Headlong Rush
+- Close Combat
+- Ice Spinner
+- Knock Off
+
+Sandy Shocks @ Heavy-Duty Boots
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Gravity
+- Earth Power
+- Thunderbolt
+- Volt Switch

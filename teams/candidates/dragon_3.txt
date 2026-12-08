@@ -1,0 +1,63 @@
+With her tongue.. (Archaludon) (F) @ Leftovers
+Ability: Stamina
+Tera Type: Steel
+EVs: 204 HP / 252 Def / 52 Spe
+Bold Nature
+IVs: 0 Atk
+- Stealth Rock
+- Body Press
+- Flash Cannon
+- Thunder Wave
+
+She said.. (Dragapult) (F) @ Choice Scarf
+Ability: Infiltrator
+Tera Type: Dragon
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+- Shadow Ball
+- Draco Meteor
+- U-turn
+- Flamethrower
+
+Death.. (Dragonite) @ Heavy-Duty Boots
+Ability: Multiscale
+Tera Type: Dragon
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Outrage
+- Earthquake
+- Extreme Speed
+- Dragon Dance
+
+Or.. (Goodra-Hisui) (F) @ Leftovers
+Ability: Gooey
+Tera Type: Steel
+EVs: 248 HP / 64 Def / 176 SpD / 20 Spe
+Careful Nature
+- Protect
+- Heavy Slam
+- Dragon Tail
+- Knock Off
+
+Love.. (Kyurem) @ Choice Specs
+Ability: Pressure
+Tera Type: Dragon
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Freeze-Dry
+- Ice Beam
+- Draco Meteor
+- Earth Power
+
+Tonight.. (Latias) @ Choice Scarf
+Ability: Levitate
+Shiny: Yes
+Tera Type: Dragon
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Psychic
+- Alluring Voice
+- Healing Wish
+- Trick

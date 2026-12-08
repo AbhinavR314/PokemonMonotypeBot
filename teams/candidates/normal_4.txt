@@ -1,0 +1,62 @@
+Smeargle @ Focus Sash
+Ability: Own Tempo
+Tera Type: Normal
+EVs: 252 HP / 4 SpD / 252 Spe
+Jolly Nature
+- Sticky Web
+- Stone Axe
+- Burning Bulwark
+- Nuzzle
+
+Ursaluna @ Flame Orb
+Ability: Guts
+Tera Type: Ground
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Trailblaze
+- Facade
+- Earthquake
+- Swords Dance
+
+Zoroark-Hisui @ Leftovers
+Ability: Illusion
+Tera Type: Normal
+EVs: 252 HP / 4 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Hex
+- Knock Off
+- Will-O-Wisp
+- Substitute
+
+Terapagos-Terastal @ Heavy-Duty Boots
+Ability: Tera Shell
+Tera Type: Stellar
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Rapid Spin
+- Toxic
+- Ice Beam
+- Flamethrower
+
+Porygon2 @ Eviolite
+Ability: Trace
+Tera Type: Normal
+EVs: 252 HP / 192 Def / 64 Spe
+Bold Nature
+IVs: 0 Atk
+- Substitute
+- Discharge
+- Ice Beam
+- Recover
+
+Indeedee (M) @ Choice Scarf
+Ability: Psychic Surge
+Tera Type: Psychic
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Expanding Force
+- Dazzling Gleam
+- Trick
+- Healing Wish

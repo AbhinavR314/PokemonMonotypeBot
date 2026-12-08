@@ -1,0 +1,61 @@
+Amoonguss @ Rocky Helmet
+Ability: Regenerator
+Tera Type: Grass
+EVs: 252 HP / 84 Def / 172 SpD
+Calm Nature
+IVs: 0 Atk
+- Spore
+- Sludge Bomb
+- Foul Play
+- Synthesis
+
+Brambleghast @ Heavy-Duty Boots
+Ability: Wind Rider
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Spikes
+- Poltergeist
+- Shadow Sneak
+- Rapid Spin
+
+Lilligant-Hisui (F) @ Wide Lens
+Ability: Hustle
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Victory Dance
+- Close Combat
+- Ice Spinner
+- Sleep Powder
+
+Meowscarada @ Choice Scarf
+Ability: Protean
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Knock Off
+- Triple Axel
+- Play Rough
+- U-turn
+
+Ogerpon-Hearthflame (F) @ Hearthflame Mask
+Ability: Mold Breaker
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Ivy Cudgel
+- Power Whip
+- Rock Tomb
+
+Sinistcha @ Leftovers
+Ability: Heatproof
+Tera Type: Grass
+EVs: 252 HP / 156 Def / 100 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Matcha Gotcha
+- Shadow Ball
+- Substitute

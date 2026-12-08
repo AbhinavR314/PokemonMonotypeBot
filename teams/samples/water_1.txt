@@ -1,0 +1,54 @@
+Keldeo-Resolute @ Heavy-Duty Boots  
+Ability: Justified  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Calm Mind  
+- Secret Sword  
+- Surf  
+- Vacuum Wave  
+
+Greninja @ Choice Scarf  
+Ability: Protean  
+EVs: 4 Atk / 252 SpA / 252 Spe  
+Naive Nature  
+- Ice Beam  
+- Dark Pulse  
+- Sludge Wave  
+- U-turn  
+
+Toxapex @ Heavy-Duty Boots  
+Ability: Regenerator  
+EVs: 248 HP / 252 Def / 8 SpD  
+Impish Nature  
+- Poison Jab  
+- Recover  
+- Haze  
+- Toxic  
+
+Swampert @ Heavy-Duty Boots  
+Ability: Torrent  
+EVs: 252 HP / 24 Atk / 232 SpD  
+Careful Nature  
+- Earthquake  
+- Flip Turn  
+- Stealth Rock  
+- Knock Off  
+
+Ogerpon-Wellspring (F) @ Wellspring Mask  
+Ability: Water Absorb  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Ivy Cudgel  
+- Horn Leech  
+- Play Rough  
+
+Samurott-Hisui @ Heavy-Duty Boots  
+Ability: Sharpness  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Ceaseless Edge  
+- Sacred Sword  
+- Sucker Punch  
+- Swords Dance

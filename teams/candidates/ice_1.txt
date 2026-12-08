@@ -1,0 +1,61 @@
+Sandslash-Alola @ Heavy-Duty Boots
+Ability: Slush Rush
+Tera Type: Ice
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Rapid Spin
+- Iron Head
+- Earthquake
+- Knock Off
+
+Weavile @ Wide Lens
+Ability: Pressure
+Tera Type: Dark
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Knock Off
+- Triple Axel
+- Ice Shard
+
+Ninetales-Alola @ Icy Rock
+Ability: Snow Warning
+Tera Type: Ice
+EVs: 252 HP / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Aurora Veil
+- Freeze-Dry
+- Moonblast
+- Encore
+
+Mamoswine @ Leftovers
+Ability: Thick Fat
+Tera Type: Ice
+EVs: 208 HP / 220 Atk / 64 Def / 16 Spe
+Adamant Nature
+- Earthquake
+- Ice Shard
+- Smack Down
+- Stealth Rock
+
+Cloyster @ White Herb
+Ability: Skill Link
+Tera Type: Water
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Shell Smash
+- Icicle Spear
+- Rock Blast
+- Ice Shard
+
+Kyurem @ Choice Specs
+Ability: Pressure
+Tera Type: Dragon
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Draco Meteor
+- Ice Beam
+- Freeze-Dry
+- Earth Power

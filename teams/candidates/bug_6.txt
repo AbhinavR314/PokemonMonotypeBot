@@ -1,0 +1,61 @@
+Lokix @ Black Glasses
+Ability: Tinted Lens
+Tera Type: Bug
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Swords Dance
+- Knock Off
+- Leech Life
+- Sucker Punch
+
+Volcarona @ Heavy-Duty Boots
+Ability: Flame Body
+Tera Type: Bug
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Quiver Dance
+- Fire Blast
+- Psychic
+- Giga Drain
+
+Kleavor @ Choice Scarf
+Ability: Sharpness
+Tera Type: Bug
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Stone Axe
+- Close Combat
+- Night Slash
+- U-turn
+
+Scizor @ Choice Band
+Ability: Technician
+Tera Type: Bug
+EVs: 32 HP / 252 Atk / 224 Spe
+Adamant Nature
+- Bullet Punch
+- Close Combat
+- U-turn
+- Knock Off
+
+Forretress @ Rocky Helmet
+Ability: Sturdy
+Tera Type: Bug
+EVs: 252 HP / 4 Atk / 252 Def
+Relaxed Nature
+- Rapid Spin
+- Spikes
+- Volt Switch
+- Body Press
+
+Ribombee @ Choice Specs
+Ability: Shield Dust
+Tera Type: Bug
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Trick
+- Moonblast
+- Psychic Noise
+- Sticky Web

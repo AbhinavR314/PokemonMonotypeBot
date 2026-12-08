@@ -1,0 +1,62 @@
+Sableye @ Rocky Helmet
+Ability: Prankster
+Tera Type: Dark
+EVs: 248 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Recover
+- Night Shade
+- Will-O-Wisp
+- Encore
+
+Mandibuzz (F) @ Heavy-Duty Boots
+Ability: Overcoat
+Tera Type: Dark
+EVs: 248 HP / 244 SpD / 16 Spe
+Careful Nature
+- Brave Bird
+- U-turn
+- Defog
+- Roost
+
+Muk-Alola @ Black Sludge
+Ability: Poison Touch
+Tera Type: Poison
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+- Protect
+- Knock Off
+- Drain Punch
+- Poison Jab
+
+Roaring Moon @ Choice Scarf
+Ability: Protosynthesis
+Tera Type: Dragon
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- U-turn
+- Outrage
+- Knock Off
+- Iron Head
+
+Greninja @ Choice Specs
+Ability: Protean
+Tera Type: Water
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Hydro Pump
+- Sludge Wave
+- Ice Beam
+- Extrasensory
+
+Hoopa-Unbound @ Choice Specs
+Ability: Magician
+Tera Type: Psychic
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Dark Pulse
+- Psychic
+- Thunderbolt
+- Focus Blast

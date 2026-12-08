@@ -1,0 +1,57 @@
+Archaludon @ Leftovers  
+Ability: Stamina  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Draco Meteor  
+- Body Press  
+- Thunder Wave  
+- Stealth Rock  
+
+Gholdengo @ Choice Scarf  
+Ability: Good as Gold  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Make It Rain  
+- Shadow Ball  
+- Thunderbolt  
+- Trick  
+
+Heatran @ Leftovers  
+Ability: Flash Fire  
+EVs: 248 HP / 24 Def / 228 SpD / 8 Spe  
+Calm Nature  
+IVs: 0 Atk  
+- Magma Storm  
+- Earth Power  
+- Power Gem  
+- Protect  
+
+Iron Treads @ Air Balloon  
+Ability: Quark Drive  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Ice Spinner  
+- Volt Switch  
+- Rapid Spin  
+
+Skarmory @ Rocky Helmet  
+Ability: Sturdy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Body Press  
+- Spikes  
+- Whirlwind  
+- Roost  
+
+Scizor @ Choice Band  
+Ability: Technician  
+EVs: 120 HP / 252 Atk / 136 Spe  
+Adamant Nature  
+- Bullet Punch  
+- Close Combat  
+- Knock Off  
+- U-turn

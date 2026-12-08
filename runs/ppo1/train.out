@@ -1,0 +1,114 @@
+  eval @ 0: 69.0% vs random over 100 games (greedy)
+update   1  win 0.38  steps  2959  entropy 1.735  ev +0.00  kl 0.0030  clip 0.02  22s
+update   2  win 0.60  steps  2515  entropy 1.739  ev +0.00  kl 0.0037  clip 0.05  28s
+update   3  win 0.35  steps  2240  entropy 1.727  ev -0.02  kl 0.0067  clip 0.09  34s
+update   4  win 0.57  steps  2651  entropy 1.703  ev +0.07  kl 0.0084  clip 0.12  45s
+update   5  win 0.70  steps  2208  entropy 1.682  ev +0.27  kl 0.0072  clip 0.11  54s
+update   6  win 0.85  steps  2195  entropy 1.635  ev +0.40  kl 0.0084  clip 0.13  62s
+update   7  win 0.70  steps  2090  entropy 1.588  ev +0.46  kl 0.0083  clip 0.11  68s
+update   8  win 0.80  steps  1884  entropy 1.526  ev +0.59  kl 0.0043  clip 0.03  74s
+update   9  win 0.82  steps  1781  entropy 1.511  ev +0.57  kl 0.0085  clip 0.12  79s
+update  10  win 0.75  steps  2150  entropy 1.434  ev +0.58  kl 0.0058  clip 0.06  85s
+  eval @ 10: 95.0% vs random over 100 games (greedy)
+update  11  win 0.95  steps  1599  entropy 1.475  ev +0.55  kl 0.0077  clip 0.11  97s
+update  12  win 0.90  steps  1597  entropy 1.472  ev +0.21  kl 0.0050  clip 0.05  101s
+update  13  win 0.85  steps  1895  entropy 1.454  ev +0.40  kl 0.0061  clip 0.09  106s
+update  14  win 0.85  steps  1719  entropy 1.431  ev +0.35  kl 0.0061  clip 0.08  111s
+update  15  win 0.82  steps  1602  entropy 1.363  ev +0.65  kl 0.0090  clip 0.11  116s
+update  16  win 0.90  steps  1795  entropy 1.277  ev +0.70  kl 0.0049  clip 0.06  122s
+update  17  win 0.88  steps  1476  entropy 1.240  ev +0.69  kl 0.0074  clip 0.08  128s
+update  18  win 1.00  steps  1410  entropy 1.213  ev +0.28  kl 0.0075  clip 0.09  134s
+update  19  win 0.93  steps  1343  entropy 1.239  ev +0.15  kl 0.0050  clip 0.06  141s
+update  20  win 0.97  steps  1177  entropy 1.248  ev +0.19  kl 0.0080  clip 0.10  148s
+  eval @ 20: 98.0% vs random over 100 games (greedy)
+update  21  win 0.95  steps  1222  entropy 1.152  ev +0.29  kl 0.0046  clip 0.07  162s
+update  22  win 0.97  steps  1163  entropy 1.225  ev +0.30  kl 0.0073  clip 0.11  167s
+update  23  win 0.97  steps  1156  entropy 1.146  ev +0.35  kl 0.0070  clip 0.10  172s
+update  24  win 0.93  steps  1223  entropy 1.103  ev +0.14  kl 0.0077  clip 0.11  175s
+update  25  win 0.97  steps  1047  entropy 1.067  ev +0.04  kl 0.0060  clip 0.09  178s
+update  26  win 0.93  steps  1315  entropy 1.043  ev +0.48  kl 0.0056  clip 0.06  181s
+update  27  win 0.97  steps  1098  entropy 0.991  ev +0.32  kl 0.0055  clip 0.08  184s
+update  28  win 1.00  steps  1093  entropy 1.016  ev -0.50  kl 0.0035  clip 0.05  187s
+update  29  win 0.97  steps  1166  entropy 0.995  ev +0.59  kl 0.0039  clip 0.06  191s
+update  30  win 0.95  steps  1099  entropy 0.912  ev +0.50  kl 0.0048  clip 0.07  194s
+  eval @ 30: 98.0% vs random over 100 games (greedy)
+update  31  win 0.97  steps   895  entropy 0.848  ev +0.43  kl 0.0050  clip 0.06  203s
+update  32  win 0.97  steps   943  entropy 0.872  ev -0.02  kl 0.0019  clip 0.02  207s
+update  33  win 1.00  steps  1055  entropy 0.827  ev -0.65  kl 0.0049  clip 0.08  210s
+update  34  win 0.97  steps  1139  entropy 0.796  ev +0.21  kl 0.0062  clip 0.08  213s
+update  35  win 0.97  steps   861  entropy 0.784  ev +0.53  kl 0.0041  clip 0.06  216s
+update  36  win 0.97  steps   857  entropy 0.793  ev +0.22  kl 0.0022  clip 0.03  218s
+update  37  win 0.97  steps   928  entropy 0.801  ev -0.04  kl 0.0031  clip 0.04  220s
+update  38  win 0.97  steps   970  entropy 0.701  ev +0.43  kl 0.0065  clip 0.07  222s
+update  39  win 0.97  steps   880  entropy 0.679  ev +0.24  kl 0.0036  clip 0.04  224s
+update  40  win 0.95  steps   910  entropy 0.709  ev +0.06  kl 0.0046  clip 0.06  227s
+  eval @ 40: 100.0% vs random over 100 games (greedy)
+update  41  win 0.97  steps   856  entropy 0.603  ev -0.28  kl 0.0047  clip 0.08  235s
+update  42  win 1.00  steps   921  entropy 0.767  ev -0.07  kl 0.0031  clip 0.04  237s
+update  43  win 0.97  steps   875  entropy 0.698  ev +0.11  kl 0.0037  clip 0.07  239s
+update  44  win 1.00  steps   983  entropy 0.704  ev -0.28  kl 0.0025  clip 0.03  242s
+update  45  win 0.97  steps   944  entropy 0.735  ev +0.56  kl 0.0027  clip 0.05  245s
+update  46  win 0.97  steps  1038  entropy 0.702  ev +0.33  kl 0.0006  clip 0.00  248s
+update  47  win 1.00  steps   919  entropy 0.702  ev +0.21  kl 0.0042  clip 0.06  251s
+update  48  win 1.00  steps   923  entropy 0.629  ev -0.08  kl 0.0033  clip 0.04  253s
+update  49  win 0.97  steps   890  entropy 0.616  ev +0.64  kl 0.0022  clip 0.03  256s
+update  50  win 0.97  steps   956  entropy 0.576  ev +0.02  kl 0.0030  clip 0.05  258s
+  eval @ 50: 99.0% vs random over 100 games (greedy)
+update  51  win 0.95  steps  1023  entropy 0.457  ev +0.55  kl 0.0028  clip 0.04  270s
+update  52  win 1.00  steps   912  entropy 0.577  ev -0.51  kl 0.0038  clip 0.05  274s
+update  53  win 0.97  steps   937  entropy 0.514  ev +0.41  kl 0.0040  clip 0.07  276s
+update  54  win 0.97  steps   938  entropy 0.480  ev +0.72  kl 0.0037  clip 0.05  279s
+update  55  win 1.00  steps   912  entropy 0.525  ev -0.27  kl 0.0023  clip 0.03  282s
+update  56  win 1.00  steps   961  entropy 0.454  ev -0.02  kl 0.0026  clip 0.04  284s
+update  57  win 0.95  steps   877  entropy 0.497  ev +0.60  kl 0.0021  clip 0.02  287s
+update  58  win 0.97  steps   834  entropy 0.473  ev +0.12  kl 0.0016  clip 0.02  289s
+update  59  win 1.00  steps   929  entropy 0.462  ev -0.14  kl 0.0006  clip 0.00  291s
+update  60  win 1.00  steps   703  entropy 0.339  ev +0.35  kl 0.0006  clip 0.01  294s
+  eval @ 60: 100.0% vs random over 100 games (greedy)
+update  61  win 1.00  steps   847  entropy 0.447  ev -0.28  kl 0.0020  clip 0.03  303s
+update  62  win 1.00  steps   981  entropy 0.513  ev -0.07  kl 0.0027  clip 0.03  308s
+update  63  win 1.00  steps   783  entropy 0.330  ev +0.44  kl 0.0025  clip 0.03  311s
+update  64  win 1.00  steps   847  entropy 0.388  ev +0.13  kl 0.0016  clip 0.02  314s
+update  65  win 1.00  steps   933  entropy 0.453  ev +0.44  kl 0.0033  clip 0.04  318s
+update  66  win 1.00  steps   849  entropy 0.380  ev +0.54  kl 0.0031  clip 0.05  321s
+update  67  win 0.97  steps   951  entropy 0.429  ev +0.10  kl 0.0019  clip 0.02  323s
+update  68  win 1.00  steps   858  entropy 0.384  ev +0.26  kl 0.0039  clip 0.06  326s
+update  69  win 0.97  steps   839  entropy 0.382  ev +0.13  kl 0.0035  clip 0.03  329s
+update  70  win 0.97  steps   723  entropy 0.223  ev -0.01  kl 0.0047  clip 0.05  332s
+  eval @ 70: 98.0% vs random over 100 games (greedy)
+update  71  win 1.00  steps   843  entropy 0.327  ev -0.20  kl 0.0027  clip 0.04  345s
+update  72  win 1.00  steps   905  entropy 0.360  ev -0.36  kl 0.0032  clip 0.05  348s
+update  73  win 1.00  steps   793  entropy 0.271  ev -0.10  kl 0.0031  clip 0.05  351s
+update  74  win 0.97  steps   846  entropy 0.310  ev +0.25  kl 0.0013  clip 0.02  356s
+update  75  win 1.00  steps   925  entropy 0.365  ev +0.44  kl 0.0053  clip 0.06  359s
+update  76  win 0.97  steps   756  entropy 0.312  ev +0.18  kl 0.0031  clip 0.03  361s
+update  77  win 0.95  steps   886  entropy 0.388  ev +0.47  kl 0.0020  clip 0.02  363s
+update  78  win 0.97  steps   800  entropy 0.394  ev +0.54  kl 0.0047  clip 0.04  365s
+update  79  win 0.97  steps   890  entropy 0.366  ev +0.01  kl 0.0039  clip 0.04  369s
+update  80  win 0.97  steps   805  entropy 0.384  ev +0.41  kl 0.0055  clip 0.04  371s
+  eval @ 80: 98.0% vs random over 100 games (greedy)
+update  81  win 1.00  steps   801  entropy 0.355  ev -0.52  kl 0.0022  clip 0.03  380s
+update  82  win 0.97  steps   874  entropy 0.407  ev -0.41  kl 0.0026  clip 0.04  383s
+update  83  win 0.97  steps   741  entropy 0.328  ev +0.64  kl 0.0011  clip 0.02  384s
+update  84  win 1.00  steps   793  entropy 0.303  ev -0.31  kl 0.0026  clip 0.04  387s
+update  85  win 1.00  steps   766  entropy 0.276  ev +0.27  kl 0.0009  clip 0.01  390s
+update  86  win 1.00  steps  1007  entropy 0.351  ev +0.18  kl 0.0016  clip 0.02  393s
+update  87  win 0.97  steps   833  entropy 0.274  ev -0.20  kl 0.0011  clip 0.02  395s
+update  88  win 0.97  steps   811  entropy 0.325  ev +0.19  kl 0.0010  clip 0.01  398s
+update  89  win 1.00  steps   930  entropy 0.378  ev +0.00  kl 0.0023  clip 0.03  401s
+update  90  win 1.00  steps   890  entropy 0.265  ev +0.24  kl 0.0012  clip 0.02  403s
+  eval @ 90: 100.0% vs random over 100 games (greedy)
+update  91  win 1.00  steps   757  entropy 0.318  ev +0.48  kl 0.0033  clip 0.03  412s
+update  92  win 1.00  steps   878  entropy 0.320  ev +0.24  kl 0.0020  clip 0.02  414s
+update  93  win 1.00  steps   830  entropy 0.209  ev +0.43  kl 0.0043  clip 0.06  416s
+update  94  win 0.97  steps   748  entropy 0.180  ev +0.18  kl 0.0006  clip 0.01  418s
+update  95  win 0.97  steps   797  entropy 0.194  ev +0.16  kl 0.0022  clip 0.03  420s
+update  96  win 1.00  steps   863  entropy 0.222  ev +0.38  kl 0.0018  clip 0.03  423s
+update  97  win 0.97  steps   922  entropy 0.237  ev +0.02  kl 0.0022  clip 0.03  426s
+update  98  win 1.00  steps   916  entropy 0.269  ev +0.21  kl 0.0033  clip 0.05  429s
+update  99  win 1.00  steps   837  entropy 0.191  ev +0.48  kl 0.0019  clip 0.02  431s
+update 100  win 0.97  steps   839  entropy 0.225  ev -0.01  kl 0.0013  clip 0.02  433s
+  eval @ 100: 96.0% vs random over 100 games (greedy)
+
+Showdown rejections: 0   empty masks: 0
+untrained eval 69.0%; checkpoints and log in runs/ppo1/

@@ -1,0 +1,61 @@
+Lilligant-Hisui (F) @ Wide Lens
+Ability: Hustle
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Victory Dance
+- Close Combat
+- Ice Spinner
+- Sleep Powder
+
+Meowscarada @ Choice Scarf
+Ability: Protean
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Knock Off
+- Triple Axel
+- Play Rough
+- U-turn
+
+Ogerpon-Hearthflame (F) @ Hearthflame Mask
+Ability: Mold Breaker
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Ivy Cudgel
+- Power Whip
+- Rock Tomb
+
+Amoonguss @ Rocky Helmet
+Ability: Regenerator
+Tera Type: Grass
+EVs: 252 HP / 84 Def / 172 SpD
+Calm Nature
+IVs: 0 Atk
+- Spore
+- Sludge Bomb
+- Foul Play
+- Synthesis
+
+Hydrapple @ Leftovers
+Ability: Regenerator
+Tera Type: Grass
+EVs: 244 HP / 124 Def / 140 Spe
+Bold Nature
+IVs: 0 Atk
+- Nasty Plot
+- Draco Meteor
+- Earth Power
+- Substitute
+
+Brambleghast @ Heavy-Duty Boots
+Ability: Wind Rider
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Spikes
+- Poltergeist
+- Strength Sap
+- Rapid Spin

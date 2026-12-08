@@ -1,0 +1,62 @@
+Kleavor (M) @ Choice Scarf
+Ability: Sharpness
+Tera Type: Bug
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Stone Axe
+- Night Slash
+- Close Combat
+- U-turn
+
+Lokix (M) @ Life Orb
+Ability: Tinted Lens
+Tera Type: Bug
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- First Impression
+- Knock Off
+- Sucker Punch
+- U-turn
+
+Yanmega (M) @ Throat Spray
+Ability: Speed Boost
+Tera Type: Bug
+EVs: 4 Def / 252 SpA / 252 Spe
+Modest Nature
+IVs: 0 Atk
+- Bug Buzz
+- Air Slash
+- Psychic Noise
+- Protect
+
+Forretress (M) @ Rocky Helmet
+Ability: Sturdy
+Tera Type: Bug
+EVs: 252 HP / 252 Def / 4 SpD
+Relaxed Nature
+IVs: 0 Spe
+- Gyro Ball
+- Rapid Spin
+- Spikes
+- Volt Switch
+
+Araquanid (M) @ Leftovers
+Ability: Water Bubble
+Tera Type: Water
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+- Liquidation
+- Infestation
+- Mirror Coat
+- Sticky Web
+
+Volcarona (F) @ Heavy-Duty Boots
+Ability: Flame Body
+Tera Type: Bug
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Fiery Dance
+- Psychic
+- Giga Drain
+- Quiver Dance

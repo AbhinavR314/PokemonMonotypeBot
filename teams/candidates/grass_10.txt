@@ -1,0 +1,60 @@
+Chesnaught @ Rocky Helmet
+Ability: Bulletproof
+Tera Type: Ghost
+EVs: 252 HP / 204 Def / 52 Spe
+Impish Nature
+- Spiky Shield
+- Body Press
+- Knock Off
+- Synthesis
+
+Rillaboom @ Choice Band
+Ability: Grassy Surge
+Tera Type: Grass
+EVs: 160 HP / 252 Atk / 96 Spe
+Adamant Nature
+- Wood Hammer
+- Grassy Glide
+- U-turn
+- Knock Off
+
+Meowscarada @ Choice Scarf
+Ability: Protean
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Flower Trick
+- Triple Axel
+- Play Rough
+- Knock Off
+
+Sinistcha @ Leftovers
+Ability: Heatproof
+Tera Type: Grass
+EVs: 252 HP / 244 Def / 12 SpD
+Bold Nature
+IVs: 0 Atk
+- Strength Sap
+- Shadow Ball
+- Iron Defense
+- Calm Mind
+
+Ogerpon-Cornerstone @ Cornerstone Mask
+Ability: Sturdy
+Tera Type: Rock
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Low Kick
+- Swords Dance
+- Horn Leech
+- Ivy Cudgel
+
+Toedscruel @ Heavy-Duty Boots
+Ability: Mycelium Might
+Tera Type: Ground
+EVs: 248 HP / 8 Def / 252 SpD
+Calm Nature
+- Spikes
+- Rapid Spin
+- Spore
+- Earth Power

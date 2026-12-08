@@ -1,0 +1,62 @@
+Ninetales-Alola @ Icy Rock
+Ability: Snow Warning
+Tera Type: Ice
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Freeze-Dry
+- Moonblast
+- Encore
+- Aurora Veil
+
+Kyurem @ Choice Specs
+Ability: Pressure
+Tera Type: Dragon
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Blizzard
+- Freeze-Dry
+- Draco Meteor
+- Earth Power
+
+Dewgong @ Assault Vest
+Ability: Thick Fat
+Tera Type: Water
+EVs: 248 HP / 8 Atk / 252 SpD
+Careful Nature
+- Flip Turn
+- Knock Off
+- Endeavor
+- Liquidation
+
+Cetitan @ Sitrus Berry
+Ability: Slush Rush
+Tera Type: Ice
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Belly Drum
+- Ice Spinner
+- Ice Shard
+- Earthquake
+
+Sandslash-Alola @ Air Balloon
+Ability: Slush Rush
+Tera Type: Ice
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Knock Off
+- Iron Head
+- Stealth Rock
+- Rapid Spin
+
+Froslass (F) @ Focus Sash
+Ability: Cursed Body
+Tera Type: Ice
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Thunder Wave
+- Spikes
+- Taunt
+- Shadow Ball

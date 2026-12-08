@@ -1,0 +1,3196 @@
+[
+ {
+  "url": "https://pokepast.es/a2a1ae9a1c818aa5",
+  "link_verified": true,
+  "species": [
+   "hippowdon",
+   "excadrill",
+   "landorus",
+   "mamoswine",
+   "ursalunabloodmoon",
+   "clodsire"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "invalid: Ursaluna-Bloodmoon is banned."
+ },
+ {
+  "url": "https://pokepast.es/7dc06cf77a6e96e5",
+  "link_verified": true,
+  "species": [
+   "hippowdon",
+   "clodsire",
+   "landorus",
+   "ursalunabloodmoon",
+   "excadrill",
+   "mamoswine"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "invalid: Ursaluna-Bloodmoon is banned."
+ },
+ {
+  "url": "https://pokepast.es/946535b5c5031332",
+  "link_verified": true,
+  "species": [
+   "baxcalibur",
+   "archaludon",
+   "dragapult",
+   "dragonite",
+   "gougingfire",
+   "ragingbolt"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "invalid: Baxcalibur is banned. | Gouging Fire is banned. | Raging Bolt is only obtainable from an event - it needs to match its event: | Neck (Raging Bolt) must have 20 Attack IVs to be from its event."
+ },
+ {
+  "url": "https://pokepast.es/36e623f0093b7ef9",
+  "link_verified": true,
+  "species": [
+   "ursalunabloodmoon",
+   "zoroarkhisui",
+   "ditto",
+   "terapagos",
+   "toucannon",
+   "indeedee"
+  ],
+  "types": [
+   "normal"
+  ],
+  "status": "invalid: Ursaluna-Bloodmoon is banned."
+ },
+ {
+  "url": "https://pokepast.es/0c630d4564f8a80a",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "kingambit",
+   "skarmory",
+   "heatran",
+   "gholdengo",
+   "irontreads"
+  ],
+  "types": [
+   "steel"
+  ],
+  "status": "invalid: Kingambit is banned."
+ },
+ {
+  "url": "https://pokepast.es/ec89b370fa2bb233",
+  "link_verified": true,
+  "species": [
+   "indeedee",
+   "slowbro",
+   "deoxysspeed",
+   "hoopaunbound",
+   "latios",
+   "ironboulder"
+  ],
+  "types": [
+   "psychic"
+  ],
+  "status": "kept",
+  "file": "psychic_1.txt",
+  "type": "psychic"
+ },
+ {
+  "url": "https://pokepast.es/f161ca67b2b35b75",
+  "link_verified": true,
+  "species": [
+   "regieleki",
+   "ragingbolt",
+   "ironhands",
+   "ironthorns",
+   "rotomwash",
+   "zapdos"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_1.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/2ec40af8ba0b5213",
+  "link_verified": true,
+  "species": [
+   "weavile",
+   "meowscarada",
+   "zoroark",
+   "malamar",
+   "tinglu",
+   "spiritomb"
+  ],
+  "types": [
+   "dark"
+  ],
+  "status": "kept",
+  "file": "dark_1.txt",
+  "type": "dark"
+ },
+ {
+  "url": "https://pokepast.es/243c888dfb5f5a38",
+  "link_verified": true,
+  "species": [
+   "chienpao",
+   "kingambit",
+   "greninja",
+   "mukalola",
+   "tinglu",
+   "roaringmoon"
+  ],
+  "types": [
+   "dark"
+  ],
+  "status": "invalid: Chien-Pao is banned. | Kingambit is banned."
+ },
+ {
+  "url": "https://pokepast.es/af0049d89ea2075c",
+  "link_verified": true,
+  "species": [
+   "sneasler",
+   "greattusk",
+   "ironhands",
+   "zamazenta",
+   "keldeoresolute",
+   "ironvaliant"
+  ],
+  "types": [
+   "fighting"
+  ],
+  "status": "invalid: Zamazenta is banned."
+ },
+ {
+  "url": "https://pokepast.es/c095e39b3ccf7c49",
+  "link_verified": true,
+  "species": [
+   "ogerponhearthflame",
+   "meowscarada",
+   "sinistchamasterpiece",
+   "amoonguss",
+   "whimsicott",
+   "rillaboom"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "kept",
+  "file": "grass_1.txt",
+  "type": "grass"
+ },
+ {
+  "url": "https://pokepast.es/d5113aea38c1e889",
+  "link_verified": true,
+  "species": [
+   "greattusk",
+   "clodsire",
+   "landorus",
+   "ursalunabloodmoon",
+   "excadrill",
+   "mamoswine"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "invalid: Ursaluna-Bloodmoon is banned."
+ },
+ {
+  "url": "https://pokepast.es/3e441935df4d124a",
+  "link_verified": true,
+  "species": [
+   "ironboulder",
+   "slowbro",
+   "espathra",
+   "slowkinggalar",
+   "deoxysspeed",
+   "hatterene"
+  ],
+  "types": [
+   "psychic"
+  ],
+  "status": "invalid: Espathra is banned."
+ },
+ {
+  "url": "https://pokepast.es/05700e1bf77bbfb4",
+  "link_verified": true,
+  "species": [
+   "garchomp",
+   "archaludon",
+   "latios",
+   "dragapult",
+   "goodrahisui",
+   "ragingbolt"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "kept",
+  "file": "dragon_1.txt",
+  "type": "dragon"
+ },
+ {
+  "url": "https://pokepast.es/fbe7242a0ce965fc",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "dragapult",
+   "gougingfire",
+   "ragingbolt",
+   "garchomp",
+   "latios"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/727213f2b8c28501",
+  "link_verified": true,
+  "species": [
+   "chienpao",
+   "kyurem",
+   "mamoswine",
+   "ninetalesalola",
+   "froslass",
+   "eiscue"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "invalid: Chien-Pao is banned."
+ },
+ {
+  "url": "https://pokepast.es/f15c652bff99f139",
+  "link_verified": true,
+  "species": [
+   "mamoswine",
+   "cloyster",
+   "chienpao",
+   "kyurem",
+   "ninetalesalola",
+   "rotomfrost"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "invalid: Chien-Pao is banned."
+ },
+ {
+  "url": "https://pokepast.es/5ba32fedb0795e22",
+  "link_verified": true,
+  "species": [
+   "kyurem",
+   "piloswine",
+   "chienpao",
+   "ninetalesalola",
+   "avalugg",
+   "cetitan"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "invalid: Chien-Pao is banned."
+ },
+ {
+  "url": "https://pokepast.es/5bd3ecc769f95ba6",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "gougingfire",
+   "dragapult",
+   "ragingbolt",
+   "kyurem",
+   "latias"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/45516e9af7e3a7ec",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "gougingfire",
+   "dragapult",
+   "ragingbolt",
+   "kyurem",
+   "latias"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/29121a17704d29ee",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "gougingfire",
+   "dragapult",
+   "latias",
+   "kyurem",
+   "hydreigon"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/a3c6009c3d7b124a",
+  "link_verified": true,
+  "species": [
+   "hawlucha",
+   "lucario",
+   "quaquaval",
+   "lilliganthisui",
+   "breloom",
+   "urshifurapidstrike"
+  ],
+  "types": [
+   "fighting"
+  ],
+  "status": "kept",
+  "file": "fighting_1.txt",
+  "type": "fighting"
+ },
+ {
+  "url": "https://pokepast.es/e3899bfb9c11c39e",
+  "link_verified": true,
+  "species": [
+   "sandslashalola",
+   "weavile",
+   "ninetalesalola",
+   "mamoswine",
+   "cloyster",
+   "kyurem"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "kept",
+  "file": "ice_1.txt",
+  "type": "ice"
+ },
+ {
+  "url": "https://pokepast.es/f15feba16583bdce",
+  "link_verified": true,
+  "species": [
+   "mukalola",
+   "amoonguss",
+   "overqwil",
+   "weezinggalar",
+   "slowkinggalar",
+   "okidogi"
+  ],
+  "types": [
+   "poison"
+  ],
+  "status": "kept",
+  "file": "poison_1.txt",
+  "type": "poison"
+ },
+ {
+  "url": "https://pokepast.es/a7596de81c9f05a4",
+  "link_verified": true,
+  "species": [
+   "gliscor",
+   "dragonite",
+   "articuno",
+   "corviknight",
+   "enamorus",
+   "landorus"
+  ],
+  "types": [
+   "flying"
+  ],
+  "status": "invalid: Gliscor is banned."
+ },
+ {
+  "url": "https://pokepast.es/02f01d3e1255cced",
+  "link_verified": true,
+  "species": [
+   "landorus",
+   "clodsire",
+   "greattusk",
+   "excadrill",
+   "mamoswine",
+   "hippowdon"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "duplicate of samples/ground_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/342cfb9817b8b1de",
+  "link_verified": true,
+  "species": [
+   "hippowdon",
+   "excadrill",
+   "landorus",
+   "mamoswine",
+   "clodsire",
+   "sandyshocks"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "kept",
+  "file": "ground_1.txt",
+  "type": "ground"
+ },
+ {
+  "url": "https://pokepast.es/510b314298cd8518",
+  "link_verified": true,
+  "species": [
+   "hydreigon",
+   "meowscarada",
+   "kingambit",
+   "tinglu",
+   "mandibuzz",
+   "hoopaunbound"
+  ],
+  "types": [
+   "dark"
+  ],
+  "status": "invalid: Kingambit is banned."
+ },
+ {
+  "url": "https://pokepast.es/f9edea7e3da13df7",
+  "link_verified": true,
+  "species": [
+   "greninja",
+   "tinglu",
+   "meowscarada",
+   "sableye",
+   "kingambit",
+   "weavile"
+  ],
+  "types": [
+   "dark"
+  ],
+  "status": "invalid: Kingambit is banned."
+ },
+ {
+  "url": "https://pokepast.es/9b19d961394398e9",
+  "link_verified": true,
+  "species": [
+   "dragapult",
+   "archaludon",
+   "gougingfire",
+   "ragingbolt",
+   "kyurem",
+   "roaringmoon"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/ef675a7322d18546",
+  "link_verified": true,
+  "species": [
+   "quagsire",
+   "excadrill",
+   "landorus",
+   "mamoswine",
+   "clodsire",
+   "sandyshocks"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "kept",
+  "file": "ground_2.txt",
+  "type": "ground"
+ },
+ {
+  "url": "https://pokepast.es/772d33633aa8d194",
+  "link_verified": true,
+  "species": [
+   "braviary",
+   "ditto",
+   "terapagos",
+   "ursaluna",
+   "zoroarkhisui",
+   "blissey"
+  ],
+  "types": [
+   "normal"
+  ],
+  "status": "kept",
+  "file": "normal_1.txt",
+  "type": "normal"
+ },
+ {
+  "url": "https://pokepast.es/7d1fae082aa3ad74",
+  "link_verified": true,
+  "species": [
+   "gallade",
+   "sneasler",
+   "greattusk",
+   "ironhands",
+   "ironvaliant",
+   "zamazenta"
+  ],
+  "types": [
+   "fighting"
+  ],
+  "status": "invalid: Zamazenta is banned."
+ },
+ {
+  "url": "https://pokepast.es/e78fd502fac2231d",
+  "link_verified": true,
+  "species": [
+   "kleavor",
+   "lokix",
+   "yanmega",
+   "forretress",
+   "araquanid",
+   "volcarona"
+  ],
+  "types": [
+   "bug"
+  ],
+  "status": "kept",
+  "file": "bug_1.txt",
+  "type": "bug"
+ },
+ {
+  "url": "https://pokepast.es/23f226f9cb0a8f6c",
+  "link_verified": true,
+  "species": [
+   "greninja",
+   "tinglu",
+   "meowscarada",
+   "sableye",
+   "kingambit",
+   "weavile"
+  ],
+  "types": [
+   "dark"
+  ],
+  "status": "invalid: Kingambit is banned."
+ },
+ {
+  "url": "https://pokepast.es/657eb767cddade48",
+  "link_verified": true,
+  "species": [
+   "terapagosterastal",
+   "zoroarkhisui",
+   "ditto",
+   "blissey",
+   "porygonz",
+   "mausholdfour"
+  ],
+  "types": [
+   "normal"
+  ],
+  "status": "kept",
+  "file": "normal_2.txt",
+  "type": "normal"
+ },
+ {
+  "url": "https://pokepast.es/f155db0b03ed71a9",
+  "link_verified": true,
+  "species": [
+   "sneasler",
+   "ironvaliant",
+   "ironhands",
+   "keldeoresolute",
+   "greattusk",
+   "zamazenta"
+  ],
+  "types": [
+   "fighting"
+  ],
+  "status": "invalid: Zamazenta is banned."
+ },
+ {
+  "url": "https://pokepast.es/b76eb901696daf42",
+  "link_verified": true,
+  "species": [
+   "sableye",
+   "mandibuzz",
+   "mukalola",
+   "roaringmoon",
+   "greninja",
+   "hoopaunbound"
+  ],
+  "types": [
+   "dark"
+  ],
+  "status": "kept",
+  "file": "dark_2.txt",
+  "type": "dark"
+ },
+ {
+  "url": "https://pokepast.es/00f1ce7b5bd8ce8b",
+  "link_verified": true,
+  "species": [
+   "torkoal",
+   "ogerponhearthflame",
+   "ironmoth",
+   "volcarona",
+   "gougingfire",
+   "ceruledge"
+  ],
+  "types": [
+   "fire"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/942b67fec33acf3d",
+  "link_verified": true,
+  "species": [
+   "kleavor",
+   "araquanid",
+   "scizor",
+   "volcarona",
+   "ribombee",
+   "frosmoth"
+  ],
+  "types": [
+   "bug"
+  ],
+  "status": "kept",
+  "file": "bug_2.txt",
+  "type": "bug"
+ },
+ {
+  "url": "https://pokepast.es/296ba5a9036d1d79",
+  "link_verified": true,
+  "species": [
+   "lilliganthisui",
+   "meowscarada",
+   "ogerponhearthflame",
+   "amoonguss",
+   "hydrapple",
+   "brambleghast"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "kept",
+  "file": "grass_2.txt",
+  "type": "grass"
+ },
+ {
+  "url": "https://pokepast.es/85e0efac05c05295",
+  "link_verified": true,
+  "species": [
+   "landorus",
+   "irontreads",
+   "clodsire",
+   "mamoswine",
+   "greattusk",
+   "quagsire"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "kept",
+  "file": "ground_3.txt",
+  "type": "ground"
+ },
+ {
+  "url": "https://pokepast.es/3fb705c93119919c",
+  "link_verified": true,
+  "species": [
+   "hatterene",
+   "latios",
+   "indeedee",
+   "ironboulder",
+   "metagross",
+   "hoopaunbound"
+  ],
+  "types": [
+   "psychic"
+  ],
+  "status": "kept",
+  "file": "psychic_2.txt",
+  "type": "psychic"
+ },
+ {
+  "url": "https://pokepast.es/dbf8b22f5c465206",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "latios",
+   "dragapult",
+   "gougingfire",
+   "goodrahisui",
+   "roaringmoon"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/2e9be9fd7b6fa788",
+  "link_verified": true,
+  "species": [
+   "gliscor",
+   "clodsire",
+   "quagsire",
+   "tinglu",
+   "gastrodon",
+   "greattusk"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "invalid: Gliscor is banned."
+ },
+ {
+  "url": "https://pokepast.es/f5863519c5112fc2",
+  "link_verified": true,
+  "species": [
+   "clodsire",
+   "landorus",
+   "irontreads",
+   "mamoswine",
+   "gliscor",
+   "garchomp"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "invalid: Gliscor is banned."
+ },
+ {
+  "url": "https://pokepast.es/bc0495d3dda5cbd7",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "goodrahisui",
+   "gougingfire",
+   "dragapult",
+   "latios",
+   "hydreigon"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/323b646489041563",
+  "link_verified": true,
+  "species": [
+   "meowscarada",
+   "tinglu",
+   "samurotthisui",
+   "sableye",
+   "darkrai",
+   "hoopaunbound"
+  ],
+  "types": [
+   "dark"
+  ],
+  "status": "kept",
+  "file": "dark_3.txt",
+  "type": "dark"
+ },
+ {
+  "url": "https://pokepast.es/4b108c76b52a5627",
+  "link_verified": true,
+  "species": [
+   "tinkaton",
+   "klefki",
+   "fluttermane",
+   "ironvaliant",
+   "primarina",
+   "enamorus"
+  ],
+  "types": [
+   "fairy"
+  ],
+  "status": "duplicate of samples/fairy_2.txt"
+ },
+ {
+  "url": "https://pokepast.es/5098f8d593dad939",
+  "link_verified": true,
+  "species": [
+   "regieleki",
+   "zapdos",
+   "rotomwash",
+   "oricoriopompom",
+   "sandyshocks",
+   "thundurus"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_2.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/0ca058100e6be461",
+  "link_verified": true,
+  "species": [
+   "sableye",
+   "tinglu",
+   "samurotthisui",
+   "meowscarada",
+   "greninja",
+   "darkrai"
+  ],
+  "types": [
+   "dark"
+  ],
+  "status": "kept",
+  "file": "dark_4.txt",
+  "type": "dark"
+ },
+ {
+  "url": "https://pokepast.es/e64d5cbf1f085398",
+  "link_verified": true,
+  "species": [
+   "samurotthisui",
+   "darkrai",
+   "meowscarada",
+   "greninja",
+   "bisharp",
+   "moltresgalar"
+  ],
+  "types": [
+   "dark"
+  ],
+  "status": "kept",
+  "file": "dark_5.txt",
+  "type": "dark"
+ },
+ {
+  "url": "https://pokepast.es/3dd2a559839f32f2",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "gougingfire",
+   "dragapult",
+   "dragonite",
+   "garchomp",
+   "latios"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/01587afb41dcd7ed",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "gougingfire",
+   "dragapult",
+   "roaringmoon",
+   "latios",
+   "goodrahisui"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/3d0ba37ae3427cc9",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "gougingfire",
+   "dragapult",
+   "walkingwake",
+   "kyurem",
+   "goodrahisui"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/ddf69a6e5a217d09",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "gougingfire",
+   "dragapult",
+   "ragingbolt",
+   "latios",
+   "goodrahisui"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/ab25e43ae85908a9",
+  "link_verified": true,
+  "species": [
+   "dragapult",
+   "fluttermane",
+   "ceruledge",
+   "sableye",
+   "mimikyu",
+   "pecharunt"
+  ],
+  "types": [
+   "ghost"
+  ],
+  "status": "kept",
+  "file": "ghost_1.txt",
+  "type": "ghost"
+ },
+ {
+  "url": "https://pokepast.es/3841a723c4a4f034",
+  "link_verified": true,
+  "species": [
+   "fluttermane",
+   "spectrier",
+   "gholdengo",
+   "froslass",
+   "dragapult",
+   "ceruledge"
+  ],
+  "types": [
+   "ghost"
+  ],
+  "status": "kept",
+  "file": "ghost_2.txt",
+  "type": "ghost"
+ },
+ {
+  "url": "https://pokepast.es/6f983a4d099cecfe",
+  "link_verified": true,
+  "species": [
+   "quagsire",
+   "clodsire",
+   "landorus",
+   "greattusk",
+   "irontreads",
+   "tinglu"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "kept",
+  "file": "ground_4.txt",
+  "type": "ground"
+ },
+ {
+  "url": "https://pokepast.es/9cfcb0dd16142ccb",
+  "link_verified": true,
+  "species": [
+   "urshifurapidstrike",
+   "alomomola",
+   "gastrodon",
+   "greninja",
+   "primarina",
+   "toxapex"
+  ],
+  "types": [
+   "water"
+  ],
+  "status": "kept",
+  "file": "water_1.txt",
+  "type": "water"
+ },
+ {
+  "url": "https://pokepast.es/38a599349467a0f2",
+  "link_verified": true,
+  "species": [
+   "ironcrown",
+   "hatterene",
+   "latias",
+   "deoxysspeed",
+   "gallade",
+   "hoopaunbound"
+  ],
+  "types": [
+   "psychic"
+  ],
+  "status": "kept",
+  "file": "psychic_3.txt",
+  "type": "psychic"
+ },
+ {
+  "url": "https://pokepast.es/d7754aaa1a83582c",
+  "link_verified": true,
+  "species": [
+   "hatterene",
+   "ironcrown",
+   "hoopaunbound",
+   "deoxysspeed",
+   "indeedee",
+   "slowkinggalar"
+  ],
+  "types": [
+   "psychic"
+  ],
+  "status": "kept",
+  "file": "psychic_4.txt",
+  "type": "psychic"
+ },
+ {
+  "url": "https://pokepast.es/48b6fac5abf3eac4",
+  "link_verified": true,
+  "species": [
+   "lokix",
+   "volcarona",
+   "kleavor",
+   "scizor",
+   "forretress",
+   "araquanid"
+  ],
+  "types": [
+   "bug"
+  ],
+  "status": "kept",
+  "file": "bug_3.txt",
+  "type": "bug"
+ },
+ {
+  "url": "https://pokepast.es/d76c90632deb3f12",
+  "link_verified": true,
+  "species": [
+   "roaringmoon",
+   "kommoo",
+   "dragapult",
+   "latios",
+   "archaludon",
+   "goodrahisui"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "kept",
+  "file": "dragon_2.txt",
+  "type": "dragon"
+ },
+ {
+  "url": "https://pokepast.es/dfe415313dbe0ac9",
+  "link_verified": true,
+  "species": [
+   "ironvaliant",
+   "sneasler",
+   "scrafty",
+   "ironhands",
+   "greattusk",
+   "urshifurapidstrike"
+  ],
+  "types": [
+   "fighting"
+  ],
+  "status": "kept",
+  "file": "fighting_2.txt",
+  "type": "fighting"
+ },
+ {
+  "url": "https://pokepast.es/57e510e3bdaf5c06",
+  "link_verified": true,
+  "species": [
+   "cinderace",
+   "ceruledge",
+   "ogerponhearthflame",
+   "talonflame",
+   "volcanion",
+   "heatran"
+  ],
+  "types": [
+   "fire"
+  ],
+  "status": "kept",
+  "file": "fire_1.txt",
+  "type": "fire"
+ },
+ {
+  "url": "https://pokepast.es/f21d7aecfafbf30b",
+  "link_verified": true,
+  "species": [
+   "landorus",
+   "articuno",
+   "moltres",
+   "corviknight",
+   "tornadustherian",
+   "gliscor"
+  ],
+  "types": [
+   "flying"
+  ],
+  "status": "invalid: Gliscor is banned."
+ },
+ {
+  "url": "https://pokepast.es/34eef7480aca0e56",
+  "link_verified": true,
+  "species": [
+   "gholdengo",
+   "ceruledge",
+   "fluttermane",
+   "spectrier",
+   "dragapult",
+   "brambleghast"
+  ],
+  "types": [
+   "ghost"
+  ],
+  "status": "duplicate of samples/ghost_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/582b05183e20d740",
+  "link_verified": true,
+  "species": [
+   "clodsire",
+   "mamoswine",
+   "gliscor",
+   "greattusk",
+   "garchomp",
+   "landorus"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "invalid: Gliscor is banned."
+ },
+ {
+  "url": "https://pokepast.es/068863a5eb35a63c",
+  "link_verified": true,
+  "species": [
+   "mukalola",
+   "sneasler",
+   "slowkinggalar",
+   "clodsire",
+   "ironmoth",
+   "weezinggalar"
+  ],
+  "types": [
+   "poison"
+  ],
+  "status": "kept",
+  "file": "poison_2.txt",
+  "type": "poison"
+ },
+ {
+  "url": "https://pokepast.es/c8729de2d6fbe90f",
+  "link_verified": true,
+  "species": [
+   "klefki",
+   "ironcrown",
+   "scizor",
+   "heatran",
+   "gholdengo",
+   "archaludon"
+  ],
+  "types": [
+   "steel"
+  ],
+  "status": "kept",
+  "file": "steel_1.txt",
+  "type": "steel"
+ },
+ {
+  "url": "https://pokepast.es/2761ee719f37c66e",
+  "link_verified": true,
+  "species": [
+   "toxapex",
+   "swampert",
+   "ogerponwellspring",
+   "samurotthisui",
+   "greninja",
+   "suicune"
+  ],
+  "types": [
+   "water"
+  ],
+  "status": "kept",
+  "file": "water_2.txt",
+  "type": "water"
+ },
+ {
+  "url": "https://pokepast.es/8ed6570d2745d45a",
+  "link_verified": true,
+  "species": [
+   "araquanid",
+   "swampert",
+   "samurotthisui",
+   "ogerponwellspring",
+   "basculegionf",
+   "quaquaval"
+  ],
+  "types": [
+   "water"
+  ],
+  "status": "kept",
+  "file": "water_3.txt",
+  "type": "water"
+ },
+ {
+  "url": "https://pokepast.es/bfc1b71c6488bb8b",
+  "link_verified": true,
+  "species": [
+   "pelipper",
+   "tentacruel",
+   "greninja",
+   "swampert",
+   "barraskewda",
+   "urshifurapidstrike"
+  ],
+  "types": [
+   "water"
+  ],
+  "status": "kept",
+  "file": "water_4.txt",
+  "type": "water"
+ },
+ {
+  "url": "https://pokepast.es/1446a1b77de4f54e",
+  "link_verified": true,
+  "species": [
+   "azumarill",
+   "ironvaliant",
+   "klefki",
+   "enamorus",
+   "fluttermane",
+   "tinkaton"
+  ],
+  "types": [
+   "fairy"
+  ],
+  "status": "kept",
+  "file": "fairy_1.txt",
+  "type": "fairy"
+ },
+ {
+  "url": "https://pokepast.es/389c3db578f3e565",
+  "link_verified": true,
+  "species": [
+   "ceruledge",
+   "volcanion",
+   "ogerponhearthflame",
+   "volcarona",
+   "heatran",
+   "cinderace"
+  ],
+  "types": [
+   "fire"
+  ],
+  "status": "kept",
+  "file": "fire_2.txt",
+  "type": "fire"
+ },
+ {
+  "url": "https://pokepast.es/3ee44a8fe2475086",
+  "link_verified": true,
+  "species": [
+   "ogerponhearthflame",
+   "volcarona",
+   "ceruledge",
+   "torkoal",
+   "cinderace",
+   "heatran"
+  ],
+  "types": [
+   "fire"
+  ],
+  "status": "kept",
+  "file": "fire_3.txt",
+  "type": "fire"
+ },
+ {
+  "url": "https://pokepast.es/f32b74e755963ea4",
+  "link_verified": true,
+  "species": [
+   "darkrai",
+   "samurotthisui",
+   "tinglu",
+   "meowscarada",
+   "hydreigon",
+   "mukalola"
+  ],
+  "types": [
+   "dark"
+  ],
+  "status": "kept",
+  "file": "dark_6.txt",
+  "type": "dark"
+ },
+ {
+  "url": "https://pokepast.es/dd2592d86797a366",
+  "link_verified": true,
+  "species": [
+   "araquanid",
+   "kleavor",
+   "scizor",
+   "forretress",
+   "volcarona",
+   "lokix"
+  ],
+  "types": [
+   "bug"
+  ],
+  "status": "duplicate of candidates/bug_3.txt"
+ },
+ {
+  "url": "https://pokepast.es/59d5b9ed5469f8ae",
+  "link_verified": true,
+  "species": [
+   "ironboulder",
+   "slowkinggalar",
+   "mew",
+   "hatterene",
+   "hoopaunbound",
+   "gallade"
+  ],
+  "types": [
+   "psychic"
+  ],
+  "status": "kept",
+  "file": "psychic_5.txt",
+  "type": "psychic"
+ },
+ {
+  "url": "https://pokepast.es/5bda7a21e08340ad",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "dragapult",
+   "dragonite",
+   "goodrahisui",
+   "kyurem",
+   "latias"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "kept",
+  "file": "dragon_3.txt",
+  "type": "dragon"
+ },
+ {
+  "url": "https://pokepast.es/17f028388893d835",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "gholdengo",
+   "irontreads",
+   "heatran",
+   "skarmory",
+   "goodrahisui"
+  ],
+  "types": [
+   "steel"
+  ],
+  "status": "kept",
+  "file": "steel_2.txt",
+  "type": "steel"
+ },
+ {
+  "url": "https://pokepast.es/96cb87edd43e4de0",
+  "link_verified": true,
+  "species": [
+   "latias",
+   "dragapult",
+   "archaludon",
+   "ragingbolt",
+   "goodrahisui",
+   "latios"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "kept",
+  "file": "dragon_4.txt",
+  "type": "dragon"
+ },
+ {
+  "url": "https://pokepast.es/68d342195878ee4f",
+  "link_verified": true,
+  "species": [
+   "amoonguss",
+   "brambleghast",
+   "lilliganthisui",
+   "meowscarada",
+   "ogerponhearthflame",
+   "sinistcha"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "kept",
+  "file": "grass_3.txt",
+  "type": "grass"
+ },
+ {
+  "url": "https://pokepast.es/ebfca10f34cb7e4b",
+  "link_verified": true,
+  "species": [
+   "hoopaunbound",
+   "meowscarada",
+   "greninja",
+   "mandibuzz",
+   "tinglu",
+   "samurotthisui"
+  ],
+  "types": [
+   "dark"
+  ],
+  "status": "duplicate of samples/dark_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/22501703c21eb7ac",
+  "link_verified": true,
+  "species": [
+   "hippowdon",
+   "excadrill",
+   "mamoswine",
+   "landorus",
+   "clodsire",
+   "garchomp"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "kept",
+  "file": "ground_5.txt",
+  "type": "ground"
+ },
+ {
+  "url": "https://pokepast.es/fe2f6e9cafe7f0b3",
+  "link_verified": true,
+  "species": [
+   "dragonite",
+   "articuno",
+   "corviknight",
+   "enamorus",
+   "gliscor",
+   "tornadustherian"
+  ],
+  "types": [
+   "flying"
+  ],
+  "status": "invalid: Gliscor is banned."
+ },
+ {
+  "url": "https://pokepast.es/0eab64fb6b800fe3",
+  "link_verified": true,
+  "species": [
+   "quagsire",
+   "clodsire",
+   "gliscor",
+   "landorus",
+   "irontreads",
+   "tinglu"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "invalid: Gliscor is banned."
+ },
+ {
+  "url": "https://pokepast.es/b7906df4227e16bb",
+  "link_verified": true,
+  "species": [
+   "quagsire",
+   "greattusk",
+   "landorus",
+   "clodsire",
+   "irontreads",
+   "garchomp"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "kept",
+  "file": "ground_6.txt",
+  "type": "ground"
+ },
+ {
+  "url": "https://pokepast.es/1d9befbae7cefb44",
+  "link_verified": true,
+  "species": [
+   "roaringmoon",
+   "dragapult",
+   "archaludon",
+   "ragingbolt",
+   "goodrahisui",
+   "latios"
+  ],
+  "types": [
+   "dragon"
+  ],
+  "status": "kept",
+  "file": "dragon_5.txt",
+  "type": "dragon"
+ },
+ {
+  "url": "https://pokepast.es/54486fad34e0fe21",
+  "link_verified": true,
+  "species": [
+   "deoxysspeed",
+   "hoopaunbound",
+   "ironboulder",
+   "hatterene",
+   "armarouge",
+   "ironcrown"
+  ],
+  "types": [
+   "psychic"
+  ],
+  "status": "kept",
+  "file": "psychic_6.txt",
+  "type": "psychic"
+ },
+ {
+  "url": "https://pokepast.es/0f9d6738de156f45",
+  "link_verified": true,
+  "species": [
+   "deoxysspeed",
+   "ironboulder",
+   "ironcrown",
+   "indeedee",
+   "hatterene",
+   "armarouge"
+  ],
+  "types": [
+   "psychic"
+  ],
+  "status": "kept",
+  "file": "psychic_7.txt",
+  "type": "psychic"
+ },
+ {
+  "url": "https://pokepast.es/029710d9731b30bc",
+  "link_verified": true,
+  "species": [
+   "terapagos",
+   "ursaluna",
+   "zoroarkhisui",
+   "blissey",
+   "ditto",
+   "porygon2"
+  ],
+  "types": [
+   "normal"
+  ],
+  "status": "duplicate of samples/normal_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/3ef3abc4717cc52c",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "gholdengo",
+   "heatran",
+   "skarmory",
+   "goodrahisui",
+   "jirachi"
+  ],
+  "types": [
+   "steel"
+  ],
+  "status": "kept",
+  "file": "steel_3.txt",
+  "type": "steel"
+ },
+ {
+  "url": "https://pokepast.es/c5800cf7c9f8bfe9",
+  "link_verified": true,
+  "species": [
+   "meowscarada",
+   "tinglu",
+   "mukalola",
+   "mandibuzz",
+   "greninja",
+   "darkrai"
+  ],
+  "types": [
+   "dark"
+  ],
+  "status": "kept",
+  "file": "dark_7.txt",
+  "type": "dark"
+ },
+ {
+  "url": "https://pokepast.es/da9899e481f09028",
+  "link_verified": true,
+  "species": [
+   "hatterene",
+   "klefki",
+   "ironvaliant",
+   "fluttermane",
+   "azumarill",
+   "primarina"
+  ],
+  "types": [
+   "fairy"
+  ],
+  "status": "duplicate of samples/fairy_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/57966fb51ceee430",
+  "link_verified": true,
+  "species": [
+   "gyarados",
+   "skarmory",
+   "enamorus",
+   "moltresgalar",
+   "corviknight",
+   "gliscor"
+  ],
+  "types": [
+   "flying"
+  ],
+  "status": "invalid: Gliscor is banned."
+ },
+ {
+  "url": "https://pokepast.es/9672af8c4c615b87",
+  "link_verified": true,
+  "species": [
+   "moltresgalar",
+   "gliscor",
+   "corviknight",
+   "dragonite",
+   "enamorus",
+   "skarmory"
+  ],
+  "types": [
+   "flying"
+  ],
+  "status": "invalid: Gliscor is banned."
+ },
+ {
+  "url": "https://pokepast.es/23a00be258d971d8",
+  "link_verified": true,
+  "species": [
+   "landorus",
+   "corviknight",
+   "gyarados",
+   "gliscor",
+   "skarmory",
+   "flamigo"
+  ],
+  "types": [
+   "flying"
+  ],
+  "status": "invalid: Gliscor is banned."
+ },
+ {
+  "url": "https://pokepast.es/607d7e0a5bfce92f",
+  "link_verified": true,
+  "species": [
+   "meowscarada",
+   "sinistcha",
+   "toedscruel",
+   "lilliganthisui",
+   "ogerponhearthflame",
+   "whimsicott"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "kept",
+  "file": "grass_4.txt",
+  "type": "grass"
+ },
+ {
+  "url": "https://pokepast.es/c44948693a726e21",
+  "link_verified": true,
+  "species": [
+   "gholdengo",
+   "heatran",
+   "irontreads",
+   "skarmory",
+   "archaludon",
+   "scizor"
+  ],
+  "types": [
+   "steel"
+  ],
+  "status": "duplicate of samples/steel_2.txt"
+ },
+ {
+  "url": "https://pokepast.es/0ddcad190b8092a4",
+  "link_verified": true,
+  "species": [
+   "archaludon",
+   "heatran",
+   "skarmory",
+   "irontreads",
+   "goodrahisui",
+   "gholdengo"
+  ],
+  "types": [
+   "steel"
+  ],
+  "status": "duplicate of candidates/steel_2.txt"
+ },
+ {
+  "url": "https://pokepast.es/2e04b2a6999ec813",
+  "link_verified": true,
+  "species": [
+   "hoopaunbound",
+   "hatterene",
+   "ironboulder",
+   "indeedee",
+   "bronzong",
+   "gallade"
+  ],
+  "types": [
+   "psychic"
+  ],
+  "status": "kept",
+  "file": "psychic_8.txt",
+  "type": "psychic"
+ },
+ {
+  "url": "https://pokepast.es/a31d290005b8b4eb",
+  "link_verified": true,
+  "species": [
+   "ninetalesalola",
+   "kyurem",
+   "dewgong",
+   "mamoswine",
+   "avalugg",
+   "froslass"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "kept",
+  "file": "ice_2.txt",
+  "type": "ice"
+ },
+ {
+  "url": "https://pokepast.es/ba9f950267d5f5f4",
+  "link_verified": true,
+  "species": [
+   "ninetalesalola",
+   "avalugg",
+   "weavile",
+   "cetitan",
+   "mamoswine",
+   "kyurem"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "kept",
+  "file": "ice_3.txt",
+  "type": "ice"
+ },
+ {
+  "url": "https://pokepast.es/6046a21867364ddc",
+  "link_verified": true,
+  "species": [
+   "fluttermane",
+   "ironvaliant",
+   "azumarill",
+   "fezandipiti",
+   "klefki",
+   "hatterene"
+  ],
+  "types": [
+   "fairy"
+  ],
+  "status": "kept",
+  "file": "fairy_2.txt",
+  "type": "fairy"
+ },
+ {
+  "url": "https://pokepast.es/6a932851774ee288",
+  "link_verified": true,
+  "species": [
+   "araquanid",
+   "kleavor",
+   "forretress",
+   "volcarona",
+   "scizor",
+   "slitherwing"
+  ],
+  "types": [
+   "bug"
+  ],
+  "status": "kept",
+  "file": "bug_4.txt",
+  "type": "bug"
+ },
+ {
+  "url": "https://pokepast.es/520c39f5176ef0d0",
+  "link_verified": true,
+  "species": [
+   "ogerponhearthflame",
+   "meowscarada",
+   "amoonguss",
+   "hydrapple",
+   "brambleghast",
+   "whimsicott"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "kept",
+  "file": "grass_5.txt",
+  "type": "grass"
+ },
+ {
+  "url": "https://pokepast.es/9d5e80f26a1ca73c",
+  "link_verified": true,
+  "species": [
+   "meowscarada",
+   "leavanny",
+   "sinistchamasterpiece",
+   "breloom",
+   "ogerponhearthflame",
+   "brambleghast"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "kept",
+  "file": "grass_6.txt",
+  "type": "grass"
+ },
+ {
+  "url": "https://pokepast.es/0f4caf9e9b973dc8",
+  "link_verified": true,
+  "species": [
+   "amoonguss",
+   "brambleghast",
+   "lilliganthisui",
+   "meowscarada",
+   "ogerponhearthflame",
+   "sinistcha"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "duplicate of candidates/grass_3.txt"
+ },
+ {
+  "url": "https://pokepast.es/f75a43510ca004a1",
+  "link_verified": true,
+  "species": [
+   "ogerpon",
+   "meowscarada",
+   "ironleaves",
+   "hydrapple",
+   "whimsicott",
+   "amoonguss"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "kept",
+  "file": "grass_7.txt",
+  "type": "grass"
+ },
+ {
+  "url": "https://pokepast.es/eda866548c131561",
+  "link_verified": true,
+  "species": [
+   "ogerponhearthflame",
+   "meowscarada",
+   "whimsicott",
+   "brambleghast",
+   "rillaboom",
+   "breloom"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "kept",
+  "file": "grass_8.txt",
+  "type": "grass"
+ },
+ {
+  "url": "https://pokepast.es/4649a09f5d68f8de",
+  "link_verified": false,
+  "species": [
+   "ogerponhearthflame",
+   "ceruledge",
+   "gougingfire",
+   "arcaninehisui",
+   "talonflame",
+   "heatran"
+  ],
+  "types": [
+   "fire"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/0be4e15828c05862",
+  "link_verified": false,
+  "species": [
+   "porygon2",
+   "blissey",
+   "ditto",
+   "zoroarkhisui",
+   "braviary",
+   "ursalunabloodmoon"
+  ],
+  "types": [
+   "normal"
+  ],
+  "status": "invalid: Ursaluna-Bloodmoon is banned."
+ },
+ {
+  "url": "https://pokepast.es/0c005740863e0f80",
+  "link_verified": false,
+  "species": [
+   "braviary",
+   "zoroarkhisui",
+   "blissey",
+   "cinccino",
+   "porygon2",
+   "ditto"
+  ],
+  "types": [
+   "normal"
+  ],
+  "status": "kept",
+  "file": "normal_3.txt",
+  "type": "normal"
+ },
+ {
+  "url": "https://pokepast.es/4a51cf8d3a56dd09",
+  "link_verified": false,
+  "species": [
+   "fluttermane",
+   "skeledirge",
+   "pecharunt",
+   "gholdengo",
+   "brambleghast",
+   "spectrier"
+  ],
+  "types": [
+   "ghost"
+  ],
+  "status": "kept",
+  "file": "ghost_3.txt",
+  "type": "ghost"
+ },
+ {
+  "url": "https://pokepast.es/6f8ea7a1728aeb6d",
+  "link_verified": false,
+  "species": [
+   "ogerponhearthflame",
+   "volcanion",
+   "talonflame",
+   "gougingfire",
+   "heatran",
+   "arcaninehisui"
+  ],
+  "types": [
+   "fire"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/20d7ef5ae3cabadc",
+  "link_verified": false,
+  "species": [
+   "landorus",
+   "quagsire",
+   "clodsire",
+   "mamoswine",
+   "ursalunabloodmoon",
+   "irontreads"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "invalid: Ursaluna-Bloodmoon is banned."
+ },
+ {
+  "url": "https://pokepast.es/0565d6a847a49840",
+  "link_verified": false,
+  "species": [
+   "galvantula",
+   "magnezone",
+   "sandyshocks",
+   "zapdos",
+   "ironhands",
+   "rotomwash"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_3.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/a098f621f70807a0",
+  "link_verified": false,
+  "species": [
+   "sandyshocks",
+   "rotomwash",
+   "zapdos",
+   "ragingbolt",
+   "magnezone",
+   "ironhands"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_4.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/2cbfb2868b79231c",
+  "link_verified": false,
+  "species": [
+   "zapdos",
+   "sandyshocks",
+   "rotomwash",
+   "ironhands",
+   "magnezone",
+   "pawmot"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_5.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/115144dac8efe2bc",
+  "link_verified": false,
+  "species": [
+   "ragingbolt",
+   "ironhands",
+   "rotomwash",
+   "regieleki",
+   "sandyshocks",
+   "zapdos"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_6.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/27fbd21049f1208d",
+  "link_verified": false,
+  "species": [
+   "porygon2",
+   "zoroarkhisui",
+   "blissey",
+   "terapagos",
+   "ditto",
+   "ursalunabloodmoon"
+  ],
+  "types": [
+   "normal"
+  ],
+  "status": "invalid: Ursaluna-Bloodmoon is banned."
+ },
+ {
+  "url": "https://pokepast.es/f54ef650959069a7",
+  "link_verified": false,
+  "species": [
+   "ogerponhearthflame",
+   "gougingfire",
+   "ceruledge",
+   "torkoal",
+   "volcanion",
+   "heatran"
+  ],
+  "types": [
+   "fire"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/78c3bfee53e168b4",
+  "link_verified": false,
+  "species": [
+   "ironhands",
+   "zapdos",
+   "rotomwash",
+   "ragingbolt",
+   "sandyshocks",
+   "magnezone"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "duplicate of candidates/electric_4.txt"
+ },
+ {
+  "url": "https://pokepast.es/80565f5a38438ff9",
+  "link_verified": false,
+  "species": [
+   "ursalunabloodmoon",
+   "clodsire",
+   "gliscor",
+   "greattusk",
+   "irontreads",
+   "mamoswine"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "invalid: Ursaluna-Bloodmoon is banned. | Gliscor is banned."
+ },
+ {
+  "url": "https://pokepast.es/b1e08ce6edd9ceea",
+  "link_verified": false,
+  "species": [
+   "mamoswine",
+   "chienpao",
+   "kyurem",
+   "ninetalesalola",
+   "baxcalibur",
+   "sandslashalola"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "invalid: Chien-Pao is banned. | Baxcalibur is banned."
+ },
+ {
+  "url": "https://pokepast.es/9244b5489e7873d7",
+  "link_verified": false,
+  "species": [
+   "gliscor",
+   "clodsire",
+   "greattusk",
+   "mamoswine",
+   "ursalunabloodmoon",
+   "sandyshocks"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "invalid: Gliscor is banned. | Ursaluna-Bloodmoon is banned."
+ },
+ {
+  "url": "https://pokepast.es/5c2318e9f384b2f6",
+  "link_verified": false,
+  "species": [
+   "rotomwash",
+   "ironhands",
+   "ragingbolt",
+   "zapdos",
+   "thundurustherian",
+   "raikou"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_7.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/90c03bece0ff6fcf",
+  "link_verified": false,
+  "species": [
+   "pawmot",
+   "ragingbolt",
+   "galvantula",
+   "ironhands",
+   "rotomwash",
+   "zapdos"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_8.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/26f5047fcbe2309f",
+  "link_verified": false,
+  "species": [
+   "hippowdon",
+   "excadrill",
+   "landorus",
+   "mamoswine",
+   "clodsire",
+   "sandyshocks"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "duplicate of candidates/ground_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/9eb6b8d62b7e2a36",
+  "link_verified": false,
+  "species": [
+   "irontreads",
+   "landorus",
+   "mamoswine",
+   "sandyshocks",
+   "clodsire",
+   "quagsire"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "kept",
+  "file": "ground_7.txt",
+  "type": "ground"
+ },
+ {
+  "url": "https://pokepast.es/71b7d9181c82192d",
+  "link_verified": false,
+  "species": [
+   "torkoal",
+   "ogerponhearthflame",
+   "volcanion",
+   "cinderace",
+   "volcarona",
+   "gougingfire"
+  ],
+  "types": [
+   "fire"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/0a1e26dd552229be",
+  "link_verified": false,
+  "species": [
+   "sandslashalola",
+   "chienpao",
+   "ninetalesalola",
+   "mamoswine",
+   "cloyster",
+   "kyurem"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "invalid: Chien-Pao is banned."
+ },
+ {
+  "url": "https://pokepast.es/65db8aeabddd7f19",
+  "link_verified": false,
+  "species": [
+   "terapagos",
+   "braviary",
+   "blissey",
+   "ditto",
+   "ursaluna",
+   "zoroarkhisui"
+  ],
+  "types": [
+   "normal"
+  ],
+  "status": "duplicate of candidates/normal_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/9b5e24b0ccbca0eb",
+  "link_verified": false,
+  "species": [
+   "ironhands",
+   "zapdos",
+   "rotomwash",
+   "magnezone",
+   "sandyshocks",
+   "galvantula"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "duplicate of candidates/electric_3.txt"
+ },
+ {
+  "url": "https://pokepast.es/fe796f467ffa1f44",
+  "link_verified": false,
+  "species": [
+   "volcarona",
+   "frosmoth",
+   "scizor",
+   "araquanid",
+   "kleavor",
+   "forretress"
+  ],
+  "types": [
+   "bug"
+  ],
+  "status": "kept",
+  "file": "bug_5.txt",
+  "type": "bug"
+ },
+ {
+  "url": "https://pokepast.es/a0ec59b10882a6c3",
+  "link_verified": false,
+  "species": [
+   "ragingbolt",
+   "ironhands",
+   "rotomwash",
+   "regieleki",
+   "sandyshocks",
+   "zapdos"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "duplicate of candidates/electric_6.txt"
+ },
+ {
+  "url": "https://pokepast.es/cf226329f7fabec9",
+  "link_verified": false,
+  "species": [
+   "pincurchin",
+   "ironhands",
+   "ragingbolt",
+   "raichualola",
+   "rotomwash",
+   "regieleki"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_9.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/c557f2b1897db7f8",
+  "link_verified": false,
+  "species": [
+   "ninetales",
+   "ogerponhearthflame",
+   "gougingfire",
+   "cinderace",
+   "ceruledge",
+   "heatran"
+  ],
+  "types": [
+   "fire"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/bfc95724344c0b6b",
+  "link_verified": false,
+  "species": [
+   "ceruledge",
+   "volcanion",
+   "ogerponhearthflame",
+   "gougingfire",
+   "heatran",
+   "cinderace"
+  ],
+  "types": [
+   "fire"
+  ],
+  "status": "invalid: Gouging Fire is banned."
+ },
+ {
+  "url": "https://pokepast.es/386ed37b4adcce64",
+  "link_verified": false,
+  "species": [
+   "dragapult",
+   "fluttermane",
+   "gholdengo",
+   "ceruledge",
+   "sinistchamasterpiece",
+   "zoroarkhisui"
+  ],
+  "types": [
+   "ghost"
+  ],
+  "status": "kept",
+  "file": "ghost_4.txt",
+  "type": "ghost"
+ },
+ {
+  "url": "https://pokepast.es/f29c033915284dbc",
+  "link_verified": false,
+  "species": [
+   "ogerponhearthflame",
+   "meowscarada",
+   "sinistchamasterpiece",
+   "amoonguss",
+   "whimsicott",
+   "rillaboom"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "duplicate of candidates/grass_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/fad2b35f3c54406b",
+  "link_verified": false,
+  "species": [
+   "hippowdon",
+   "excadrill",
+   "landorus",
+   "mamoswine",
+   "clodsire",
+   "sandyshocks"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "duplicate of candidates/ground_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/42debb7ec40c2b7a",
+  "link_verified": false,
+  "species": [
+   "hippowdon",
+   "clodsire",
+   "landorus",
+   "garchomp",
+   "excadrill",
+   "mamoswine"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "duplicate of candidates/ground_5.txt"
+ },
+ {
+  "url": "https://pokepast.es/f45eb5ef65187eb5",
+  "link_verified": false,
+  "species": [
+   "landorus",
+   "irontreads",
+   "greattusk",
+   "mamoswine",
+   "clodsire",
+   "gliscor"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "invalid: Gliscor is banned."
+ },
+ {
+  "url": "https://pokepast.es/1e7886356284b801",
+  "link_verified": false,
+  "species": [
+   "sandslashalola",
+   "weavile",
+   "ninetalesalola",
+   "mamoswine",
+   "cloyster",
+   "kyurem"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "duplicate of candidates/ice_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/74bf8902c51bca68",
+  "link_verified": false,
+  "species": [
+   "braviary",
+   "ditto",
+   "terapagos",
+   "ursaluna",
+   "zoroarkhisui",
+   "blissey"
+  ],
+  "types": [
+   "normal"
+  ],
+  "status": "duplicate of candidates/normal_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/fa8ce49583e3391d",
+  "link_verified": false,
+  "species": [
+   "tyranitar",
+   "ironboulder",
+   "terrakion",
+   "glimmora",
+   "garganacl",
+   "ogerponcornerstone"
+  ],
+  "types": [
+   "rock"
+  ],
+  "status": "kept",
+  "file": "rock_1.txt",
+  "type": "rock"
+ },
+ {
+  "url": "https://pokepast.es/901d88a3860a0ffb",
+  "link_verified": false,
+  "species": [
+   "ninetalesalola",
+   "piloswine",
+   "kyurem",
+   "weavile",
+   "avalugg",
+   "sandslashalola"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "kept",
+  "file": "ice_4.txt",
+  "type": "ice"
+ },
+ {
+  "url": "https://pokepast.es/9fdd61855370364c",
+  "link_verified": false,
+  "species": [
+   "quagsire",
+   "clodsire",
+   "landorus",
+   "mamoswine",
+   "greattusk",
+   "sandyshocks"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "kept",
+  "file": "ground_8.txt",
+  "type": "ground"
+ },
+ {
+  "url": "https://pokepast.es/9b231ee729e59449",
+  "link_verified": false,
+  "species": [
+   "fluttermane",
+   "spectrier",
+   "gholdengo",
+   "dragapult",
+   "brambleghast",
+   "ceruledge"
+  ],
+  "types": [
+   "ghost"
+  ],
+  "status": "duplicate of samples/ghost_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/74188a2850f539fe",
+  "link_verified": false,
+  "species": [
+   "fluttermane",
+   "gholdengo",
+   "ceruledge",
+   "mimikyu",
+   "houndstone",
+   "brambleghast"
+  ],
+  "types": [
+   "ghost"
+  ],
+  "status": "kept",
+  "file": "ghost_5.txt",
+  "type": "ghost"
+ },
+ {
+  "url": "https://pokepast.es/207df93d8514cd81",
+  "link_verified": false,
+  "species": [
+   "garganacl",
+   "glimmora",
+   "ironboulder",
+   "arcaninehisui",
+   "tyranitar",
+   "ogerponcornerstone"
+  ],
+  "types": [
+   "rock"
+  ],
+  "status": "kept",
+  "file": "rock_2.txt",
+  "type": "rock"
+ },
+ {
+  "url": "https://pokepast.es/a56f2f4a033b17b3",
+  "link_verified": false,
+  "species": [
+   "dewgong",
+   "kyurem",
+   "ninetalesalola",
+   "avalugg",
+   "weavile",
+   "cetitan"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "kept",
+  "file": "ice_5.txt",
+  "type": "ice"
+ },
+ {
+  "url": "https://pokepast.es/44e3576c5e07346f",
+  "link_verified": false,
+  "species": [
+   "volcarona",
+   "cinderace",
+   "ceruledge",
+   "ninetales",
+   "heatran",
+   "ogerponhearthflame"
+  ],
+  "types": [
+   "fire"
+  ],
+  "status": "duplicate of samples/fire_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/628a6f0e651dbe9e",
+  "link_verified": false,
+  "species": [
+   "lokix",
+   "volcarona",
+   "kleavor",
+   "scizor",
+   "forretress",
+   "ribombee"
+  ],
+  "types": [
+   "bug"
+  ],
+  "status": "kept",
+  "file": "bug_6.txt",
+  "type": "bug"
+ },
+ {
+  "url": "https://pokepast.es/409402a05f97ec73",
+  "link_verified": false,
+  "species": [
+   "fluttermane",
+   "spectrier",
+   "dragapult",
+   "gholdengo",
+   "sinistchamasterpiece",
+   "zoroarkhisui"
+  ],
+  "types": [
+   "ghost"
+  ],
+  "status": "kept",
+  "file": "ghost_6.txt",
+  "type": "ghost"
+ },
+ {
+  "url": "https://pokepast.es/9ab79e5247989f8d",
+  "link_verified": false,
+  "species": [
+   "meowscarada",
+   "ogerponhearthflame",
+   "breloom",
+   "brambleghast",
+   "whimsicott",
+   "sinistchamasterpiece"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "kept",
+  "file": "grass_9.txt",
+  "type": "grass"
+ },
+ {
+  "url": "https://pokepast.es/6e6299dd2cd62a46",
+  "link_verified": false,
+  "species": [
+   "chesnaught",
+   "rillaboom",
+   "meowscarada",
+   "sinistcha",
+   "ogerponcornerstone",
+   "toedscruel"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "kept",
+  "file": "grass_10.txt",
+  "type": "grass"
+ },
+ {
+  "url": "https://pokepast.es/3f96d8c7f8f0bb44",
+  "link_verified": false,
+  "species": [
+   "articuno",
+   "froslass",
+   "ninetalesalola",
+   "avalugg",
+   "kyurem",
+   "piloswine"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "kept",
+  "file": "ice_6.txt",
+  "type": "ice"
+ },
+ {
+  "url": "https://pokepast.es/db46a49f65aff0c0",
+  "link_verified": false,
+  "species": [
+   "ogerpon",
+   "meowscarada",
+   "ironleaves",
+   "amoonguss",
+   "hydrapple",
+   "whimsicott"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "duplicate of candidates/grass_7.txt"
+ },
+ {
+  "url": "https://pokepast.es/41b07574eb8f9fea",
+  "link_verified": false,
+  "species": [
+   "fluttermane",
+   "spectrier",
+   "froslass",
+   "dragapult",
+   "ceruledge",
+   "gholdengo"
+  ],
+  "types": [
+   "ghost"
+  ],
+  "status": "duplicate of candidates/ghost_2.txt"
+ },
+ {
+  "url": "https://pokepast.es/1517bb3fe43be6c3",
+  "link_verified": false,
+  "species": [
+   "torterra",
+   "meowscarada",
+   "rillaboom",
+   "brambleghast",
+   "breloom",
+   "ogerponhearthflame"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "kept",
+  "file": "grass_11.txt",
+  "type": "grass"
+ },
+ {
+  "url": "https://pokepast.es/5e8481a40b762d09",
+  "link_verified": false,
+  "species": [
+   "smeargle",
+   "ursaluna",
+   "zoroarkhisui",
+   "terapagosterastal",
+   "porygon2",
+   "indeedee"
+  ],
+  "types": [
+   "normal"
+  ],
+  "status": "kept",
+  "file": "normal_4.txt",
+  "type": "normal"
+ },
+ {
+  "url": "https://pokepast.es/d0ced82ba5567217",
+  "link_verified": false,
+  "species": [
+   "zarude",
+   "meowscarada",
+   "brambleghast",
+   "ogerponhearthflame",
+   "amoonguss",
+   "sinistcha"
+  ],
+  "types": [
+   "grass"
+  ],
+  "status": "kept",
+  "file": "grass_12.txt",
+  "type": "grass"
+ },
+ {
+  "url": "https://pokepast.es/f4648c3124e7d8a8",
+  "link_verified": false,
+  "species": [
+   "lokix",
+   "volcarona",
+   "kleavor",
+   "scizor",
+   "forretress",
+   "araquanid"
+  ],
+  "types": [
+   "bug"
+  ],
+  "status": "invalid: \"knockoffuturn\" is an invalid move. | \"leechlifepoisonjab\" is an invalid move."
+ },
+ {
+  "url": "https://pokepast.es/6d243af0894282de",
+  "link_verified": false,
+  "species": [
+   "ragingbolt",
+   "ironhands",
+   "rotomwash",
+   "zapdos",
+   "regieleki",
+   "pawmot"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_10.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/86fadd15fab6ae84",
+  "link_verified": false,
+  "species": [
+   "volcarona",
+   "ogerponhearthflame",
+   "ceruledge",
+   "ninetales",
+   "heatran",
+   "cinderace"
+  ],
+  "types": [
+   "fire"
+  ],
+  "status": "duplicate of samples/fire_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/03b260cd8a6608de",
+  "link_verified": false,
+  "species": [
+   "ninetalesalola",
+   "kyurem",
+   "mamoswine",
+   "avalugg",
+   "weavile",
+   "froslass"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "kept",
+  "file": "ice_7.txt",
+  "type": "ice"
+ },
+ {
+  "url": "https://pokepast.es/06810d7029240cde",
+  "link_verified": false,
+  "species": [
+   "ninetalesalola",
+   "kyurem",
+   "dewgong",
+   "cetitan",
+   "sandslashalola",
+   "froslass"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "kept",
+  "file": "ice_8.txt",
+  "type": "ice"
+ },
+ {
+  "url": "https://pokepast.es/89d6dd2893139de2",
+  "link_verified": false,
+  "species": [
+   "articuno",
+   "froslass",
+   "ninetalesalola",
+   "avalugg",
+   "kyurem",
+   "piloswine"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "duplicate of candidates/ice_6.txt"
+ },
+ {
+  "url": "https://pokepast.es/5c1e14bd237da00a",
+  "link_verified": false,
+  "species": [
+   "regieleki",
+   "pincurchin",
+   "ironhands",
+   "ragingbolt",
+   "oricoriopompom",
+   "rotomwash"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_11.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/71540f0c2cfb2a09",
+  "link_verified": false,
+  "species": [
+   "regieleki",
+   "galvantula",
+   "ironhands",
+   "ragingbolt",
+   "oricoriopompom",
+   "rotomwash"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_12.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/fc5d42980e0be9d7",
+  "link_verified": false,
+  "species": [
+   "sandyshocks",
+   "regieleki",
+   "ironhands",
+   "ragingbolt",
+   "rotomwash",
+   "oricoriopompom"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_13.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/8add241657534698",
+  "link_verified": false,
+  "species": [
+   "regieleki",
+   "ironthorns",
+   "ironhands",
+   "ragingbolt",
+   "oricoriopompom",
+   "rotomwash"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_14.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/cc0af7da387d44a9",
+  "link_verified": false,
+  "species": [
+   "regieleki",
+   "pawmot",
+   "ironhands",
+   "ragingbolt",
+   "oricoriopompom",
+   "rotomwash"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "kept",
+  "file": "electric_15.txt",
+  "type": "electric"
+ },
+ {
+  "url": "https://pokepast.es/25b5554d481120ba",
+  "link_verified": false,
+  "species": [
+   "kyurem",
+   "ninetalesalola",
+   "mamoswine",
+   "froslass",
+   "frosmoth",
+   "avalugg"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "kept",
+  "file": "ice_9.txt",
+  "type": "ice"
+ },
+ {
+  "url": "https://pokepast.es/bf9a3b46f58957de",
+  "link_verified": false,
+  "species": [
+   "ninetalesalola",
+   "mamoswine",
+   "froslass",
+   "kyurem",
+   "sandslashalola",
+   "cloyster"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "kept",
+  "file": "ice_10.txt",
+  "type": "ice"
+ },
+ {
+  "url": "https://pokepast.es/45a1e58c47b5301e",
+  "link_verified": false,
+  "species": [
+   "blissey",
+   "porygon2",
+   "ursaluna",
+   "terapagos",
+   "ditto",
+   "zoroarkhisui"
+  ],
+  "types": [
+   "normal"
+  ],
+  "status": "duplicate of samples/normal_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/318385eb4a62ad31",
+  "link_verified": false,
+  "species": [
+   "regieleki",
+   "pincurchin",
+   "ironhands",
+   "ragingbolt",
+   "rotomwash",
+   "oricoriopompom"
+  ],
+  "types": [
+   "electric"
+  ],
+  "status": "duplicate of candidates/electric_11.txt"
+ },
+ {
+  "url": "https://pokepast.es/1038843fde08b219",
+  "link_verified": false,
+  "species": [
+   "vivillontundra",
+   "scizor",
+   "lokix",
+   "forretress",
+   "kleavor",
+   "araquanid"
+  ],
+  "types": [
+   "bug"
+  ],
+  "status": "kept",
+  "file": "bug_7.txt",
+  "type": "bug"
+ },
+ {
+  "url": "https://pokepast.es/fadf7533e6c03be4",
+  "link_verified": false,
+  "species": [
+   "staraptor",
+   "zoroarkhisui",
+   "ursaluna",
+   "blissey",
+   "porygon2",
+   "terapagos"
+  ],
+  "types": [
+   "normal"
+  ],
+  "status": "kept",
+  "file": "normal_5.txt",
+  "type": "normal"
+ },
+ {
+  "url": "https://pokepast.es/4320fc03d7d71657",
+  "link_verified": false,
+  "species": [
+   "ninetalesalola",
+   "kyurem",
+   "cetitan",
+   "cloyster",
+   "sandslashalola",
+   "mamoswine"
+  ],
+  "types": [
+   "ice"
+  ],
+  "status": "duplicate of samples/ice_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/af0e4ff44b448cc0",
+  "link_verified": false,
+  "species": [
+   "landorus",
+   "greattusk",
+   "clodsire",
+   "irontreads",
+   "quagsire",
+   "mamoswine"
+  ],
+  "types": [
+   "ground"
+  ],
+  "status": "duplicate of candidates/ground_3.txt"
+ },
+ {
+  "url": "https://pokepast.es/6015e721169fbe81",
+  "link_verified": false,
+  "species": [
+   "araquanid",
+   "kleavor",
+   "lokix",
+   "scizor",
+   "volcarona",
+   "slitherwing"
+  ],
+  "types": [
+   "bug"
+  ],
+  "status": "duplicate of samples/bug_1.txt"
+ },
+ {
+  "url": "https://pokepast.es/f2accbc34ff09a66",
+  "link_verified": false,
+  "species": [
+   "gholdengo",
+   "ceruledge",
+   "fluttermane",
+   "spectrier",
+   "dragapult",
+   "brambleghast"
+  ],
+  "types": [
+   "ghost"
+  ],
+  "status": "duplicate of samples/ghost_1.txt"
+ }
+]

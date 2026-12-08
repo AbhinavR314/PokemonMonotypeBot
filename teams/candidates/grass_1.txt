@@ -1,0 +1,61 @@
+Ogerpon-Hearthflame (F) @ Hearthflame Mask
+Ability: Mold Breaker
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Ivy Cudgel
+- Horn Leech
+- Play Rough
+
+Meowscarada @ Choice Scarf
+Ability: Protean
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Flower Trick
+- Knock Off
+- Play Rough
+- U-turn
+
+Sinistcha-Masterpiece @ Leftovers
+Ability: Heatproof
+Tera Type: Grass
+EVs: 252 HP / 160 Def / 96 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Strength Sap
+- Shadow Ball
+- Matcha Gotcha
+
+Amoonguss @ Rocky Helmet
+Ability: Regenerator
+Tera Type: Grass
+EVs: 240 HP / 164 Def / 104 SpD
+Calm Nature
+IVs: 0 Atk
+- Foul Play
+- Sludge Bomb
+- Synthesis
+- Spore
+
+Whimsicott @ Pixie Plate
+Ability: Prankster
+Tera Type: Grass
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Moonblast
+- Energy Ball
+- U-turn
+- Memento
+
+Rillaboom @ Choice Band
+Ability: Grassy Surge
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Grassy Glide
+- Wood Hammer
+- Knock Off
+- U-turn

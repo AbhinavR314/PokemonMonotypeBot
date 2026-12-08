@@ -1,0 +1,68 @@
+Flutter Mane @ Choice Specs
+Ability: Protosynthesis
+Shiny: Yes
+Tera Type: Ghost
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Moonblast
+- Shadow Ball
+- Psyshock
+- Thunderbolt
+
+Gholdengo @ Colbur Berry
+Ability: Good as Gold
+Shiny: Yes
+Tera Type: Steel
+EVs: 208 HP / 252 SpD / 48 Spe
+Calm Nature
+IVs: 0 Atk
+- Make It Rain
+- Hex
+- Thunder Wave
+- Recover
+
+Sinistcha @ Leftovers
+Ability: Heatproof
+Shiny: Yes
+Tera Type: Grass
+EVs: 252 HP / 160 Def / 96 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Matcha Gotcha
+- Shadow Ball
+- Substitute
+
+Dragapult @ Choice Scarf
+Ability: Infiltrator
+Shiny: Yes
+Tera Type: Dragon
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Dragon Darts
+- Sucker Punch
+- Phantom Force
+- U-turn
+
+Spectrier @ Leftovers
+Ability: Grim Neigh
+Tera Type: Ghost
+EVs: 64 HP / 164 Def / 64 SpA / 216 Spe
+Timid Nature
+IVs: 0 Atk
+- Hex
+- Will-O-Wisp
+- Substitute
+- Nasty Plot
+
+Zoroark-Hisui @ Life Orb
+Ability: Illusion
+Shiny: Yes
+Tera Type: Normal
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Poltergeist
+- Shadow Sneak
+- Low Kick

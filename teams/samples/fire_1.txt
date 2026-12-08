@@ -1,0 +1,55 @@
+Volcarona @ Heavy-Duty Boots  
+Ability: Flame Body  
+EVs: 212 HP / 252 Def / 44 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Quiver Dance  
+- Flamethrower  
+- Will-O-Wisp  
+- Morning Sun  
+
+Ninetales @ Heat Rock  
+Ability: Drought  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Weather Ball  
+- Will-O-Wisp  
+- Healing Wish  
+- Encore  
+
+Ogerpon-Hearthflame (F) @ Hearthflame Mask  
+Ability: Mold Breaker  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Ivy Cudgel  
+- Power Whip  
+- Trailblaze  
+
+Heatran @ Air Balloon  
+Ability: Flash Fire  
+EVs: 252 HP / 228 SpD / 28 Spe  
+Sassy Nature  
+- Lava Plume  
+- Earth Power  
+- Heavy Slam  
+- Stealth Rock  
+
+Ceruledge @ Focus Sash  
+Ability: Weak Armor  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Swords Dance  
+- Poltergeist  
+- Bitter Blade  
+- Shadow Sneak  
+
+Cinderace @ Heavy-Duty Boots  
+Ability: Libero  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Pyro Ball  
+- High Jump Kick  
+- Sucker Punch  
+- Court Change

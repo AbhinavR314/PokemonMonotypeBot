@@ -1,0 +1,62 @@
+Regieleki @ Choice Band
+Ability: Transistor
+Tera Type: Electric
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Supercell Slam
+- Extreme Speed
+- Rapid Spin
+- Explosion
+
+Raging Bolt @ Leftovers
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 124 HP / 252 SpA / 132 Spe
+Modest Nature
+IVs: 20 Atk
+- Thunderbolt
+- Dragon Pulse
+- Thunderclap
+- Calm Mind
+
+Iron Hands @ Shuca Berry
+Ability: Quark Drive
+Tera Type: Electric
+EVs: 100 Atk / 116 Def / 252 SpD / 40 Spe
+Adamant Nature
+- Swords Dance
+- Drain Punch
+- Supercell Slam
+- Ice Punch
+
+Iron Thorns @ Air Balloon
+Ability: Quark Drive
+Tera Type: Rock
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Dragon Dance
+- Earthquake
+- Fire Punch
+- Rock Blast
+
+Rotom-Wash @ Leftovers
+Ability: Levitate
+Tera Type: Electric
+EVs: 248 HP / 212 Def / 48 Spe
+Bold Nature
+IVs: 0 Atk
+- Will-O-Wisp
+- Hydro Pump
+- Volt Switch
+- Pain Split
+
+Zapdos @ Heavy-Duty Boots
+Ability: Static
+Tera Type: Electric
+EVs: 104 HP / 252 SpA / 152 Spe
+Timid Nature
+IVs: 0 Atk
+- Volt Switch
+- Hurricane
+- Heat Wave
+- Roost

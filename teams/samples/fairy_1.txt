@@ -1,0 +1,62 @@
+Flutter Mane @ Choice Specs  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Shadow Ball  
+- Power Gem  
+- Thunderbolt  
+
+Iron Valiant @ Life Orb  
+Ability: Quark Drive  
+Tera Type: Fairy  
+EVs: 4 HP / 252 Atk / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Ice Punch  
+- Shadow Sneak  
+- Swords Dance  
+
+Azumarill @ Sitrus Berry  
+Ability: Huge Power  
+Tera Type: Water  
+EVs: 84 HP / 252 Atk / 172 Spe  
+Adamant Nature  
+- Belly Drum  
+- Aqua Jet  
+- Play Rough  
+- Knock Off  
+
+Klefki @ Light Clay  
+Ability: Prankster  
+Tera Type: Steel  
+EVs: 252 HP / 200 Def / 56 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Reflect  
+- Light Screen  
+- Spikes  
+- Thunder Wave  
+
+Hatterene (F) @ Leftovers  
+Ability: Magic Bounce  
+Tera Type: Psychic  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+- Calm Mind  
+- Psyshock  
+- Draining Kiss  
+- Nuzzle  
+
+Primarina @ Choice Specs  
+Ability: Torrent  
+Tera Type: Water  
+EVs: 168 HP / 252 SpA / 88 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Hydro Pump  
+- Moonblast  
+- Psychic Noise  
+- Draining Kiss

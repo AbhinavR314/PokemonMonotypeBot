@@ -1,0 +1,55 @@
+Clodsire @ Black Sludge  
+Ability: Unaware  
+EVs: 252 HP / 216 Def / 40 SpD  
+Impish Nature  
+- Stealth Rock  
+- Earthquake  
+- Toxic  
+- Recover  
+
+Weezing-Galar @ Black Sludge  
+Ability: Levitate  
+EVs: 248 HP / 252 Def / 8 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Strange Steam  
+- Defog  
+- Pain Split  
+- Will-O-Wisp  
+
+Slowking-Galar @ Assault Vest  
+Ability: Regenerator  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Sassy Nature  
+- Future Sight  
+- Ice Beam  
+- Flamethrower  
+- Earthquake  
+
+Toxapex @ Heavy-Duty Boots  
+Ability: Regenerator  
+EVs: 248 HP / 252 Def / 8 SpA  
+Bold Nature  
+IVs: 0 Atk  
+- Toxic  
+- Surf  
+- Haze  
+- Recover  
+
+Muk-Alola @ Black Sludge  
+Ability: Poison Touch  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Careful Nature  
+- Rest  
+- Sleep Talk  
+- Poison Jab  
+- Knock Off  
+
+Sneasler @ Air Balloon  
+Ability: Unburden  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Acrobatics  
+- Throat Chop  
+- Swords Dance

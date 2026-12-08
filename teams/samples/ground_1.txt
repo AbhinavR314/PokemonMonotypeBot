@@ -1,0 +1,55 @@
+Hippowdon @ Eject Button  
+Ability: Sand Stream  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Earthquake  
+- Whirlwind  
+- Stealth Rock  
+- Slack Off  
+
+Excadrill @ Choice Band  
+Ability: Sand Rush  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Iron Head  
+- Rock Slide  
+- X-Scissor  
+
+Mamoswine @ Assault Vest  
+Ability: Thick Fat  
+EVs: 252 Atk / 116 SpD / 140 Spe  
+Adamant Nature  
+- Ice Shard  
+- Icicle Crash  
+- Earthquake  
+- Smack Down  
+
+Clodsire @ Heavy-Duty Boots  
+Ability: Water Absorb  
+Tera Type: Poison  
+EVs: 248 HP / 232 Def / 28 SpD  
+Impish Nature  
+- Earthquake  
+- Toxic  
+- Poison Jab  
+- Recover  
+
+Landorus (M) @ Life Orb  
+Ability: Sheer Force  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Gravity  
+- Earth Power  
+- Focus Blast  
+- Sludge Wave  
+
+Great Tusk @ Choice Scarf  
+Ability: Protosynthesis  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Headlong Rush  
+- Supercell Slam  
+- Knock Off

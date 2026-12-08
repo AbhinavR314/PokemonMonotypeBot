@@ -1,0 +1,59 @@
+Hatterene (F) @ Leftovers
+Ability: Magic Bounce
+Tera Type: Psychic
+EVs: 252 HP / 204 Def / 52 Spe
+Bold Nature
+- Calm Mind
+- Psyshock
+- Draining Kiss
+- Mystical Fire
+
+Latios (M) @ Choice Specs
+Ability: Levitate
+Tera Type: Dragon
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Luster Purge
+- Thunderbolt
+- Draco Meteor
+- Ice Beam
+
+Indeedee (M) @ Choice Scarf
+Ability: Psychic Surge
+Tera Type: Psychic
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Expanding Force
+- Dazzling Gleam
+- Trick
+- Healing Wish
+
+Iron Boulder @ Heavy-Duty Boots
+Ability: Quark Drive
+Tera Type: Rock
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Mighty Cleave
+- Swords Dance
+- Earthquake
+- Close Combat
+
+Metagross @ Leftovers
+Ability: Clear Body
+Tera Type: Steel
+EVs: 252 HP / 160 Atk / 96 Spe
+Adamant Nature
+- Stealth Rock
+- Psychic Fangs
+- Knock Off
+- Heavy Slam
+
+Hoopa-Unbound @ Choice Band
+Ability: Magician
+Tera Type: Psychic
+EVs: 248 Atk / 8 SpD / 252 Spe
+Adamant Nature
+- Hyperspace Fury
+- Zen Headbutt
+- Drain Punch
+- Trick

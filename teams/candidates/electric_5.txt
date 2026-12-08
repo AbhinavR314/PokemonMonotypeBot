@@ -1,0 +1,63 @@
+Zapdos @ Heavy-Duty Boots
+Ability: Static
+Tera Type: Electric
+EVs: 148 HP / 252 SpA / 108 Spe
+Modest Nature
+IVs: 0 Atk
+- Tailwind
+- Discharge
+- Heat Wave
+- Hurricane
+
+Sandy Shocks @ Choice Scarf
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Earth Power
+- Power Gem
+- Spikes
+- Volt Switch
+
+Rotom-Wash @ Leftovers
+Ability: Levitate
+Tera Type: Electric
+EVs: 252 HP / 216 Def / 40 SpA
+Bold Nature
+IVs: 0 Atk
+- Pain Split
+- Hydro Pump
+- Volt Switch
+- Will-O-Wisp
+
+Iron Hands @ Shuca Berry
+Ability: Quark Drive
+Tera Type: Fighting
+EVs: 252 HP / 164 Def / 92 Spe
+Adamant Nature
+- Swords Dance
+- Drain Punch
+- Ice Punch
+- Earthquake
+
+Magnezone @ Assault Vest
+Ability: Analytic
+Tera Type: Electric
+EVs: 108 HP / 160 SpA / 236 SpD / 4 Spe
+Modest Nature
+IVs: 0 Atk
+- Discharge
+- Flash Cannon
+- Body Press
+- Volt Switch
+
+Pawmot @ Punching Glove
+Ability: Iron Fist
+Tera Type: Electric
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Mach Punch
+- Thunder Punch
+- Ice Punch
+- Revival Blessing

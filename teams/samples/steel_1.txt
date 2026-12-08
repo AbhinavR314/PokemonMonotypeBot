@@ -1,0 +1,56 @@
+Archaludon @ Choice Scarf  
+Ability: Stamina  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Draco Meteor  
+- Thunder Wave  
+- Flash Cannon  
+- Thunderbolt  
+
+Gholdengo @ Heavy-Duty Boots  
+Ability: Good as Gold  
+EVs: 240 HP / 220 SpD / 48 Spe  
+Calm Nature  
+IVs: 0 Atk  
+- Thunder Wave  
+- Hex  
+- Nasty Plot  
+- Recover  
+
+Heatran @ Air Balloon  
+Ability: Flash Fire  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Stealth Rock  
+- Lava Plume  
+- Earth Power  
+- Power Gem  
+
+Iron Treads @ Air Balloon  
+Ability: Quark Drive  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Ice Spinner  
+- Knock Off  
+- Rapid Spin  
+
+Skarmory @ Rocky Helmet  
+Ability: Sturdy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+- Body Press  
+- Spikes  
+- Whirlwind  
+- Roost  
+
+Scizor @ Metal Coat  
+Ability: Technician  
+EVs: 116 HP / 252 Atk / 140 Spe  
+Adamant Nature  
+- Swords Dance  
+- Bullet Punch  
+- Close Combat  
+- Knock Off

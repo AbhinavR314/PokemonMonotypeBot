@@ -1,0 +1,56 @@
+Archaludon @ Leftovers  
+Ability: Stamina  
+EVs: 252 HP / 204 Def / 52 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Draco Meteor  
+- Body Press  
+- Thunder Wave  
+- Stealth Rock  
+
+Gholdengo @ Kasib Berry  
+Ability: Good as Gold  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Shadow Ball  
+- Make It Rain  
+- Recover  
+
+Heatran @ Choice Scarf  
+Ability: Flash Fire  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Flamethrower  
+- Flash Cannon  
+- Earth Power  
+- Power Gem  
+
+Iron Treads @ Air Balloon  
+Ability: Quark Drive  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Earthquake  
+- Ice Spinner  
+- Knock Off  
+- Rapid Spin  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+EVs: 252 HP / 4 Def / 252 SpD  
+Careful Nature  
+- Brave Bird  
+- Bulk Up  
+- Taunt  
+- Roost  
+
+Goodra-Hisui @ Leftovers  
+Ability: Shell Armor  
+EVs: 248 HP / 8 Def / 252 SpD  
+Careful Nature  
+- Heavy Slam  
+- Knock Off  
+- Dragon Tail  
+- Protect

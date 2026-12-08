@@ -1,0 +1,61 @@
+Urshifu-Rapid-Strike @ Choice Scarf
+Ability: Unseen Fist
+Tera Type: Fighting
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Close Combat
+- Surging Strikes
+- U-turn
+- Ice Spinner
+
+Alomomola @ Heavy-Duty Boots
+Ability: Regenerator
+Tera Type: Water
+EVs: 248 HP / 252 Def / 8 SpD
+Relaxed Nature
+IVs: 0 Spe
+- Flip Turn
+- Wish
+- Scald
+- Protect
+
+Gastrodon @ Heavy-Duty Boots
+Ability: Sticky Hold
+Tera Type: Water
+EVs: 252 HP / 4 Def / 252 SpD
+Calm Nature
+- Earth Power
+- Ice Beam
+- Stealth Rock
+- Recover
+
+Greninja @ Choice Specs
+Ability: Protean
+Tera Type: Water
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Dark Pulse
+- Ice Beam
+- Extrasensory
+- Sludge Wave
+
+Primarina @ Leftovers
+Ability: Torrent
+Tera Type: Water
+EVs: 252 HP / 196 Def / 60 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Psychic Noise
+- Surf
+- Draining Kiss
+
+Toxapex @ Black Sludge
+Ability: Regenerator
+Tera Type: Poison
+EVs: 248 HP / 48 Def / 212 SpD
+Impish Nature
+- Poison Jab
+- Toxic
+- Haze
+- Recover

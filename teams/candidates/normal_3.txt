@@ -1,0 +1,60 @@
+Braviary (M) @ Heavy-Duty Boots
+Ability: Defiant
+Tera Type: Normal
+EVs: 252 HP / 252 Def / 4 Spe
+Impish Nature
+- Brave Bird
+- Close Combat
+- Roost
+- Defog
+
+Zoroark-Hisui @ Choice Specs
+Ability: Illusion
+Tera Type: Normal
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Shadow Ball
+- Flamethrower
+- Focus Blast
+- Trick
+
+Blissey (F) @ Heavy-Duty Boots
+Ability: Natural Cure
+Tera Type: Normal
+EVs: 252 HP / 252 Def / 4 SpA
+Bold Nature
+IVs: 0 Atk
+- Seismic Toss
+- Shadow Ball
+- Soft-Boiled
+- Thunder Wave
+
+Cinccino @ Loaded Dice
+Ability: Technician
+Tera Type: Normal
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Rock Blast
+- Bullet Seed
+- Triple Axel
+- Tidy Up
+
+Porygon2 @ Eviolite
+Ability: Trace
+Tera Type: Normal
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Discharge
+- Ice Beam
+- Foul Play
+- Recover
+
+Ditto @ Choice Scarf
+Ability: Imposter
+Tera Type: Normal
+EVs: 248 HP / 8 Atk / 252 Def
+Relaxed Nature
+IVs: 0 Spe
+- Transform

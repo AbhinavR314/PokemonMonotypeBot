@@ -1,0 +1,57 @@
+Araquanid @ Heavy-Duty Boots  
+Ability: Water Bubble  
+EVs: 248 HP / 252 Def / 8 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Mirror Coat  
+- Infestation  
+- Sticky Web  
+- Surf  
+
+Kleavor @ Choice Scarf  
+Ability: Sharpness  
+Tera Type: Bug  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Stone Axe  
+- Close Combat  
+- Night Slash  
+- U-turn  
+
+Lokix @ Life Orb  
+Ability: Tinted Lens  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Leech Life  
+- First Impression  
+- Sucker Punch  
+- Knock Off  
+
+Scizor @ Heavy-Duty Boots  
+Ability: Technician  
+Tera Type: Bug  
+EVs: 40 HP / 252 Atk / 216 Spe  
+Adamant Nature  
+- Bullet Punch  
+- Close Combat  
+- Dual Wingbeat  
+- Swords Dance  
+
+Volcarona @ Heavy-Duty Boots  
+Ability: Flame Body  
+EVs: 4 Def / 252 SpA / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Quiver Dance  
+- Fiery Dance  
+- Psychic  
+- Morning Sun  
+
+Slither Wing @ Heavy-Duty Boots  
+Ability: Protosynthesis  
+EVs: 144 Atk / 140 SpD / 224 Spe  
+Jolly Nature  
+- Earthquake  
+- Morning Sun  
+- Close Combat  
+- Flare Blitz

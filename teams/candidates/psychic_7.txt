@@ -1,0 +1,63 @@
+Deoxys-Speed @ Expert Belt
+Ability: Pressure
+Tera Type: Psychic
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Nasty Plot
+- Expanding Force
+- Thunderbolt
+- Ice Beam
+
+Iron Boulder @ Choice Scarf
+Ability: Quark Drive
+Tera Type: Rock
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Mighty Cleave
+- Zen Headbutt
+- Earthquake
+- Close Combat
+
+Iron Crown @ Choice Specs
+Ability: Quark Drive
+Tera Type: Steel
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 20 Atk
+- Tachyon Cutter
+- Volt Switch
+- Expanding Force
+- Focus Blast
+
+Indeedee (M) @ Terrain Extender
+Ability: Psychic Surge
+Tera Type: Psychic
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Expanding Force
+- Dazzling Gleam
+- Encore
+- Healing Wish
+
+Hatterene (F) @ Leftovers
+Ability: Magic Bounce
+Tera Type: Psychic
+EVs: 252 HP / 204 Def / 52 Spe
+Bold Nature
+- Calm Mind
+- Psyshock
+- Draining Kiss
+- Nuzzle
+
+Armarouge @ Weakness Policy
+Ability: Weak Armor
+Tera Type: Fire
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Calm Mind
+- Expanding Force
+- Armor Cannon
+- Focus Blast

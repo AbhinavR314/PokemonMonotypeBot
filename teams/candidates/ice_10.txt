@@ -1,0 +1,62 @@
+Ninetales-Alola @ Choice Scarf
+Ability: Snow Warning
+Tera Type: Ice
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Moonblast
+- Freeze-Dry
+- Encore
+- Blizzard
+
+Mamoswine @ Focus Sash
+Ability: Thick Fat
+Tera Type: Ice
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Stealth Rock
+- Ice Shard
+- Earthquake
+- Knock Off
+
+Froslass (F) @ Focus Sash
+Ability: Cursed Body
+Tera Type: Ice
+EVs: 248 HP / 8 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Spikes
+- Taunt
+- Will-O-Wisp
+- Curse
+
+Kyurem @ Choice Specs
+Ability: Pressure
+Tera Type: Dragon
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Ice Beam
+- Freeze-Dry
+- Draco Meteor
+- Earth Power
+
+Sandslash-Alola @ Heavy-Duty Boots
+Ability: Slush Rush
+Tera Type: Ice
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Rapid Spin
+- Iron Head
+- Knock Off
+- Triple Axel
+
+Cloyster @ Heavy-Duty Boots
+Ability: Skill Link
+Tera Type: Water
+EVs: 252 Atk / 4 SpA / 252 Spe
+Naive Nature
+- Icicle Spear
+- Rock Blast
+- Shell Smash
+- Ice Beam

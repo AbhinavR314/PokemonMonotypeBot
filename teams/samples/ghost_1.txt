@@ -1,0 +1,62 @@
+Gholdengo @ Air Balloon  
+Ability: Good as Gold  
+Tera Type: Steel  
+EVs: 136 HP / 148 SpA / 224 Spe  
+Modest Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Shadow Ball  
+- Recover  
+- Make It Rain  
+
+Ceruledge @ Focus Sash  
+Ability: Weak Armor  
+Tera Type: Fire  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Close Combat  
+- Bitter Blade  
+- Shadow Sneak  
+- Swords Dance  
+
+Flutter Mane @ Choice Scarf  
+Ability: Protosynthesis  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Moonblast  
+- Shadow Ball  
+- Thunderbolt  
+- Power Gem  
+
+Spectrier @ Choice Specs  
+Ability: Grim Neigh  
+Tera Type: Ghost  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Shadow Ball  
+- Draining Kiss  
+- Psychic  
+- Will-O-Wisp  
+
+Dragapult @ Choice Band  
+Ability: Infiltrator  
+Tera Type: Dragon  
+EVs: 252 Atk / 4 Def / 252 Spe  
+Jolly Nature  
+- Dragon Darts  
+- Phantom Force  
+- Sucker Punch  
+- U-turn  
+
+Brambleghast @ Heavy-Duty Boots  
+Ability: Wind Rider  
+Tera Type: Grass  
+EVs: 236 HP / 252 Def / 20 Spe  
+Impish Nature  
+- Spikes  
+- Rapid Spin  
+- Strength Sap  
+- Power Whip

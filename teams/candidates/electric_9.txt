@@ -1,0 +1,62 @@
+Pincurchin @ Terrain Extender
+Ability: Electric Surge
+Tera Type: Electric
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+- Discharge
+- Scald
+- Spikes
+- Memento
+
+Iron Hands @ Assault Vest
+Ability: Quark Drive
+Tera Type: Fighting
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+- Drain Punch
+- Thunder Punch
+- Heavy Slam
+- Ice Punch
+
+Raging Bolt @ Heavy-Duty Boots
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 124 HP / 252 SpA / 132 Spe
+Modest Nature
+IVs: 20 Atk
+- Calm Mind
+- Rising Voltage
+- Draco Meteor
+- Thunderclap
+
+Raichu-Alola @ Life Orb
+Ability: Surge Surfer
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Nasty Plot
+- Thunderbolt
+- Psychic
+- Alluring Voice
+
+Rotom-Wash @ Leftovers
+Ability: Levitate
+Tera Type: Electric
+EVs: 248 HP / 212 Def / 48 Spe
+Bold Nature
+IVs: 0 Atk
+- Will-O-Wisp
+- Hydro Pump
+- Volt Switch
+- Foul Play
+
+Regieleki @ Heavy-Duty Boots
+Ability: Transistor
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Thunderbolt
+- Volt Switch
+- Rapid Spin
+- Thunder Wave

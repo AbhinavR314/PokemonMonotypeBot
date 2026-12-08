@@ -1,0 +1,63 @@
+Roaring Moon @ Choice Scarf
+Ability: Protosynthesis
+Tera Type: Dragon
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Outrage
+- Knock Off
+- Iron Head
+- U-turn
+
+Dragapult @ Choice Specs
+Ability: Infiltrator
+Tera Type: Dragon
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Draco Meteor
+- Shadow Ball
+- Flamethrower
+- Thunderbolt
+
+Archaludon @ Leftovers
+Ability: Stamina
+Tera Type: Steel
+EVs: 252 HP / 204 Def / 52 Spe
+Bold Nature
+IVs: 0 Atk
+- Flash Cannon
+- Body Press
+- Thunder Wave
+- Stealth Rock
+
+Raging Bolt @ Air Balloon
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 80 HP / 200 SpA / 12 SpD / 216 Spe
+Modest Nature
+IVs: 20 Atk
+- Calm Mind
+- Draco Meteor
+- Thunderbolt
+- Thunderclap
+
+Goodra-Hisui @ Leftovers
+Ability: Gooey
+Tera Type: Steel
+EVs: 248 HP / 8 Def / 252 SpD
+Careful Nature
+- Heavy Slam
+- Knock Off
+- Dragon Tail
+- Protect
+
+Latios (M) @ Expert Belt
+Ability: Levitate
+Tera Type: Dragon
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Luster Purge
+- Thunderbolt
+- Agility
+- Ice Beam

@@ -1,0 +1,61 @@
+Meowscarada @ Heavy-Duty Boots
+Ability: Protean
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Flower Trick
+- Triple Axel
+- Knock Off
+- U-turn
+
+Ting-Lu @ Leftovers
+Ability: Vessel of Ruin
+Tera Type: Dark
+EVs: 252 HP / 40 SpD / 216 Spe
+Careful Nature
+- Stealth Rock
+- Earthquake
+- Taunt
+- Ruination
+
+Samurott-Hisui @ Heavy-Duty Boots
+Ability: Sharpness
+Tera Type: Water
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Ceaseless Edge
+- Sacred Sword
+- Sucker Punch
+
+Sableye @ Heavy-Duty Boots
+Ability: Prankster
+Tera Type: Dark
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+IVs: 0 Atk
+- Will-O-Wisp
+- Encore
+- Recover
+- Night Shade
+
+Darkrai @ Heavy-Duty Boots
+Ability: Bad Dreams
+Tera Type: Dark
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Nasty Plot
+- Dark Pulse
+- Ice Beam
+- Focus Blast
+
+Hoopa-Unbound @ Choice Scarf
+Ability: Magician
+Tera Type: Psychic
+EVs: 252 SpA / 4 SpD / 252 Spe
+Hasty Nature
+- Knock Off
+- Focus Blast
+- Psychic
+- Thunderbolt

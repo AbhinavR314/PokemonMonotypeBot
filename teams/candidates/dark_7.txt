@@ -1,0 +1,60 @@
+Meowscarada @ Choice Band
+Ability: Protean
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Knock Off
+- Triple Axel
+- Flower Trick
+- Thunder Punch
+
+Ting-Lu @ Rocky Helmet
+Ability: Vessel of Ruin
+Tera Type: Dark
+EVs: 252 HP / 40 SpD / 216 Spe
+Careful Nature
+- Earthquake
+- Ruination
+- Stealth Rock
+- Taunt
+
+Muk-Alola @ Black Sludge
+Ability: Poison Touch
+Tera Type: Poison
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+- Poison Jab
+- Knock Off
+- Drain Punch
+- Protect
+
+Mandibuzz (F) @ Heavy-Duty Boots
+Ability: Overcoat
+Tera Type: Dark
+EVs: 248 HP / 244 Def / 16 Spe
+Impish Nature
+- Foul Play
+- U-turn
+- Roost
+- Defog
+
+Greninja @ Choice Scarf
+Ability: Protean
+Tera Type: Water
+EVs: 4 Atk / 252 SpA / 252 Spe
+Naive Nature
+- Surf
+- U-turn
+- Ice Beam
+- Extrasensory
+
+Darkrai @ Heavy-Duty Boots
+Ability: Bad Dreams
+Tera Type: Dark
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Nasty Plot
+- Dark Pulse
+- Ice Beam
+- Focus Blast

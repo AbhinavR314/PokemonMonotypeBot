@@ -1,0 +1,61 @@
+Azumarill @ Sitrus Berry
+Ability: Huge Power
+Tera Type: Water
+EVs: 252 HP / 252 Atk / 4 SpD
+Adamant Nature
+- Belly Drum
+- Aqua Jet
+- Knock Off
+- Play Rough
+
+Iron Valiant @ Life Orb
+Ability: Quark Drive
+Tera Type: Fairy
+EVs: 252 Atk / 4 SpA / 252 Spe
+Naive Nature
+- Close Combat
+- Ice Punch
+- Thunderbolt
+- Moonblast
+
+Klefki @ Light Clay
+Ability: Prankster
+Tera Type: Steel
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+IVs: 0 Atk
+- Spikes
+- Light Screen
+- Reflect
+- Foul Play
+
+Enamorus (F) @ Choice Scarf
+Ability: Contrary
+Tera Type: Fairy
+EVs: 4 Atk / 252 SpA / 252 Spe
+Naive Nature
+- Moonblast
+- Superpower
+- Earth Power
+- Mystical Fire
+
+Flutter Mane @ Choice Specs
+Ability: Protosynthesis
+Tera Type: Ghost
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Moonblast
+- Psyshock
+- Shadow Ball
+- Mystical Fire
+
+Tinkaton @ Air Balloon
+Ability: Mold Breaker
+Tera Type: Fairy
+EVs: 252 HP / 24 SpD / 232 Spe
+Jolly Nature
+- Stealth Rock
+- Gigaton Hammer
+- Encore
+- Thunder Wave

@@ -1,0 +1,66 @@
+Flutter Mane @ Choice Specs
+Ability: Protosynthesis
+Tera Type: Ghost
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Moonblast
+- Shadow Ball
+- Psyshock
+- Power Gem
+
+Iron Thugulus (Gholdengo) @ Choice Scarf
+Ability: Good as Gold
+Tera Type: Steel
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Make It Rain
+- Shadow Ball
+- Trick
+- Nasty Plot
+
+Zuko (Ceruledge) (M) @ Weakness Policy
+Ability: Weak Armor
+Shiny: Yes
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Bitter Blade
+- Close Combat
+- Swords Dance
+- Endure
+
+Mimikillu (Mimikyu) (M) @ Life Orb
+Ability: Disguise
+Shiny: Yes
+Tera Type: Ghost
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Play Rough
+- Shadow Sneak
+- Drain Punch
+
+Houndgoat (Houndstone) (M) @ Rocky Helmet
+Ability: Fluffy
+Shiny: Yes
+Tera Type: Ghost
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+IVs: 0 Atk
+- Pain Split
+- Will-O-Wisp
+- Roar
+- Body Press
+
+Punchline (Brambleghast) (M) @ Heavy-Duty Boots
+Ability: Wind Rider
+Shiny: Yes
+Tera Type: Grass
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+- Spikes
+- Rapid Spin
+- Power Whip
+- Strength Sap

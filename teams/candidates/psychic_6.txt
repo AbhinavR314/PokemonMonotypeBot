@@ -1,0 +1,61 @@
+Deoxys-Speed @ Light Clay
+Ability: Pressure
+Tera Type: Psychic
+EVs: 248 HP / 8 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Light Screen
+- Reflect
+- Psycho Boost
+- Stealth Rock
+
+Hoopa-Unbound @ Assault Vest
+Ability: Magician
+Tera Type: Psychic
+EVs: 240 HP / 16 SpA / 156 SpD / 96 Spe
+Mild Nature
+- Psychic
+- Knock Off
+- Focus Blast
+- Thunderbolt
+
+Iron Boulder @ Choice Scarf
+Ability: Quark Drive
+Tera Type: Rock
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Mighty Cleave
+- Zen Headbutt
+- Earthquake
+- Close Combat
+
+Hatterene (F) @ Leftovers
+Ability: Magic Bounce
+Tera Type: Psychic
+EVs: 252 HP / 204 Def / 52 Spe
+Bold Nature
+- Calm Mind
+- Psyshock
+- Draining Kiss
+- Nuzzle
+
+Armarouge @ Weakness Policy
+Ability: Weak Armor
+Tera Type: Fire
+EVs: 252 HP / 212 Def / 28 SpD / 16 Spe
+Bold Nature
+- Calm Mind
+- Aura Sphere
+- Stored Power
+- Armor Cannon
+
+Iron Crown @ Weakness Policy
+Ability: Quark Drive
+Tera Type: Steel
+EVs: 252 HP / 144 Def / 112 Spe
+Timid Nature
+IVs: 20 Atk
+- Calm Mind
+- Agility
+- Tachyon Cutter
+- Stored Power

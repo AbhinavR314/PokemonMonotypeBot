@@ -1,0 +1,64 @@
+Rotom-Wash @ Leftovers
+Ability: Levitate
+Tera Type: Electric
+EVs: 252 HP / 252 Def
+Bold Nature
+IVs: 0 Atk
+- Electric Terrain
+- Hydro Pump
+- Will-O-Wisp
+- Volt Switch
+
+Iron Hands @ Assault Vest
+Ability: Quark Drive
+Tera Type: Fighting
+EVs: 248 HP / 252 Atk / 8 SpD
+Adamant Nature
+- Drain Punch
+- Fake Out
+- Earthquake
+- Wild Charge
+
+Raging Bolt @ Eject Pack
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 252 HP / 252 SpA / 4 SpD
+Modest Nature
+IVs: 20 Atk
+- Thunderbolt
+- Calm Mind
+- Thunderclap
+- Draco Meteor
+
+Zapdos @ Heavy-Duty Boots
+Ability: Static
+Tera Type: Electric
+EVs: 248 HP / 252 SpA / 8 SpD
+Modest Nature
+IVs: 0 Atk
+- Roost
+- Hurricane
+- Volt Switch
+- Heat Wave
+
+Thundurus-Therian (M) @ Choice Specs
+Ability: Volt Absorb
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Volt Switch
+- Grass Knot
+- Psychic
+- Thunder
+
+Raikou @ Expert Belt
+Ability: Inner Focus
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Volt Switch
+- Aura Sphere
+- Scald
+- Thunderbolt

@@ -1,0 +1,63 @@
+Articuno @ Heavy-Duty Boots
+Ability: Pressure
+Tera Type: Ice
+EVs: 248 HP / 208 SpD / 52 Spe
+Calm Nature
+IVs: 0 Atk
+- Freeze-Dry
+- Roost
+- Substitute
+- Haze
+
+Froslass @ Focus Sash
+Ability: Cursed Body
+Tera Type: Ice
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Will-O-Wisp
+- Spikes
+- Shadow Ball
+- Destiny Bond
+
+Ninetales-Alola @ Choice Scarf
+Ability: Snow Warning
+Tera Type: Ice
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Blizzard
+- Moonblast
+- Freeze-Dry
+- Extrasensory
+
+Avalugg @ Heavy-Duty Boots
+Ability: Sturdy
+Tera Type: Ice
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+- Rapid Spin
+- Recover
+- Body Press
+- Iron Defense
+
+Kyurem @ Leftovers
+Ability: Pressure
+Tera Type: Ground
+EVs: 52 HP / 204 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Substitute
+- Protect
+- Freeze-Dry
+- Earth Power
+
+Piloswine @ Eviolite
+Ability: Thick Fat
+Tera Type: Ice
+EVs: 244 HP / 12 Atk / 252 SpD
+Careful Nature
+- Earthquake
+- Stealth Rock
+- Rock Slide
+- Rest

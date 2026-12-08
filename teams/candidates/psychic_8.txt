@@ -1,0 +1,55 @@
+Glorious Hole (Hoopa-Unbound) @ Assault Vest
+Ability: Magician
+EVs: 160 HP / 252 SpA / 96 Spe
+Gentle Nature
+- Expanding Force
+- Knock Off
+- Focus Blast
+- Thunderbolt
+
+Rapunzel (Hatterene) (F) @ Heavy-Duty Boots
+Ability: Magic Bounce
+EVs: 252 HP / 248 Def / 8 SpA
+Quiet Nature
+IVs: 0 Atk / 0 Spe
+- Mystical Fire
+- Calm Mind
+- Draining Kiss
+- Psyshock
+
+HM Strength (Iron Boulder) @ Choice Scarf
+Ability: Quark Drive
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Mighty Cleave
+- Zen Headbutt
+- Earthquake
+- Close Combat
+
+Awish Indeed (Indeedee) (M) @ Terrain Extender
+Ability: Psychic Surge
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Expanding Force
+- Dazzling Gleam
+- Shadow Ball
+- Healing Wish
+
+Bell Boy (Bronzong) @ Colbur Berry
+Ability: Levitate
+EVs: 192 HP / 252 Def / 64 SpD
+Impish Nature
+- Stealth Rock
+- Body Press
+- Heavy Slam
+- Iron Defense
+
+Ultramale (Gallade) (M) @ Life Orb
+Ability: Sharpness
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Psycho Cut
+- Sacred Sword
+- Night Slash
+- Agility

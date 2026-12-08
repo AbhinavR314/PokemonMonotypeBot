@@ -1,0 +1,61 @@
+Zarude @ Choice Scarf
+Ability: Leaf Guard
+Tera Type: Dark
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Rock Slide
+- U-turn
+- Knock Off
+- Close Combat
+
+Meowscarada @ Choice Band
+Ability: Protean
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Knock Off
+- Flower Trick
+- Triple Axel
+- Thunder Punch
+
+Brambleghast @ Heavy-Duty Boots
+Ability: Wind Rider
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Poltergeist
+- Rapid Spin
+- Spikes
+- Shadow Sneak
+
+Ogerpon-Hearthflame (F) @ Hearthflame Mask
+Ability: Mold Breaker
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Horn Leech
+- Stomping Tantrum
+- Ivy Cudgel
+
+Amoonguss @ Heavy-Duty Boots
+Ability: Regenerator
+Tera Type: Grass
+EVs: 240 HP / 164 Def / 104 SpD
+Calm Nature
+IVs: 0 Atk
+- Spore
+- Sludge Bomb
+- Synthesis
+- Foul Play
+
+Sinistcha @ Leftovers
+Ability: Heatproof
+Tera Type: Grass
+EVs: 252 HP / 80 Def / 176 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Strength Sap
+- Shadow Ball
+- Matcha Gotcha

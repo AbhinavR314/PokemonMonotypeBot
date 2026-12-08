@@ -1,0 +1,68 @@
+Vivillon-Tundra @ Focus Sash
+Ability: Compound Eyes
+Shiny: Yes
+Tera Type: Bug
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Hurricane
+- Quiver Dance
+- Energy Ball
+- Sleep Powder
+
+Scizor @ Life Orb
+Ability: Technician
+Shiny: Yes
+Tera Type: Bug
+EVs: 248 HP / 252 Atk / 8 SpD
+Adamant Nature
+- Close Combat
+- Bullet Punch
+- Swords Dance
+- U-turn
+
+Lokix @ Life Orb
+Ability: Tinted Lens
+Shiny: Yes
+Tera Type: Bug
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- U-turn
+- First Impression
+- Sucker Punch
+- Knock Off
+
+Forretress @ Rocky Helmet
+Ability: Sturdy
+Shiny: Yes
+Tera Type: Bug
+EVs: 252 HP / 4 Atk / 252 Def
+Relaxed Nature
+IVs: 0 Spe
+- Gyro Ball
+- Rapid Spin
+- Toxic Spikes
+- Spikes
+
+Kleavor @ Choice Band
+Ability: Sharpness
+Shiny: Yes
+Tera Type: Bug
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Night Slash
+- Stone Axe
+- U-turn
+- X-Scissor
+
+Araquanid @ Leftovers
+Ability: Water Bubble
+Shiny: Yes
+Tera Type: Water
+EVs: 248 HP / 252 SpA / 8 SpD
+Modest Nature
+IVs: 0 Atk
+- Ice Beam
+- Surf
+- Mirror Coat
+- Bug Buzz

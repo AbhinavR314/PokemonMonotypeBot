@@ -1,0 +1,60 @@
+Landorus (M) @ Life Orb
+Ability: Sheer Force
+Tera Type: Ground
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Earth Power
+- Focus Blast
+- Gravity
+- Nasty Plot
+
+Iron Treads @ Leftovers
+Ability: Quark Drive
+Tera Type: Ground
+EVs: 252 HP / 4 Def / 252 SpD
+Careful Nature
+- Earthquake
+- Rapid Spin
+- Heavy Slam
+- Stealth Rock
+
+Clodsire (M) @ Black Sludge
+Ability: Water Absorb
+Tera Type: Poison
+EVs: 252 HP / 24 Def / 232 SpD
+Careful Nature
+- Toxic Spikes
+- Earthquake
+- Recover
+- Toxic
+
+Mamoswine @ Choice Band
+Ability: Thick Fat
+Tera Type: Ice
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Earthquake
+- Icicle Crash
+- Ice Shard
+- Knock Off
+
+Great Tusk @ Choice Scarf
+Ability: Protosynthesis
+Tera Type: Ground
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Headlong Rush
+- Close Combat
+- Ice Spinner
+- Knock Off
+
+Quagsire (M) @ Leftovers
+Ability: Unaware
+Tera Type: Water
+EVs: 252 HP / 4 Atk / 252 Def
+Impish Nature
+- Spikes
+- Earthquake
+- Recover
+- Toxic

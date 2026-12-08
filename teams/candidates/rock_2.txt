@@ -1,0 +1,59 @@
+Garganacl @ Leftovers
+Ability: Purifying Salt
+Tera Type: Rock
+EVs: 252 HP / 252 SpD / 4 Spe
+Careful Nature
+- Salt Cure
+- Iron Defense
+- Body Press
+- Recover
+
+Glimmora @ Air Balloon
+Ability: Toxic Debris
+Tera Type: Rock
+EVs: 4 Def / 252 SpA / 252 Spe
+Timid Nature
+- Mortal Spin
+- Spikes
+- Earth Power
+- Energy Ball
+
+Iron Boulder @ Choice Scarf
+Ability: Quark Drive
+Tera Type: Rock
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Mighty Cleave
+- Close Combat
+- Zen Headbutt
+- Earthquake
+
+Arcanine-Hisui @ Heavy-Duty Boots
+Ability: Rock Head
+Tera Type: Fire
+EVs: 252 Atk / 4 Def / 252 Spe
+Naive Nature
+- Head Smash
+- Flare Blitz
+- Overheat
+- Extreme Speed
+
+Tyranitar @ Leftovers
+Ability: Sand Stream
+Tera Type: Rock
+EVs: 204 HP / 252 SpD / 52 Spe
+Careful Nature
+- Heavy Slam
+- Thunder Wave
+- Knock Off
+- Stealth Rock
+
+Ogerpon-Cornerstone (F) @ Cornerstone Mask
+Ability: Sturdy
+Tera Type: Rock
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Ivy Cudgel
+- Horn Leech
+- Superpower

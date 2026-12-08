@@ -1,0 +1,62 @@
+Kyurem @ Loaded Dice
+Ability: Pressure
+Tera Type: Dragon
+EVs: 56 HP / 200 Atk / 252 Spe
+Jolly Nature
+- Dragon Dance
+- Substitute
+- Icicle Spear
+- Scale Shot
+
+Ninetales-Alola @ Light Clay
+Ability: Snow Warning
+Tera Type: Ice
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Aurora Veil
+- Moonblast
+- Freeze-Dry
+- Encore
+
+Mamoswine @ Choice Scarf
+Ability: Thick Fat
+Tera Type: Ice
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Stealth Rock
+- Earthquake
+- Stone Edge
+- Icicle Crash
+
+Froslass (F) @ Focus Sash
+Ability: Cursed Body
+Tera Type: Ice
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Shadow Ball
+- Spikes
+- Will-O-Wisp
+- Thunder Wave
+
+Frosmoth @ Heavy-Duty Boots
+Ability: Ice Scales
+Tera Type: Ice
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Quiver Dance
+- Ice Beam
+- Giga Drain
+- Substitute
+
+Avalugg @ Heavy-Duty Boots
+Ability: Sturdy
+Tera Type: Ice
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+- Rapid Spin
+- Iron Defense
+- Body Press
+- Recover

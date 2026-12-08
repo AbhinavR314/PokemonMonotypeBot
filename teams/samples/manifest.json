@@ -1,0 +1,281 @@
+[
+  {
+    "type": "bug",
+    "label": "Webs Offense ft Slither Wing",
+    "file": "bug_1.txt",
+    "url": "https://pokepast.es/af9c84830e20623e",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "dark",
+    "label": "Choice Band Meowscarada Offense",
+    "file": "dark_1.txt",
+    "url": "https://pokepast.es/10c80379a3fd3b22",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "dark",
+    "label": "Muk BO",
+    "file": "dark_2.txt",
+    "url": "https://pokepast.es/4820bb75683218ba",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "dragon",
+    "label": "Garchomp Offense",
+    "file": "dragon_1.txt",
+    "url": "https://pokepast.es/ecd015baae5954bd",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "dragon",
+    "label": "Specs Hydreigon Offense",
+    "file": "dragon_2.txt",
+    "url": "https://pokepast.es/ad5824b9da8fb128",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "dragon",
+    "label": "Dragon Dance Roaring Moon Offense",
+    "file": "dragon_3.txt",
+    "url": "https://pokepast.es/92f751a51c0f0035",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "electric",
+    "label": "Screens Offense",
+    "file": "electric_1.txt",
+    "url": "https://pokepast.es/72d2fe583cf3157c",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "fairy",
+    "label": "Double Water",
+    "file": "fairy_1.txt",
+    "url": "https://pokepast.es/c89aa11874b9081d",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "fairy",
+    "label": "Tinkaton Offense",
+    "file": "fairy_2.txt",
+    "url": "https://pokepast.es/2b63ac2f71214ffc",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "fighting",
+    "label": "Triple Swords Dance",
+    "file": "fighting_1.txt",
+    "url": "https://pokepast.es/963a7811907aa668",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "fighting",
+    "label": "Breloom Offense",
+    "file": "fighting_2.txt",
+    "url": "https://pokepast.es/8bf731567a4cc7ec",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "fire",
+    "label": "Sun Offense",
+    "file": "fire_1.txt",
+    "url": "https://pokepast.es/73b038220fc64283",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "flying",
+    "label": "Balance",
+    "file": "flying_1.txt",
+    "url": "https://pokepast.es/6711f5f8f38580f2",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "flying",
+    "label": "Hazard Stack",
+    "file": "flying_2.txt",
+    "url": "https://pokepast.es/00c86fbe7d98c61f",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "ghost",
+    "label": "Brambleghast Offense",
+    "file": "ghost_1.txt",
+    "url": "https://pokepast.es/e1d3abac401af4ef",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "grass",
+    "label": "Bulky Offense",
+    "file": "grass_1.txt",
+    "url": "https://pokepast.es/ac102903bb5039d6",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "ground",
+    "label": "Sand Ground Offense",
+    "file": "ground_1.txt",
+    "url": "https://pokepast.es/2512075dd9439699",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "ice",
+    "label": "HO Ice",
+    "file": "ice_1.txt",
+    "url": "https://pokepast.es/71a5c7bd894aff05",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "normal",
+    "label": "Bulky Offense",
+    "file": "normal_1.txt",
+    "url": "https://pokepast.es/12d88b6bafa242a4",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "poison",
+    "label": "Balanced",
+    "file": "poison_1.txt",
+    "url": "https://pokepast.es/c7645747f70e59d2",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "poison",
+    "label": "Bulky Offense",
+    "file": "poison_2.txt",
+    "url": "https://pokepast.es/9d9c77d401bc785d",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "psychic",
+    "label": "Terrain Offense",
+    "file": "psychic_1.txt",
+    "url": "https://pokepast.es/931ff526e3857f2a",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "psychic",
+    "label": "Screens HO",
+    "file": "psychic_2.txt",
+    "url": "https://pokepast.es/921dd55211bea50f",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "rock",
+    "label": "Hyper Offense",
+    "file": "rock_1.txt",
+    "url": "https://pokepast.es/78d277cbca78b1ad",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "steel",
+    "label": "HexWave Gholdengo",
+    "file": "steel_1.txt",
+    "url": "https://pokepast.es/23c5b1ae0f0e4a9c",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "steel",
+    "label": "Double Pivot Bulky Offense",
+    "file": "steel_2.txt",
+    "url": "https://pokepast.es/17a4a3713996b8dd",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "steel",
+    "label": "Corviknight Bulky Offense",
+    "file": "steel_3.txt",
+    "url": "https://pokepast.es/a38d0db0816f7994",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "water",
+    "label": "Keldeo Bulky Offense",
+    "file": "water_1.txt",
+    "url": "https://pokepast.es/62bdc5756ed5396d",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "water",
+    "label": "Manaphy Bulky Offense",
+    "file": "water_2.txt",
+    "url": "https://pokepast.es/6c44b816f24cf889",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "water",
+    "label": "Rain Offense",
+    "file": "water_3.txt",
+    "url": "https://pokepast.es/18d12526d2baf489",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  },
+  {
+    "type": "water",
+    "label": "Stall",
+    "file": "water_4.txt",
+    "url": "https://pokepast.es/4acd94b3c1230b6f",
+    "valid": true,
+    "problems": "",
+    "n_pokemon": 6
+  }
+]

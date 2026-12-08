@@ -1,0 +1,61 @@
+Dewgong @ Assault Vest
+Ability: Ice Body
+Tera Type: Water
+EVs: 248 HP / 8 Atk / 252 SpD
+Careful Nature
+- Flip Turn
+- Knock Off
+- Liquidation
+- Ice Shard
+
+Kyurem @ Choice Specs
+Ability: Pressure
+Tera Type: Dragon
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Draco Meteor
+- Ice Beam
+- Freeze-Dry
+- Earth Power
+
+Ninetales-Alola @ Icy Rock
+Ability: Snow Warning
+Tera Type: Ice
+EVs: 248 HP / 8 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Aurora Veil
+- Moonblast
+- Encore
+- Freeze-Dry
+
+Avalugg @ Heavy-Duty Boots
+Ability: Sturdy
+Tera Type: Ice
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+- Rapid Spin
+- Recover
+- Body Press
+- Iron Defense
+
+Weavile @ Choice Band
+Ability: Pressure
+Tera Type: Dark
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Knock Off
+- Icicle Crash
+- Low Kick
+- Ice Shard
+
+Cetitan @ Sitrus Berry
+Ability: Slush Rush
+Tera Type: Ice
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Belly Drum
+- Ice Spinner
+- Ice Shard
+- Earthquake

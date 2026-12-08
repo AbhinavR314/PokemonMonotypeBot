@@ -1,0 +1,535 @@
+{
+ "seed": 0,
+ "train": [
+  {
+   "type": "bug",
+   "file": "candidates/bug_1.txt"
+  },
+  {
+   "type": "bug",
+   "file": "candidates/bug_2.txt"
+  },
+  {
+   "type": "bug",
+   "file": "candidates/bug_4.txt"
+  },
+  {
+   "type": "bug",
+   "file": "candidates/bug_6.txt"
+  },
+  {
+   "type": "bug",
+   "file": "candidates/bug_7.txt"
+  },
+  {
+   "type": "bug",
+   "file": "samples/bug_1.txt"
+  },
+  {
+   "type": "dark",
+   "file": "candidates/dark_3.txt"
+  },
+  {
+   "type": "dark",
+   "file": "candidates/dark_4.txt"
+  },
+  {
+   "type": "dark",
+   "file": "candidates/dark_5.txt"
+  },
+  {
+   "type": "dark",
+   "file": "candidates/dark_6.txt"
+  },
+  {
+   "type": "dark",
+   "file": "candidates/dark_7.txt"
+  },
+  {
+   "type": "dark",
+   "file": "samples/dark_1.txt"
+  },
+  {
+   "type": "dark",
+   "file": "samples/dark_2.txt"
+  },
+  {
+   "type": "dragon",
+   "file": "candidates/dragon_2.txt"
+  },
+  {
+   "type": "dragon",
+   "file": "candidates/dragon_4.txt"
+  },
+  {
+   "type": "dragon",
+   "file": "candidates/dragon_5.txt"
+  },
+  {
+   "type": "dragon",
+   "file": "samples/dragon_1.txt"
+  },
+  {
+   "type": "dragon",
+   "file": "samples/dragon_2.txt"
+  },
+  {
+   "type": "dragon",
+   "file": "samples/dragon_3.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_1.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_10.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_11.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_13.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_14.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_3.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_4.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_6.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_7.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_9.txt"
+  },
+  {
+   "type": "electric",
+   "file": "samples/electric_1.txt"
+  },
+  {
+   "type": "fairy",
+   "file": "candidates/fairy_2.txt"
+  },
+  {
+   "type": "fairy",
+   "file": "samples/fairy_1.txt"
+  },
+  {
+   "type": "fairy",
+   "file": "samples/fairy_2.txt"
+  },
+  {
+   "type": "fighting",
+   "file": "candidates/fighting_2.txt"
+  },
+  {
+   "type": "fighting",
+   "file": "samples/fighting_1.txt"
+  },
+  {
+   "type": "fighting",
+   "file": "samples/fighting_2.txt"
+  },
+  {
+   "type": "fire",
+   "file": "candidates/fire_1.txt"
+  },
+  {
+   "type": "fire",
+   "file": "candidates/fire_2.txt"
+  },
+  {
+   "type": "fire",
+   "file": "samples/fire_1.txt"
+  },
+  {
+   "type": "flying",
+   "file": "samples/flying_2.txt"
+  },
+  {
+   "type": "ghost",
+   "file": "candidates/ghost_3.txt"
+  },
+  {
+   "type": "ghost",
+   "file": "candidates/ghost_4.txt"
+  },
+  {
+   "type": "ghost",
+   "file": "candidates/ghost_5.txt"
+  },
+  {
+   "type": "ghost",
+   "file": "candidates/ghost_6.txt"
+  },
+  {
+   "type": "ghost",
+   "file": "samples/ghost_1.txt"
+  },
+  {
+   "type": "grass",
+   "file": "candidates/grass_1.txt"
+  },
+  {
+   "type": "grass",
+   "file": "candidates/grass_10.txt"
+  },
+  {
+   "type": "grass",
+   "file": "candidates/grass_3.txt"
+  },
+  {
+   "type": "grass",
+   "file": "candidates/grass_4.txt"
+  },
+  {
+   "type": "grass",
+   "file": "candidates/grass_5.txt"
+  },
+  {
+   "type": "grass",
+   "file": "candidates/grass_6.txt"
+  },
+  {
+   "type": "grass",
+   "file": "candidates/grass_7.txt"
+  },
+  {
+   "type": "grass",
+   "file": "candidates/grass_9.txt"
+  },
+  {
+   "type": "grass",
+   "file": "samples/grass_1.txt"
+  },
+  {
+   "type": "ground",
+   "file": "candidates/ground_1.txt"
+  },
+  {
+   "type": "ground",
+   "file": "candidates/ground_2.txt"
+  },
+  {
+   "type": "ground",
+   "file": "candidates/ground_5.txt"
+  },
+  {
+   "type": "ground",
+   "file": "candidates/ground_6.txt"
+  },
+  {
+   "type": "ground",
+   "file": "candidates/ground_8.txt"
+  },
+  {
+   "type": "ground",
+   "file": "samples/ground_1.txt"
+  },
+  {
+   "type": "ice",
+   "file": "candidates/ice_1.txt"
+  },
+  {
+   "type": "ice",
+   "file": "candidates/ice_10.txt"
+  },
+  {
+   "type": "ice",
+   "file": "candidates/ice_2.txt"
+  },
+  {
+   "type": "ice",
+   "file": "candidates/ice_3.txt"
+  },
+  {
+   "type": "ice",
+   "file": "candidates/ice_4.txt"
+  },
+  {
+   "type": "ice",
+   "file": "candidates/ice_7.txt"
+  },
+  {
+   "type": "ice",
+   "file": "candidates/ice_8.txt"
+  },
+  {
+   "type": "ice",
+   "file": "samples/ice_1.txt"
+  },
+  {
+   "type": "normal",
+   "file": "candidates/normal_3.txt"
+  },
+  {
+   "type": "normal",
+   "file": "candidates/normal_4.txt"
+  },
+  {
+   "type": "normal",
+   "file": "candidates/normal_5.txt"
+  },
+  {
+   "type": "normal",
+   "file": "samples/normal_1.txt"
+  },
+  {
+   "type": "poison",
+   "file": "candidates/poison_2.txt"
+  },
+  {
+   "type": "poison",
+   "file": "samples/poison_1.txt"
+  },
+  {
+   "type": "poison",
+   "file": "samples/poison_2.txt"
+  },
+  {
+   "type": "psychic",
+   "file": "candidates/psychic_3.txt"
+  },
+  {
+   "type": "psychic",
+   "file": "candidates/psychic_4.txt"
+  },
+  {
+   "type": "psychic",
+   "file": "candidates/psychic_5.txt"
+  },
+  {
+   "type": "psychic",
+   "file": "candidates/psychic_6.txt"
+  },
+  {
+   "type": "psychic",
+   "file": "candidates/psychic_7.txt"
+  },
+  {
+   "type": "psychic",
+   "file": "samples/psychic_1.txt"
+  },
+  {
+   "type": "psychic",
+   "file": "samples/psychic_2.txt"
+  },
+  {
+   "type": "rock",
+   "file": "candidates/rock_2.txt"
+  },
+  {
+   "type": "rock",
+   "file": "samples/rock_1.txt"
+  },
+  {
+   "type": "steel",
+   "file": "candidates/steel_1.txt"
+  },
+  {
+   "type": "steel",
+   "file": "candidates/steel_2.txt"
+  },
+  {
+   "type": "steel",
+   "file": "samples/steel_1.txt"
+  },
+  {
+   "type": "steel",
+   "file": "samples/steel_2.txt"
+  },
+  {
+   "type": "steel",
+   "file": "samples/steel_3.txt"
+  },
+  {
+   "type": "water",
+   "file": "candidates/water_1.txt"
+  },
+  {
+   "type": "water",
+   "file": "candidates/water_3.txt"
+  },
+  {
+   "type": "water",
+   "file": "candidates/water_4.txt"
+  },
+  {
+   "type": "water",
+   "file": "samples/water_1.txt"
+  },
+  {
+   "type": "water",
+   "file": "samples/water_2.txt"
+  },
+  {
+   "type": "water",
+   "file": "samples/water_3.txt"
+  },
+  {
+   "type": "water",
+   "file": "samples/water_4.txt"
+  }
+ ],
+ "heldout": [
+  {
+   "type": "bug",
+   "file": "candidates/bug_3.txt"
+  },
+  {
+   "type": "bug",
+   "file": "candidates/bug_5.txt"
+  },
+  {
+   "type": "dark",
+   "file": "candidates/dark_1.txt"
+  },
+  {
+   "type": "dark",
+   "file": "candidates/dark_2.txt"
+  },
+  {
+   "type": "dragon",
+   "file": "candidates/dragon_1.txt"
+  },
+  {
+   "type": "dragon",
+   "file": "candidates/dragon_3.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_12.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_15.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_2.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_5.txt"
+  },
+  {
+   "type": "electric",
+   "file": "candidates/electric_8.txt"
+  },
+  {
+   "type": "fairy",
+   "file": "candidates/fairy_1.txt"
+  },
+  {
+   "type": "fighting",
+   "file": "candidates/fighting_1.txt"
+  },
+  {
+   "type": "fire",
+   "file": "candidates/fire_3.txt"
+  },
+  {
+   "type": "flying",
+   "file": "samples/flying_1.txt"
+  },
+  {
+   "type": "ghost",
+   "file": "candidates/ghost_1.txt"
+  },
+  {
+   "type": "ghost",
+   "file": "candidates/ghost_2.txt"
+  },
+  {
+   "type": "grass",
+   "file": "candidates/grass_11.txt"
+  },
+  {
+   "type": "grass",
+   "file": "candidates/grass_12.txt"
+  },
+  {
+   "type": "grass",
+   "file": "candidates/grass_2.txt"
+  },
+  {
+   "type": "grass",
+   "file": "candidates/grass_8.txt"
+  },
+  {
+   "type": "ground",
+   "file": "candidates/ground_3.txt"
+  },
+  {
+   "type": "ground",
+   "file": "candidates/ground_4.txt"
+  },
+  {
+   "type": "ground",
+   "file": "candidates/ground_7.txt"
+  },
+  {
+   "type": "ice",
+   "file": "candidates/ice_5.txt"
+  },
+  {
+   "type": "ice",
+   "file": "candidates/ice_6.txt"
+  },
+  {
+   "type": "ice",
+   "file": "candidates/ice_9.txt"
+  },
+  {
+   "type": "normal",
+   "file": "candidates/normal_1.txt"
+  },
+  {
+   "type": "normal",
+   "file": "candidates/normal_2.txt"
+  },
+  {
+   "type": "poison",
+   "file": "candidates/poison_1.txt"
+  },
+  {
+   "type": "psychic",
+   "file": "candidates/psychic_1.txt"
+  },
+  {
+   "type": "psychic",
+   "file": "candidates/psychic_2.txt"
+  },
+  {
+   "type": "psychic",
+   "file": "candidates/psychic_8.txt"
+  },
+  {
+   "type": "rock",
+   "file": "candidates/rock_1.txt"
+  },
+  {
+   "type": "steel",
+   "file": "candidates/steel_3.txt"
+  },
+  {
+   "type": "water",
+   "file": "candidates/water_2.txt"
+  }
+ ]
+}

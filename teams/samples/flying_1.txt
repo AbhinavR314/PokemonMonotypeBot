@@ -1,0 +1,56 @@
+Landorus (M) @ Life Orb  
+Ability: Sheer Force  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Stealth Rock  
+- Earth Power  
+- Focus Blast  
+- Psychic  
+
+Corviknight @ Leftovers  
+Ability: Pressure  
+EVs: 252 HP / 12 Atk / 244 SpD  
+Careful Nature  
+IVs: 21 Spe  
+- Iron Head  
+- U-turn  
+- Defog  
+- Roost  
+
+Zapdos @ Heavy-Duty Boots  
+Ability: Static  
+EVs: 240 HP / 252 Def / 16 SpA  
+Bold Nature  
+IVs: 0 Atk  
+- Discharge  
+- Hurricane  
+- Thunder Wave  
+- Roost  
+
+Dragonite @ Choice Band  
+Ability: Multiscale  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Adamant Nature  
+- Extreme Speed  
+- Outrage  
+- Earthquake  
+- Fire Punch  
+
+Enamorus (F) @ Choice Scarf  
+Ability: Contrary  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Superpower  
+- Earth Power  
+- Healing Wish  
+
+Gyarados @ Leftovers  
+Ability: Intimidate  
+EVs: 248 HP / 8 Def / 252 Spe  
+Jolly Nature  
+- Substitute  
+- Dragon Dance  
+- Earthquake  
+- Waterfall

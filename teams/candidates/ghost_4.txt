@@ -1,0 +1,63 @@
+Dragapult @ Leftovers
+Ability: Infiltrator
+Tera Type: Dragon
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Dragon Dance
+- Dragon Darts
+- Phantom Force
+- Substitute
+
+Flutter Mane @ Choice Specs
+Ability: Protosynthesis
+Tera Type: Ghost
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Moonblast
+- Shadow Ball
+- Thunderbolt
+- Power Gem
+
+Gholdengo @ Air Balloon
+Ability: Good as Gold
+Tera Type: Steel
+EVs: 252 HP / 152 Def / 104 Spe
+Bold Nature
+IVs: 0 Atk
+- Nasty Plot
+- Make It Rain
+- Shadow Ball
+- Recover
+
+Ceruledge @ Focus Sash
+Ability: Weak Armor
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Poltergeist
+- Bitter Blade
+- Shadow Sneak
+
+Sinistcha-Masterpiece @ Leftovers
+Ability: Heatproof
+Tera Type: Grass
+EVs: 252 HP / 160 Def / 96 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Matcha Gotcha
+- Shadow Ball
+- Strength Sap
+
+Zoroark-Hisui @ Choice Specs
+Ability: Illusion
+Tera Type: Normal
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Trick
+- Shadow Ball
+- Flamethrower
+- Focus Blast

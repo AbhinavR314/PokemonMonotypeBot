@@ -1,0 +1,62 @@
+Darkrai @ Leftovers
+Ability: Bad Dreams
+Tera Type: Dark
+EVs: 252 SpA / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Dark Pulse
+- Sludge Bomb
+- Focus Blast
+- Thunder Wave
+
+Samurott-Hisui @ Focus Sash
+Ability: Sharpness
+Tera Type: Water
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Ceaseless Edge
+- Aqua Cutter
+- Sacred Sword
+- Aqua Jet
+
+Ting-Lu @ Leftovers
+Ability: Vessel of Ruin
+Tera Type: Dark
+EVs: 252 HP / 252 Def / 4 SpA
+Bold Nature
+IVs: 0 Atk
+- Ruination
+- Stealth Rock
+- Whirlwind
+- Taunt
+
+Meowscarada @ Choice Scarf
+Ability: Protean
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Triple Axel
+- Play Rough
+- Knock Off
+- Flower Trick
+
+Hydreigon @ Choice Specs
+Ability: Levitate
+Tera Type: Dark
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 0 Atk
+- Draco Meteor
+- Dark Pulse
+- Flash Cannon
+- Flamethrower
+
+Muk-Alola @ Assault Vest
+Ability: Poison Touch
+Tera Type: Poison
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+- Knock Off
+- Poison Jab
+- Fire Punch
+- Drain Punch

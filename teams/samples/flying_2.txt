@@ -1,0 +1,57 @@
+Corviknight @ Leftovers  
+Ability: Pressure  
+EVs: 252 HP / 12 Atk / 244 SpD  
+Careful Nature  
+- Iron Head  
+- U-turn  
+- Defog  
+- Roost  
+
+Landorus (M) @ Life Orb  
+Ability: Sheer Force  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Naive Nature  
+IVs: 0 Atk  
+- Earth Power  
+- Focus Blast  
+- Psychic  
+- Stealth Rock  
+
+Skarmory @ Rocky Helmet  
+Ability: Sturdy  
+EVs: 252 HP / 252 Def / 4 SpD  
+Bold Nature  
+IVs: 0 Atk  
+- Body Press  
+- Spikes  
+- Whirlwind  
+- Roost  
+
+Moltres-Galar @ Leftovers  
+Ability: Berserk  
+EVs: 248 HP / 164 Def / 96 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Nasty Plot  
+- Fiery Wrath  
+- Substitute  
+- Agility  
+
+Dragonite @ Heavy-Duty Boots  
+Ability: Multiscale  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Thunder Punch  
+- Earthquake  
+- Extreme Speed  
+
+Enamorus (F) @ Choice Scarf  
+Ability: Contrary  
+Tera Type: Fairy  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Naive Nature  
+- Moonblast  
+- Superpower  
+- Earth Power  
+- Healing Wish

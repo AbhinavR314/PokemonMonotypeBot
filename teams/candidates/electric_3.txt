@@ -1,0 +1,63 @@
+Galvantula @ Focus Sash
+Ability: Compound Eyes
+Tera Type: Bug
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Bug Buzz
+- Thunder
+- Energy Ball
+- Sticky Web
+
+Magnezone @ Choice Scarf
+Ability: Magnet Pull
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Thunderbolt
+- Flash Cannon
+- Volt Switch
+- Body Press
+
+Sandy Shocks @ Choice Specs
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Volt Switch
+- Earth Power
+- Power Gem
+- Stealth Rock
+
+Zapdos @ Heavy-Duty Boots
+Ability: Static
+Tera Type: Electric
+EVs: 252 HP / 4 SpA / 252 SpD
+Calm Nature
+- Hurricane
+- Heat Wave
+- U-turn
+- Roost
+
+Iron Hands @ Punching Glove
+Ability: Quark Drive
+Tera Type: Fighting
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Drain Punch
+- Earthquake
+- Ice Punch
+- Play Rough
+
+Rotom-Wash @ Leftovers
+Ability: Levitate
+Tera Type: Electric
+EVs: 252 HP / 212 Def / 44 Spe
+Bold Nature
+IVs: 0 Atk
+- Volt Switch
+- Hydro Pump
+- Thunder Wave
+- Will-O-Wisp

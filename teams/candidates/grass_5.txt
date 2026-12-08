@@ -1,0 +1,57 @@
+Ogerpon-Hearthflame (F) @ Hearthflame Mask
+Ability: Mold Breaker
+Tera Type: Fire
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Ivy Cudgel
+- Power Whip
+- Taunt
+- Swords Dance
+
+Meowscarada @ Choice Band
+Ability: Protean
+Tera Type: Grass
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Thunder Punch
+- Triple Axel
+- Knock Off
+- Low Kick
+
+Amoonguss @ Heavy-Duty Boots
+Ability: Regenerator
+EVs: 236 HP / 20 Def / 252 SpD
+Careful Nature
+IVs: 0 Atk
+- Sludge Bomb
+- Foul Play
+- Spore
+- Synthesis
+
+Hydrapple @ Rocky Helmet
+Ability: Regenerator
+EVs: 232 HP / 252 Def / 24 SpD
+Bold Nature
+IVs: 0 Atk
+- Fickle Beam
+- Earth Power
+- Nasty Plot
+- Recover
+
+Brambleghast @ Heavy-Duty Boots
+Ability: Wind Rider
+EVs: 252 HP / 48 Atk / 208 Def
+Impish Nature
+- Poltergeist
+- Strength Sap
+- Spikes
+- Rapid Spin
+
+Whimsicott @ Lagging Tail
+Ability: Prankster
+EVs: 48 HP / 252 SpA / 208 Spe
+Timid Nature
+- Moonblast
+- Encore
+- Switcheroo
+- U-turn

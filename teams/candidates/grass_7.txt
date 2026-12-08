@@ -1,0 +1,54 @@
+Ogerpon (F) @ Choice Scarf
+Ability: Defiant
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Ivy Cudgel
+- U-turn
+- Rock Tomb
+- Spikes
+
+Meowscarada @ Choice Band
+Ability: Protean
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Knock Off
+- Flower Trick
+- Thunder Punch
+- Triple Axel
+
+Iron Leaves @ Life Orb
+Ability: Quark Drive
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Close Combat
+- Psyblade
+- Wild Charge
+
+Hydrapple @ Heavy-Duty Boots
+Ability: Regenerator
+EVs: 208 HP / 160 Def / 140 Spe
+Bold Nature
+- Draco Meteor
+- Earth Power
+- Substitute
+- Nasty Plot
+
+Whimsicott @ Heavy-Duty Boots
+Ability: Prankster
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Encore
+- Moonblast
+- Stun Spore
+- U-turn
+
+Amoonguss @ Rocky Helmet
+Ability: Regenerator
+EVs: 240 HP / 164 Def / 104 SpD
+Calm Nature
+IVs: 0 Atk
+- Foul Play
+- Sludge Bomb
+- Synthesis
+- Spore

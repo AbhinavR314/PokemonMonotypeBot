@@ -1,0 +1,62 @@
+Iron Crown @ Weakness Policy
+Ability: Quark Drive
+Tera Type: Steel
+EVs: 252 HP / 144 Def / 112 Spe
+Timid Nature
+IVs: 20 Atk
+- Calm Mind
+- Agility
+- Tachyon Cutter
+- Stored Power
+
+Hatterene (F) @ Leftovers
+Ability: Magic Bounce
+Tera Type: Psychic
+EVs: 252 HP / 204 Def / 52 Spe
+Bold Nature
+- Calm Mind
+- Psyshock
+- Draining Kiss
+- Nuzzle
+
+Latias (F) @ Choice Scarf
+Ability: Levitate
+Tera Type: Dragon
+EVs: 248 SpA / 8 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Draco Meteor
+- Psychic
+- Trick
+- Healing Wish
+
+Deoxys-Speed @ Light Clay
+Ability: Pressure
+Tera Type: Psychic
+EVs: 248 HP / 8 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Light Screen
+- Reflect
+- Psycho Boost
+- Stealth Rock
+
+Gallade (M) @ Assault Vest
+Ability: Sharpness
+Tera Type: Psychic
+EVs: 56 HP / 192 Atk / 164 SpD / 96 Spe
+Adamant Nature
+- Psycho Cut
+- Sacred Sword
+- Night Slash
+- Shadow Sneak
+
+Hoopa-Unbound @ Assault Vest
+Ability: Magician
+Tera Type: Psychic
+EVs: 240 HP / 16 SpA / 156 SpD / 96 Spe
+Mild Nature
+- Psychic
+- Knock Off
+- Focus Blast
+- Thunderbolt

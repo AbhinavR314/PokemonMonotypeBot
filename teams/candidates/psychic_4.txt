@@ -1,0 +1,64 @@
+Hatterene (F) @ Leftovers
+Ability: Magic Bounce
+Tera Type: Psychic
+EVs: 252 HP / 204 Def / 52 Spe
+Bold Nature
+IVs: 0 Atk
+- Calm Mind
+- Psyshock
+- Draining Kiss
+- Giga Drain
+
+Iron Crown @ Choice Specs
+Ability: Quark Drive
+Tera Type: Steel
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 20 Atk
+- Expanding Force
+- Volt Switch
+- Tachyon Cutter
+- Focus Blast
+
+Hoopa-Unbound @ Assault Vest
+Ability: Magician
+Tera Type: Psychic
+EVs: 240 HP / 16 SpA / 156 SpD / 96 Spe
+Mild Nature
+- Expanding Force
+- Knock Off
+- Focus Blast
+- Thunderbolt
+
+Deoxys-Speed @ Expert Belt
+Ability: Pressure
+Tera Type: Psychic
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Nasty Plot
+- Expanding Force
+- Thunderbolt
+- Ice Beam
+
+Indeedee (M) @ Terrain Extender
+Ability: Psychic Surge
+Tera Type: Psychic
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Expanding Force
+- Dazzling Gleam
+- Encore
+- Healing Wish
+
+Slowking-Galar @ Eject Button
+Ability: Regenerator
+Tera Type: Poison
+EVs: 252 HP / 4 SpA / 252 SpD
+Sassy Nature
+IVs: 0 Atk
+- Future Sight
+- Ice Beam
+- Chilly Reception
+- Slack Off

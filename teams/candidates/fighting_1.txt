@@ -1,0 +1,59 @@
+Hawlucha @ Power Herb
+Ability: Unburden
+Tera Type: Fighting
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Acrobatics
+- Swords Dance
+- Close Combat
+- Sky Attack
+
+Lucario @ Life Orb
+Ability: Inner Focus
+Tera Type: Fighting
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Flash Cannon
+- Aura Sphere
+- Bullet Punch
+- Extreme Speed
+
+Quaquaval @ Heavy-Duty Boots
+Ability: Moxie
+Tera Type: Water
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Aqua Step
+- Close Combat
+- Rapid Spin
+- Ice Spinner
+
+Lilligant-Hisui (F) @ Wide Lens
+Ability: Hustle
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Victory Dance
+- Ice Spinner
+- Leaf Blade
+- Close Combat
+
+Breloom @ Focus Sash
+Ability: Technician
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Mach Punch
+- Bullet Seed
+- Spore
+- Rock Tomb
+
+Urshifu-Rapid-Strike @ Choice Scarf
+Ability: Unseen Fist
+Tera Type: Fighting
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Surging Strikes
+- Close Combat
+- Aqua Jet
+- U-turn

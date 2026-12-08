@@ -1,0 +1,62 @@
+Raging Bolt @ Air Balloon
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 124 HP / 252 SpA / 132 Spe
+Modest Nature
+IVs: 20 Atk
+- Thunderbolt
+- Draco Meteor
+- Thunderclap
+- Calm Mind
+
+Iron Hands @ Assault Vest
+Ability: Quark Drive
+Tera Type: Fighting
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+- Drain Punch
+- Thunder Punch
+- Heavy Slam
+- Volt Switch
+
+Rotom-Wash @ Leftovers
+Ability: Levitate
+Tera Type: Electric
+EVs: 248 HP / 212 Def / 48 Spe
+Bold Nature
+IVs: 0 Atk
+- Will-O-Wisp
+- Hydro Pump
+- Volt Switch
+- Foul Play
+
+Regieleki @ Heavy-Duty Boots
+Ability: Transistor
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Thunderbolt
+- Volt Switch
+- Rapid Spin
+- Thunder Wave
+
+Sandy Shocks @ Heavy-Duty Boots
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 48 HP / 208 SpA / 252 Spe
+Timid Nature
+- Earth Power
+- Volt Switch
+- Stealth Rock
+- Spikes
+
+Zapdos @ Heavy-Duty Boots
+Ability: Static
+Tera Type: Electric
+EVs: 104 HP / 252 SpA / 152 Spe
+Timid Nature
+IVs: 0 Atk
+- Volt Switch
+- Hurricane
+- Heat Wave
+- Roost

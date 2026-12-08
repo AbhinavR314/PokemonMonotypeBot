@@ -1,0 +1,60 @@
+Iron Treads @ Heavy-Duty Boots
+Ability: Quark Drive
+Tera Type: Ground
+EVs: 4 HP / 252 Atk / 252 Spe
+Jolly Nature
+- Earthquake
+- Iron Head
+- Ice Spinner
+- Rapid Spin
+
+Landorus (M) @ Life Orb
+Ability: Sheer Force
+Tera Type: Ground
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Earth Power
+- Focus Blast
+- Psychic
+- Gravity
+
+Mamoswine @ Choice Band
+Ability: Thick Fat
+Tera Type: Ice
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Earthquake
+- Icicle Crash
+- Ice Shard
+- Knock Off
+
+Sandy Shocks @ Heavy-Duty Boots
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+- Gravity
+- Earth Power
+- Thunderbolt
+- Volt Switch
+
+Clodsire @ Black Sludge
+Ability: Water Absorb
+Tera Type: Poison
+EVs: 252 HP / 4 Atk / 252 SpD
+Careful Nature
+- Recover
+- Earthquake
+- Toxic
+- Spikes
+
+Quagsire @ Leftovers
+Ability: Unaware
+Tera Type: Water
+EVs: 252 HP / 252 Def / 4 SpD
+Impish Nature
+- Earthquake
+- Stealth Rock
+- Body Press
+- Recover

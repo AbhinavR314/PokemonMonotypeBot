@@ -1,0 +1,63 @@
+Archaludon @ Choice Scarf
+Ability: Stamina
+Tera Type: Steel
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Draco Meteor
+- Thunder Wave
+- Flash Cannon
+- Thunderbolt
+
+Gholdengo @ Heavy-Duty Boots
+Ability: Good as Gold
+Tera Type: Steel
+EVs: 232 HP / 48 SpA / 124 SpD / 104 Spe
+Modest Nature
+IVs: 0 Atk
+- Thunder Wave
+- Hex
+- Make It Rain
+- Recover
+
+Iron Treads @ Air Balloon
+Ability: Quark Drive
+Tera Type: Steel
+EVs: 252 Atk / 4 Def / 252 Spe
+Jolly Nature
+- Earthquake
+- Ice Spinner
+- Knock Off
+- Rapid Spin
+
+Heatran @ Air Balloon
+Ability: Flash Fire
+Tera Type: Steel
+EVs: 248 HP / 216 SpD / 44 Spe
+Calm Nature
+IVs: 0 Atk
+- Magma Storm
+- Earth Power
+- Stealth Rock
+- Power Gem
+
+Skarmory @ Rocky Helmet
+Ability: Sturdy
+Tera Type: Steel
+EVs: 252 HP / 232 Def / 24 Spe
+Bold Nature
+IVs: 0 Atk
+- Body Press
+- Whirlwind
+- Spikes
+- Roost
+
+Goodra-Hisui @ Leftovers
+Ability: Gooey
+Tera Type: Steel
+EVs: 248 HP / 8 Def / 252 SpD
+Careful Nature
+- Heavy Slam
+- Knock Off
+- Dragon Tail
+- Protect

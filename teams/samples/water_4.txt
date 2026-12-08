@@ -1,0 +1,62 @@
+Alomomola @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Water  
+EVs: 252 HP / 4 Def / 252 SpD  
+Sassy Nature  
+IVs: 0 Spe  
+- Flip Turn  
+- Wish  
+- Protect  
+- Scald  
+
+Gastrodon @ Heavy-Duty Boots  
+Ability: Sticky Hold  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 SpD  
+Sassy Nature  
+- Spikes  
+- Earthquake  
+- Ice Beam  
+- Recover  
+
+Greninja @ Choice Specs  
+Ability: Protean  
+Tera Type: Water  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Ice Beam  
+- Sludge Wave  
+- Dark Pulse  
+- Switcheroo  
+
+Dondozo (F) @ Heavy-Duty Boots  
+Ability: Unaware  
+Tera Type: Water  
+EVs: 252 HP / 4 Atk / 252 Def  
+Impish Nature  
+- Curse  
+- Rest  
+- Liquidation  
+- Sleep Talk  
+
+Toxapex (F) @ Heavy-Duty Boots  
+Ability: Regenerator  
+Tera Type: Poison  
+EVs: 252 HP / 252 Def / 4 SpD  
+Impish Nature  
+- Baneful Bunker  
+- Toxic  
+- Poison Jab  
+- Recover  
+
+Empoleon @ Heavy-Duty Boots  
+Ability: Competitive  
+Tera Type: Water  
+EVs: 252 HP / 4 SpA / 252 SpD  
+Calm Nature  
+IVs: 0 Atk  
+- Stealth Rock  
+- Flash Cannon  
+- Roost  
+- Roar

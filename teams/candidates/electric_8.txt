@@ -1,0 +1,63 @@
+Pawmot @ Choice Scarf
+Ability: Iron Fist
+Tera Type: Electric
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Close Combat
+- Ice Punch
+- Revival Blessing
+- Supercell Slam
+
+Raging Bolt @ Dragon Fang
+Ability: Protosynthesis
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Modest Nature
+IVs: 20 Atk
+- Calm Mind
+- Thunderclap
+- Thunderbolt
+- Draco Meteor
+
+Galvantula @ Focus Sash
+Ability: Compound Eyes
+Tera Type: Bug
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Sticky Web
+- Thunder
+- Thunder Wave
+- Energy Ball
+
+Iron Hands @ Shuca Berry
+Ability: Quark Drive
+Tera Type: Fighting
+EVs: 116 Atk / 228 SpD / 164 Spe
+Adamant Nature
+- Swords Dance
+- Drain Punch
+- Thunder Punch
+- Ice Punch
+
+Rotom-Wash @ Leftovers
+Ability: Levitate
+Tera Type: Electric
+EVs: 212 HP / 48 Def / 248 Spe
+Timid Nature
+IVs: 0 Atk
+- Hydro Pump
+- Stored Power
+- Nasty Plot
+- Substitute
+
+Zapdos @ Choice Specs
+Ability: Static
+Tera Type: Electric
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Thunderbolt
+- Hurricane
+- Heat Wave
+- Volt Switch

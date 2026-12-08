@@ -1,0 +1,61 @@
+Muk-Alola @ Black Sludge
+Ability: Poison Touch
+Tera Type: Poison
+EVs: 252 HP / 4 Atk / 252 SpD
+Gentle Nature
+- Knock Off
+- Drain Punch
+- Poison Jab
+- Protect
+
+Amoonguss @ Heavy-Duty Boots
+Ability: Regenerator
+Tera Type: Water
+EVs: 248 HP / 252 Def / 8 SpD
+Relaxed Nature
+IVs: 0 Atk
+- Energy Ball
+- Foul Play
+- Spore
+- Synthesis
+
+Overqwil @ Black Sludge
+Ability: Intimidate
+Tera Type: Dark
+EVs: 252 HP / 4 Atk / 252 Def
+Impish Nature
+- Crunch
+- Barb Barrage
+- Spikes
+- Protect
+
+Weezing-Galar @ Black Sludge
+Ability: Levitate
+Tera Type: Poison
+EVs: 196 HP / 252 Def / 60 Spe
+Bold Nature
+IVs: 0 Atk
+- Strange Steam
+- Defog
+- Pain Split
+- Will-O-Wisp
+
+Slowking-Galar @ Assault Vest
+Ability: Regenerator
+Tera Type: Poison
+EVs: 252 HP / 132 SpA / 124 SpD
+Sassy Nature
+- Future Sight
+- Ice Beam
+- Flamethrower
+- Earthquake
+
+Okidogi (M) @ Choice Scarf
+Ability: Toxic Chain
+Tera Type: Poison
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Close Combat
+- Knock Off
+- Ice Punch
+- High Horsepower

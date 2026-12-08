@@ -1,0 +1,61 @@
+Iron Boulder @ Choice Scarf
+Ability: Quark Drive
+Tera Type: Rock
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Mighty Cleave
+- Close Combat
+- Earthquake
+- Zen Headbutt
+
+Slowking-Galar @ Heavy-Duty Boots
+Ability: Regenerator
+Tera Type: Poison
+EVs: 252 HP / 4 SpA / 252 SpD
+Sassy Nature
+IVs: 0 Atk
+- Future Sight
+- Ice Beam
+- Chilly Reception
+- Toxic Spikes
+
+Mew @ Rocky Helmet
+Ability: Synchronize
+Tera Type: Psychic
+EVs: 252 SpA / 4 SpD / 252 Spe
+Timid Nature
+IVs: 0 Atk
+- Stealth Rock
+- Thunderbolt
+- Flamethrower
+- Ice Beam
+
+Hatterene (F)
+Ability: Magic Bounce
+Tera Type: Psychic
+EVs: 252 HP / 252 Def / 4 SpD
+Bold Nature
+- Nuzzle
+- Calm Mind
+- Draining Kiss
+- Psyshock
+
+Hoopa-Unbound @ Assault Vest
+Ability: Magician
+Tera Type: Psychic
+EVs: 240 HP / 16 SpA / 156 SpD / 96 Spe
+Mild Nature
+- Psychic
+- Knock Off
+- Focus Blast
+- Energy Ball
+
+Gallade @ Assault Vest
+Ability: Sharpness
+Tera Type: Psychic
+EVs: 56 HP / 192 Atk / 164 SpD / 96 Spe
+Adamant Nature
+- Psycho Cut
+- Sacred Sword
+- Night Slash
+- Shadow Sneak

@@ -1,0 +1,59 @@
+Torterra @ Rocky Helmet
+Ability: Shell Armor
+Tera Type: Grass
+EVs: 252 HP / 4 Atk / 252 Def
+Impish Nature
+- Stealth Rock
+- Roar
+- Earthquake
+- Synthesis
+
+Meowscarada @ Choice Scarf
+Ability: Protean
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Triple Axel
+- Knock Off
+- Flower Trick
+- Play Rough
+
+Rillaboom @ Terrain Extender
+Ability: Grassy Surge
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Grassy Glide
+- Wood Hammer
+- Taunt
+
+Brambleghast @ Choice Band
+Ability: Wind Rider
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Poltergeist
+- Shadow Sneak
+- Spikes
+- Rapid Spin
+
+Breloom @ Focus Sash
+Ability: Technician
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Spore
+- Rock Tomb
+- Bullet Seed
+- Mach Punch
+
+Ogerpon-Hearthflame (F) @ Hearthflame Mask
+Ability: Mold Breaker
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Swords Dance
+- Ivy Cudgel
+- Grassy Glide
+- Substitute

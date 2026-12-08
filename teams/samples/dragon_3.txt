@@ -1,0 +1,64 @@
+Dragapult @ Choice Specs  
+Ability: Infiltrator  
+Shiny: Yes  
+Tera Type: Dragon  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Draco Meteor  
+- Shadow Ball  
+- Flamethrower  
+- Will-O-Wisp  
+
+Archaludon @ Leftovers  
+Ability: Stamina  
+Tera Type: Steel  
+EVs: 204 HP / 252 Def / 52 Spe  
+Bold Nature  
+IVs: 0 Atk  
+- Stealth Rock  
+- Flash Cannon  
+- Body Press  
+- Thunder Wave  
+
+Goodra-Hisui @ Leftovers  
+Ability: Gooey  
+Tera Type: Steel  
+EVs: 248 HP / 4 Atk / 252 SpD  
+Careful Nature  
+- Protect  
+- Heavy Slam  
+- Dragon Tail  
+- Knock Off  
+
+Latias (F) @ Choice Scarf  
+Ability: Levitate  
+Tera Type: Dragon  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Draco Meteor  
+- Mist Ball  
+- Ice Beam  
+- Healing Wish  
+
+Roaring Moon @ Loaded Dice  
+Ability: Protosynthesis  
+Shiny: Yes  
+Tera Type: Dragon  
+EVs: 252 Atk / 4 SpD / 252 Spe  
+Jolly Nature  
+- Dragon Dance  
+- Knock Off  
+- Scale Shot  
+- Earthquake  
+
+Kyurem @ Choice Specs  
+Ability: Pressure  
+EVs: 252 SpA / 4 SpD / 252 Spe  
+Timid Nature  
+IVs: 0 Atk  
+- Draco Meteor  
+- Ice Beam  
+- Freeze-Dry  
+- Earth Power

@@ -1,0 +1,60 @@
+Meowscarada (F) @ Choice Scarf
+Ability: Protean
+Tera Type: Grass
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Knock Off
+- U-turn
+- Play Rough
+- Triple Axel
+
+Leavanny (F) @ Focus Sash
+Ability: Swarm
+Tera Type: Bug
+EVs: 156 HP / 84 Atk / 4 Def / 12 SpD / 252 Spe
+Jolly Nature
+- Knock Off
+- Lunge
+- Sticky Web
+- Triple Axel
+
+Sinistcha-Masterpiece @ Leftovers
+Ability: Heatproof
+Tera Type: Poison
+EVs: 252 HP / 172 Def / 84 Spe
+Bold Nature
+IVs: 0 Atk
+- Shadow Ball
+- Strength Sap
+- Matcha Gotcha
+- Calm Mind
+
+Breloom (M) @ Loaded Dice
+Ability: Technician
+Tera Type: Steel
+EVs: 252 Atk / 4 SpD / 252 Spe
+Adamant Nature
+- Mach Punch
+- Bullet Seed
+- Swords Dance
+- Spore
+
+Ogerpon-Hearthflame (F) @ Hearthflame Mask
+Ability: Mold Breaker
+Tera Type: Fire
+EVs: 252 Atk / 4 SpD / 252 Spe
+Jolly Nature
+- Ivy Cudgel
+- Play Rough
+- Swords Dance
+- Superpower
+
+Brambleghast (M) @ Spell Tag
+Ability: Wind Rider
+Tera Type: Grass
+EVs: 92 HP / 252 Atk / 164 Spe
+Jolly Nature
+- Rapid Spin
+- Shadow Sneak
+- Spikes
+- Poltergeist
