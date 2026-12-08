@@ -3,6 +3,7 @@
 ## Where things were left (paused 2026-12-08 at the learner's request)
 - Nothing is running. The local Showdown server was stopped; restart it before any battle, training or evaluation:
   `cd showdown && node pokemon-showdown start --no-security 8000`
+- 2026-12-08: the project now lives in /Users/abhin/PKMNMonotypeBot (moved at the learner's request). The Python environment (.venv) and Showdown's packages were rebuilt there and verified: 54 tests pass, the team validates, 60 quick battles ran. Both are git-ignored, so a fresh clone needs them rebuilt (`python3.13 -m venv .venv && .venv/bin/pip install poke-env==0.17.0 numpy pytest torch`; `cd showdown && npm install`).
 - No checkpoint is pending. The last question put to the learner, still unanswered: what to look at next — win rate per opponent type, tuning the training settings, or a deferred feature (memory, damage estimate, Illusion).
 - Current best checkpoint: runs/ppo3/final.pt (about 58% vs SimpleHeuristics on training-pool teams, 56% on held-out; ~99% vs Random; 88% / 95% vs MaxBasePower).
 - To continue training from it: `.venv/bin/python scripts/train.py --out runs/ppo4 --init runs/ppo3/final.pt --mix random:4,maxpower:8,heuristics:28 --entropy-coef 0.02 --updates 300 --eval-every 25`
